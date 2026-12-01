@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-30T11:41:58.908086Z",
+  "generatedAt": "2026-12-01T02:14:21.328520Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-11-30",
@@ -171,7 +171,7 @@
           "date": "2026-11-30",
           "kickoff": "14:30",
           "utcDate": "2026-11-30T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -268,7 +268,7 @@
           "date": "2026-11-30",
           "kickoff": "16:45",
           "utcDate": "2026-11-30T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -365,7 +365,7 @@
           "date": "2026-11-30",
           "kickoff": "17:00",
           "utcDate": "2026-11-30T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -462,7 +462,7 @@
           "date": "2026-11-30",
           "kickoff": "17:15",
           "utcDate": "2026-11-30T20:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -650,7 +650,7 @@
           "date": "2026-11-30",
           "kickoff": "17:15",
           "utcDate": "2026-11-30T20:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -21341,7 +21341,7 @@
       "date": "2026-11-30",
       "kickoff": "14:30",
       "utcDate": "2026-11-30T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21438,7 +21438,7 @@
       "date": "2026-11-30",
       "kickoff": "16:45",
       "utcDate": "2026-11-30T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21535,7 +21535,7 @@
       "date": "2026-11-30",
       "kickoff": "17:00",
       "utcDate": "2026-11-30T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21632,7 +21632,7 @@
       "date": "2026-11-30",
       "kickoff": "17:15",
       "utcDate": "2026-11-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21820,7 +21820,7 @@
       "date": "2026-11-30",
       "kickoff": "17:15",
       "utcDate": "2026-11-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
