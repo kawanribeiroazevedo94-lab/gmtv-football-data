@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T16:13:30.482359Z",
+  "generatedAt": "2026-12-03T18:16:04.641463Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-02",
-    "to": "2026-12-08"
+    "from": "2026-12-03",
+    "to": "2026-12-09"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 116,
+      "matches": 110,
       "error": null
     },
     "openFootball": {
       "ok": true,
-      "matches": 106,
+      "matches": 90,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
           "ok": true,
-          "matchesInWindow": 20
+          "matchesInWindow": 10
         },
         {
           "dataset": "2026-27/en.2.json",
           "ok": true,
-          "matchesInWindow": 20
+          "matchesInWindow": 24
         },
         {
           "dataset": "2026-27/de.1.json",
@@ -59,20 +59,20 @@
         {
           "dataset": "2026/br.1.json",
           "ok": true,
-          "matchesInWindow": 10
+          "matchesInWindow": 0
         }
       ]
     },
     "bsd": {
       "configured": true,
       "ok": true,
-      "matches": 37,
+      "matches": 36,
       "pages": 4,
       "error": null
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 46,
+      "matches": 47,
       "competitions": [
         {
           "shortcut": "bl1",
@@ -92,7 +92,7 @@
           "shortcut": "ucl",
           "providerCompetitionId": 4946,
           "ok": true,
-          "matchesInWindow": 9,
+          "matchesInWindow": 18,
           "error": null
         },
         {
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 19,
+          "matchesInWindow": 11,
           "error": null
         }
       ]
@@ -158,1405 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-02",
-      "label": "HOJE",
-      "count": 39,
-      "matches": [
-        {
-          "id": "of:156af808631a7666",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "CA Paranaense",
-            "fullName": "CA Paranaense",
-            "crest": null,
-            "normalized": "paranaense"
-          },
-          "away": {
-            "id": null,
-            "name": "São Paulo FC",
-            "fullName": "São Paulo FC",
-            "crest": null,
-            "normalized": "sao paulo"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:7e13e586d9f41904",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "CR Flamengo",
-            "fullName": "CR Flamengo",
-            "crest": null,
-            "normalized": "flamengo"
-          },
-          "away": {
-            "id": null,
-            "name": "Chapecoense AF",
-            "fullName": "Chapecoense AF",
-            "crest": null,
-            "normalized": "chapecoense af"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:dae0484b498c8101",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "CR Vasco da Gama",
-            "fullName": "CR Vasco da Gama",
-            "crest": null,
-            "normalized": "vasco gama"
-          },
-          "away": {
-            "id": null,
-            "name": "EC Vitória",
-            "fullName": "EC Vitória",
-            "crest": null,
-            "normalized": "vitoria"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:203ee458bfddc070",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "Clube do Remo",
-            "fullName": "Clube do Remo",
-            "crest": null,
-            "normalized": "remo"
-          },
-          "away": {
-            "id": null,
-            "name": "SC Corinthians Paulista",
-            "fullName": "SC Corinthians Paulista",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Corinthians23022007_%28cropped%29.jpg/330px-Corinthians23022007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "corinthians paulista"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:4015b0c97ef5aab0",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "Cruzeiro EC",
-            "fullName": "Cruzeiro EC",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cruzeiro_Esporte_Clube_%28logo%29.svg/330px-Cruzeiro_Esporte_Clube_%28logo%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "cruzeiro"
-          },
-          "away": {
-            "id": null,
-            "name": "SC Internacional",
-            "fullName": "SC Internacional",
-            "crest": null,
-            "normalized": "internacional"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:6082b4152004227a",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "EC Bahia",
-            "fullName": "EC Bahia",
-            "crest": null,
-            "normalized": "bahia"
-          },
-          "away": {
-            "id": null,
-            "name": "CA Mineiro",
-            "fullName": "CA Mineiro",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/330px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "mineiro"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:86f950701078c348",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "Grêmio FBPA",
-            "fullName": "Grêmio FBPA",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gremio_logo.svg/330px-Gremio_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "gremio fbpa"
-          },
-          "away": {
-            "id": null,
-            "name": "Mirassol FC",
-            "fullName": "Mirassol FC",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mirassol_FC_logo.png/330px-Mirassol_FC_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "mirassol"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:68e454b081d42dce",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "RB Bragantino",
-            "fullName": "RB Bragantino",
-            "crest": null,
-            "normalized": "rb bragantino"
-          },
-          "away": {
-            "id": null,
-            "name": "Fluminense FC",
-            "fullName": "Fluminense FC",
-            "crest": null,
-            "normalized": "fluminense"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:9cbeee7701d96095",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "SE Palmeiras",
-            "fullName": "SE Palmeiras",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Palmeiras_logo.svg/330px-Palmeiras_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "palmeiras"
-          },
-          "away": {
-            "id": null,
-            "name": "Coritiba FBC",
-            "fullName": "Coritiba FBC",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Coritiba_Foot_Ball_Club_logo.svg/330px-Coritiba_Foot_Ball_Club_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "coritiba"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:225b34ecbbf5cc0a",
-          "date": "2026-12-02",
-          "kickoff": "12:00",
-          "utcDate": "2026-12-02T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": null,
-            "name": "Santos FC",
-            "fullName": "Santos FC",
-            "crest": null,
-            "normalized": "santos"
-          },
-          "away": {
-            "id": null,
-            "name": "Botafogo FR",
-            "fullName": "Botafogo FR",
-            "crest": null,
-            "normalized": "botafogo fr"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "fd:564855",
-          "date": "2026-12-02",
-          "kickoff": "15:00",
-          "utcDate": "2026-12-02T18:00:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2014,
-            "idProvider": "football-data",
-            "code": "PD",
-            "name": "Primera Division",
-            "logo": "https://crests.football-data.org/laliga.png",
-            "normalized": "primera division"
-          },
-          "home": {
-            "id": 92,
-            "idProvider": "football-data",
-            "name": "Real Sociedad",
-            "fullName": "Real Sociedad de Fútbol",
-            "crest": "https://crests.football-data.org/92.png",
-            "normalized": "real sociedad"
-          },
-          "away": {
-            "id": 86,
-            "idProvider": "football-data",
-            "name": "Real Madrid",
-            "fullName": "Real Madrid CF",
-            "crest": "https://crests.football-data.org/86.png",
-            "normalized": "real madrid"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560665",
-          "date": "2026-12-02",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-02T19:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 61,
-            "idProvider": "football-data",
-            "name": "Chelsea",
-            "fullName": "Chelsea FC",
-            "crest": "https://crests.football-data.org/61.png",
-            "normalized": "chelsea"
-          },
-          "away": {
-            "id": 354,
-            "idProvider": "football-data",
-            "name": "Crystal Palace",
-            "fullName": "Crystal Palace FC",
-            "crest": "https://crests.football-data.org/354.png",
-            "normalized": "crystal palace"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560664",
-          "date": "2026-12-02",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-02T19:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 322,
-            "idProvider": "football-data",
-            "name": "Hull City",
-            "fullName": "Hull City AFC",
-            "crest": "https://crests.football-data.org/322.png",
-            "normalized": "hull city"
-          },
-          "away": {
-            "id": 351,
-            "idProvider": "football-data",
-            "name": "Nottingham",
-            "fullName": "Nottingham Forest FC",
-            "crest": "https://crests.football-data.org/351.png",
-            "normalized": "nottingham"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "oldb:86654",
-          "date": "2026-12-02",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-02T19:30:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 5996,
-            "idProvider": "openligadb",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 8791,
-            "idProvider": "openligadb",
-            "name": "Hull City",
-            "fullName": "Hull City",
-            "crest": "https://crests.football-data.org/322.png",
-            "normalized": "hull city"
-          },
-          "away": {
-            "id": 8793,
-            "idProvider": "openligadb",
-            "name": "Nottingham Forest",
-            "fullName": "Nottingham Forest",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-            "normalized": "nottingham forest"
-          },
-          "sources": [
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 70,
-          "provenance": {
-            "provider": "openligadb",
-            "providerMatchId": 86654,
-            "providerCompetitionId": 5996,
-            "shortcut": "pl"
-          }
-        },
-        {
-          "id": "fd:560663",
-          "date": "2026-12-02",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-02T19:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 64,
-            "idProvider": "football-data",
-            "name": "Liverpool",
-            "fullName": "Liverpool FC",
-            "crest": "https://crests.football-data.org/64.png",
-            "normalized": "liverpool"
-          },
-          "away": {
-            "id": 71,
-            "idProvider": "football-data",
-            "name": "Sunderland",
-            "fullName": "Sunderland AFC",
-            "crest": "https://crests.football-data.org/71.png",
-            "normalized": "sunderland"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560669",
-          "date": "2026-12-02",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-02T19:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 65,
-            "idProvider": "football-data",
-            "name": "Man City",
-            "fullName": "Manchester City FC",
-            "crest": "https://crests.football-data.org/65.png",
-            "normalized": "man city"
-          },
-          "away": {
-            "id": 341,
-            "idProvider": "football-data",
-            "name": "Leeds United",
-            "fullName": "Leeds United FC",
-            "crest": "https://crests.football-data.org/341.png",
-            "normalized": "leeds united"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "of:7aba5669575100d7",
-          "date": "2026-12-02",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-02T20:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": null,
-            "name": "Coventry City FC",
-            "fullName": "Coventry City FC",
-            "crest": null,
-            "normalized": "coventry city"
-          },
-          "away": {
-            "id": null,
-            "name": "Ipswich Town FC",
-            "fullName": "Ipswich Town FC",
-            "crest": null,
-            "normalized": "ipswich town"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:d3edf82805494148",
-          "date": "2026-12-02",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-02T20:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": null,
-            "name": "Tottenham Hotspur FC",
-            "fullName": "Tottenham Hotspur FC",
-            "crest": null,
-            "normalized": "tottenham hotspur"
-          },
-          "away": {
-            "id": null,
-            "name": "Fulham FC",
-            "fullName": "Fulham FC",
-            "crest": null,
-            "normalized": "fulham"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "oldb:86649",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 5996,
-            "idProvider": "openligadb",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 2942,
-            "idProvider": "openligadb",
-            "name": "AFC Bournemouth",
-            "fullName": "AFC Bournemouth",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-            "normalized": "bournemouth"
-          },
-          "away": {
-            "id": 8790,
-            "idProvider": "openligadb",
-            "name": "Brighton & Hove Albion",
-            "fullName": "Brighton & Hove Albion",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-            "normalized": "brighton hove albion"
-          },
-          "sources": [
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 70,
-          "provenance": {
-            "provider": "openligadb",
-            "providerMatchId": 86649,
-            "providerCompetitionId": 5996,
-            "shortcut": "pl"
-          }
-        },
-        {
-          "id": "fd:560666",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 58,
-            "idProvider": "football-data",
-            "name": "Aston Villa",
-            "fullName": "Aston Villa FC",
-            "crest": "https://crests.football-data.org/58.png",
-            "normalized": "aston villa"
-          },
-          "away": {
-            "id": 62,
-            "idProvider": "football-data",
-            "name": "Everton",
-            "fullName": "Everton FC",
-            "crest": "https://crests.football-data.org/62.png",
-            "normalized": "everton"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560671",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 1044,
-            "idProvider": "football-data",
-            "name": "Bournemouth",
-            "fullName": "AFC Bournemouth",
-            "crest": "https://crests.football-data.org/bournemouth.png",
-            "normalized": "bournemouth"
-          },
-          "away": {
-            "id": 397,
-            "idProvider": "football-data",
-            "name": "Brighton Hove",
-            "fullName": "Brighton & Hove Albion FC",
-            "crest": "https://crests.football-data.org/397.png",
-            "normalized": "brighton hove"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560667",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 402,
-            "idProvider": "football-data",
-            "name": "Brentford",
-            "fullName": "Brentford FC",
-            "crest": "https://crests.football-data.org/402.png",
-            "normalized": "brentford"
-          },
-          "away": {
-            "id": 57,
-            "idProvider": "football-data",
-            "name": "Arsenal",
-            "fullName": "Arsenal FC",
-            "crest": "https://crests.football-data.org/57.png",
-            "normalized": "arsenal"
-          },
-          "sources": [
-            "football-data",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "oldb:86651",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 5996,
-            "idProvider": "openligadb",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 5967,
-            "idProvider": "openligadb",
-            "name": "Brentford F.C.",
-            "fullName": "Brentford F.C.",
-            "crest": null,
-            "normalized": "brentford f c"
-          },
-          "away": {
-            "id": 2617,
-            "idProvider": "openligadb",
-            "name": "FC Arsenal",
-            "fullName": "FC Arsenal",
-            "crest": null,
-            "normalized": "arsenal"
-          },
-          "sources": [
-            "openligadb"
-          ],
-          "sourcePriority": 70,
-          "provenance": {
-            "provider": "openligadb",
-            "providerMatchId": 86651,
-            "providerCompetitionId": 5996,
-            "shortcut": "pl"
-          }
-        },
-        {
-          "id": "fd:560670",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 67,
-            "idProvider": "football-data",
-            "name": "Newcastle",
-            "fullName": "Newcastle United FC",
-            "crest": "https://crests.football-data.org/67.png",
-            "normalized": "newcastle"
-          },
-          "away": {
-            "id": 66,
-            "idProvider": "football-data",
-            "name": "Man United",
-            "fullName": "Manchester United FC",
-            "crest": "https://crests.football-data.org/66.png",
-            "normalized": "man united"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "oldb:86657",
-          "date": "2026-12-02",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-02T20:15:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 5996,
-            "idProvider": "openligadb",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 1075,
-            "idProvider": "openligadb",
-            "name": "Newcastle United FC",
-            "fullName": "Newcastle United FC",
-            "crest": null,
-            "normalized": "newcastle united"
-          },
-          "away": {
-            "id": 2556,
-            "idProvider": "openligadb",
-            "name": "Manchester United FC",
-            "fullName": "Manchester United FC",
-            "crest": null,
-            "normalized": "manchester united"
-          },
-          "sources": [
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 70,
-          "provenance": {
-            "provider": "openligadb",
-            "providerMatchId": 86657,
-            "providerCompetitionId": 5996,
-            "shortcut": "pl"
-          }
-        },
-        {
-          "id": "fd:564857",
-          "date": "2026-12-02",
-          "kickoff": "17:30",
-          "utcDate": "2026-12-02T20:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2014,
-            "idProvider": "football-data",
-            "code": "PD",
-            "name": "Primera Division",
-            "logo": "https://crests.football-data.org/laliga.png",
-            "normalized": "primera division"
-          },
-          "home": {
-            "id": 81,
-            "idProvider": "football-data",
-            "name": "Barça",
-            "fullName": "FC Barcelona",
-            "crest": "https://crests.football-data.org/81.png",
-            "normalized": "barca"
-          },
-          "away": {
-            "id": 78,
-            "idProvider": "football-data",
-            "name": "Atleti",
-            "fullName": "Club Atlético de Madrid",
-            "crest": "https://crests.football-data.org/78.png",
-            "normalized": "atleti"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "bsd:7364",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 9,
-            "idProvider": "bsd",
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": 371,
-            "idProvider": "bsd",
-            "name": "Athletico",
-            "fullName": "Athletico",
-            "crest": null,
-            "normalized": "athletico"
-          },
-          "away": {
-            "id": 158,
-            "idProvider": "bsd",
-            "name": "São Paulo",
-            "fullName": "São Paulo",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
-            "normalized": "sao paulo"
-          },
-          "sources": [
-            "bsd"
-          ],
-          "sourcePriority": 80,
-          "provenance": {
-            "provider": "bsd",
-            "providerEventId": 7364,
-            "providerLeagueId": 9,
-            "providerSeasonId": 28
-          }
-        },
-        {
-          "id": "bsd:7365",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 9,
-            "idProvider": "bsd",
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": 166,
-            "idProvider": "bsd",
-            "name": "Bahia",
-            "fullName": "Bahia",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-            "normalized": "bahia"
-          },
-          "away": {
-            "id": 155,
-            "idProvider": "bsd",
-            "name": "Atlético Mineiro",
-            "fullName": "Atlético Mineiro",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-            "normalized": "atletico mineiro"
-          },
-          "sources": [
-            "bsd"
-          ],
-          "sourcePriority": 80,
-          "provenance": {
-            "provider": "bsd",
-            "providerEventId": 7365,
-            "providerLeagueId": 9,
-            "providerSeasonId": 28
-          }
-        },
-        {
-          "id": "bsd:7370",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 9,
-            "idProvider": "bsd",
-            "code": "BSA",
-            "name": "Brasileirão Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "brasileirao serie a"
-          },
-          "home": {
-            "id": 168,
-            "idProvider": "bsd",
-            "name": "Red Bull Bragantino",
-            "fullName": "Red Bull Bragantino",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
-            "normalized": "red bull bragantino"
-          },
-          "away": {
-            "id": 153,
-            "idProvider": "bsd",
-            "name": "Fluminense",
-            "fullName": "Fluminense",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
-            "normalized": "fluminense"
-          },
-          "sources": [
-            "bsd"
-          ],
-          "sourcePriority": 80,
-          "provenance": {
-            "provider": "bsd",
-            "providerEventId": 7370,
-            "providerLeagueId": 9,
-            "providerSeasonId": 28
-          }
-        },
-        {
-          "id": "fd:555111",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1777,
-            "idProvider": "football-data",
-            "name": "Bahia",
-            "fullName": "EC Bahia",
-            "crest": "https://crests.football-data.org/1777.png",
-            "normalized": "bahia"
-          },
-          "away": {
-            "id": 1766,
-            "idProvider": "football-data",
-            "name": "Mineiro",
-            "fullName": "CA Mineiro",
-            "crest": "https://crests.football-data.org/1766.png",
-            "normalized": "mineiro"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555112",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 4286,
-            "idProvider": "football-data",
-            "name": "Bragantino",
-            "fullName": "RB Bragantino",
-            "crest": "https://crests.football-data.org/4286.png",
-            "normalized": "bragantino"
-          },
-          "away": {
-            "id": 1765,
-            "idProvider": "football-data",
-            "name": "Fluminense",
-            "fullName": "Fluminense FC",
-            "crest": "https://crests.football-data.org/1765.png",
-            "normalized": "fluminense"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555117",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 4287,
-            "idProvider": "football-data",
-            "name": "Clube do Remo",
-            "fullName": "Clube do Remo",
-            "crest": "https://crests.football-data.org/4287.png",
-            "normalized": "remo"
-          },
-          "away": {
-            "id": 1779,
-            "idProvider": "football-data",
-            "name": "Corinthians",
-            "fullName": "SC Corinthians Paulista",
-            "crest": "https://crests.football-data.org/1779.png",
-            "normalized": "corinthians"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555113",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1771,
-            "idProvider": "football-data",
-            "name": "Cruzeiro",
-            "fullName": "Cruzeiro EC",
-            "crest": "https://crests.football-data.org/1771.png",
-            "normalized": "cruzeiro"
-          },
-          "away": {
-            "id": 6684,
-            "idProvider": "football-data",
-            "name": "Internacional",
-            "fullName": "SC Internacional",
-            "crest": "https://crests.football-data.org/6684.png",
-            "normalized": "internacional"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555114",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1783,
-            "idProvider": "football-data",
-            "name": "Flamengo",
-            "fullName": "CR Flamengo",
-            "crest": "https://crests.football-data.org/1783.png",
-            "normalized": "flamengo"
-          },
-          "away": {
-            "id": 1772,
-            "idProvider": "football-data",
-            "name": "Chapecoense",
-            "fullName": "Chapecoense AF",
-            "crest": "https://crests.football-data.org/1772_large.png",
-            "normalized": "chapecoense"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555115",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1767,
-            "idProvider": "football-data",
-            "name": "Grêmio",
-            "fullName": "Grêmio FBPA",
-            "crest": "https://crests.football-data.org/1767.png",
-            "normalized": "gremio"
-          },
-          "away": {
-            "id": 4364,
-            "idProvider": "football-data",
-            "name": "Mirassol",
-            "fullName": "Mirassol FC",
-            "crest": "https://crests.football-data.org/4364.png",
-            "normalized": "mirassol"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555116",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1769,
-            "idProvider": "football-data",
-            "name": "Palmeiras",
-            "fullName": "SE Palmeiras",
-            "crest": "https://crests.football-data.org/1769.png",
-            "normalized": "palmeiras"
-          },
-          "away": {
-            "id": 4241,
-            "idProvider": "football-data",
-            "name": "Coritiba",
-            "fullName": "Coritiba FBC",
-            "crest": "https://crests.football-data.org/4241.png",
-            "normalized": "coritiba"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555110",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1768,
-            "idProvider": "football-data",
-            "name": "Paranaense",
-            "fullName": "CA Paranaense",
-            "crest": "https://crests.football-data.org/1768.png",
-            "normalized": "paranaense"
-          },
-          "away": {
-            "id": 1776,
-            "idProvider": "football-data",
-            "name": "São Paulo",
-            "fullName": "São Paulo FC",
-            "crest": "https://crests.football-data.org/1776.png",
-            "normalized": "sao paulo"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555118",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 6685,
-            "idProvider": "football-data",
-            "name": "Santos",
-            "fullName": "Santos FC",
-            "crest": "https://crests.football-data.org/6685.png",
-            "normalized": "santos"
-          },
-          "away": {
-            "id": 1770,
-            "idProvider": "football-data",
-            "name": "Botafogo",
-            "fullName": "Botafogo FR",
-            "crest": "https://crests.football-data.org/1770.png",
-            "normalized": "botafogo"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:555119",
-          "date": "2026-12-02",
-          "kickoff": "21:30",
-          "utcDate": "2026-12-03T00:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2013,
-            "idProvider": "football-data",
-            "code": "BSA",
-            "name": "Campeonato Brasileiro Série A",
-            "logo": "https://crests.football-data.org/bsa.png",
-            "normalized": "campeonato brasileiro serie a"
-          },
-          "home": {
-            "id": 1780,
-            "idProvider": "football-data",
-            "name": "Vasco da Gama",
-            "fullName": "CR Vasco da Gama",
-            "crest": "https://crests.football-data.org/1780.png",
-            "normalized": "vasco gama"
-          },
-          "away": {
-            "id": 1782,
-            "idProvider": "football-data",
-            "name": "Vitória",
-            "fullName": "EC Vitória",
-            "crest": "https://crests.football-data.org/1782.png",
-            "normalized": "vitoria"
-          },
-          "sources": [
-            "football-data",
-            "bsd"
-          ],
-          "sourcePriority": 100
-        }
-      ]
-    },
-    {
       "date": "2026-12-03",
-      "label": "03/12",
+      "label": "HOJE",
       "count": 2,
       "matches": [
         {
@@ -9275,1399 +7878,1190 @@
           "sourcePriority": 50
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "09/12",
+      "count": 31,
+      "matches": [
+        {
+          "id": "fd:575422",
+          "date": "2026-12-09",
+          "kickoff": "14:45",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 90,
+            "idProvider": "football-data",
+            "name": "Real Betis",
+            "fullName": "Real Betis Balompié",
+            "crest": "https://crests.football-data.org/90.png",
+            "normalized": "real betis"
+          },
+          "away": {
+            "id": 7397,
+            "idProvider": "football-data",
+            "name": "Como 1907",
+            "fullName": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "normalized": "como 1907"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601082",
+          "date": "2026-12-09",
+          "kickoff": "14:45",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 56,
+            "idProvider": "bsd",
+            "name": "Real Betis",
+            "fullName": "Real Betis",
+            "crest": "https://crests.football-data.org/90.png",
+            "normalized": "real betis"
+          },
+          "away": {
+            "id": 69,
+            "idProvider": "bsd",
+            "name": "Como",
+            "fullName": "Como",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+            "normalized": "como"
+          },
+          "sources": [
+            "bsd"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601082,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "oldb:87487",
+          "date": "2026-12-09",
+          "kickoff": "14:45",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 4946,
+            "idProvider": "openligadb",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 1804,
+            "idProvider": "openligadb",
+            "name": "Real Betis",
+            "fullName": "Real Betis",
+            "crest": "https://crests.football-data.org/90.png",
+            "normalized": "real betis"
+          },
+          "away": {
+            "id": 8787,
+            "idProvider": "openligadb",
+            "name": "Como 1907",
+            "fullName": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "normalized": "como 1907"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 87487,
+            "providerCompetitionId": 4946,
+            "shortcut": "ucl"
+          }
+        },
+        {
+          "id": "fd:575423",
+          "date": "2026-12-09",
+          "kickoff": "14:45",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 7509,
+            "idProvider": "football-data",
+            "name": "Sl. Bratislava",
+            "fullName": "ŠK Slovan Bratislava",
+            "crest": "https://crests.football-data.org/7509.png",
+            "normalized": "sl bratislava"
+          },
+          "away": {
+            "id": 1887,
+            "idProvider": "football-data",
+            "name": "Shaktar",
+            "fullName": "FK Shakhtar Donetsk",
+            "crest": "https://crests.football-data.org/1887.png",
+            "normalized": "shaktar"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "oldb:87488",
+          "date": "2026-12-09",
+          "kickoff": "14:45",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 4946,
+            "idProvider": "openligadb",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 5699,
+            "idProvider": "openligadb",
+            "name": "Slovan Bratislava",
+            "fullName": "Slovan Bratislava",
+            "crest": null,
+            "normalized": "slovan bratislava"
+          },
+          "away": {
+            "id": 1186,
+            "idProvider": "openligadb",
+            "name": "Shakhtar Donetsk",
+            "fullName": "Shakhtar Donetsk",
+            "crest": null,
+            "normalized": "shakhtar donetsk"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 87488,
+            "providerCompetitionId": 4946,
+            "shortcut": "ucl"
+          }
+        },
+        {
+          "id": "bsd:601164",
+          "date": "2026-12-09",
+          "kickoff": "14:45",
+          "utcDate": "2026-12-09T17:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 374,
+            "idProvider": "bsd",
+            "name": "ŠK Slovan Bratislava",
+            "fullName": "ŠK Slovan Bratislava",
+            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/SK_Slovan_Bratislava_logo.svg/330px-SK_Slovan_Bratislava_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "normalized": "sk slovan bratislava"
+          },
+          "away": {
+            "id": 402,
+            "idProvider": "bsd",
+            "name": "Shakhtar Donetsk",
+            "fullName": "Shakhtar Donetsk",
+            "crest": null,
+            "normalized": "shakhtar donetsk"
+          },
+          "sources": [
+            "bsd"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601164,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "fd:564698",
+          "date": "2026-12-09",
+          "kickoff": "16:00",
+          "utcDate": "2026-12-09T19:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2014,
+            "idProvider": "football-data",
+            "code": "PD",
+            "name": "Primera Division",
+            "logo": "https://crests.football-data.org/laliga.png",
+            "normalized": "primera division"
+          },
+          "home": {
+            "id": 87,
+            "idProvider": "football-data",
+            "name": "Rayo Vallecano",
+            "fullName": "Rayo Vallecano de Madrid",
+            "crest": "https://crests.football-data.org/87.png",
+            "normalized": "rayo vallecano"
+          },
+          "away": {
+            "id": 77,
+            "idProvider": "football-data",
+            "name": "Athletic",
+            "fullName": "Athletic Club",
+            "crest": "https://crests.football-data.org/77.png",
+            "normalized": "athletic"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:562000",
+          "date": "2026-12-09",
+          "kickoff": "16:45",
+          "utcDate": "2026-12-09T19:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 2016,
+            "idProvider": "football-data",
+            "code": "ELC",
+            "name": "Championship",
+            "logo": "https://crests.football-data.org/ELC.png",
+            "normalized": "championship"
+          },
+          "home": {
+            "id": 342,
+            "idProvider": "football-data",
+            "name": "Derby County",
+            "fullName": "Derby County FC",
+            "crest": "https://crests.football-data.org/342.png",
+            "normalized": "derby county"
+          },
+          "away": {
+            "id": 387,
+            "idProvider": "football-data",
+            "name": "Bristol City",
+            "fullName": "Bristol City FC",
+            "crest": "https://crests.football-data.org/387.png",
+            "normalized": "bristol city"
+          },
+          "sources": [
+            "football-data",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:561999",
+          "date": "2026-12-09",
+          "kickoff": "16:45",
+          "utcDate": "2026-12-09T19:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 2016,
+            "idProvider": "football-data",
+            "code": "ELC",
+            "name": "Championship",
+            "logo": "https://crests.football-data.org/ELC.png",
+            "normalized": "championship"
+          },
+          "home": {
+            "id": 1126,
+            "idProvider": "football-data",
+            "name": "Lincoln City",
+            "fullName": "Lincoln City FC",
+            "crest": "https://crests.football-data.org/1126.png",
+            "normalized": "lincoln city"
+          },
+          "away": {
+            "id": 70,
+            "idProvider": "football-data",
+            "name": "Stoke",
+            "fullName": "Stoke City FC",
+            "crest": "https://crests.football-data.org/70.png",
+            "normalized": "stoke"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "of:cf00ac16bc34e407",
+          "date": "2026-12-09",
+          "kickoff": "16:45",
+          "utcDate": "2026-12-09T19:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "ELC",
+            "name": "Championship",
+            "logo": "https://crests.football-data.org/ELC.png",
+            "normalized": "championship"
+          },
+          "home": {
+            "id": null,
+            "name": "Lincoln City FC",
+            "fullName": "Lincoln City FC",
+            "crest": null,
+            "normalized": "lincoln city"
+          },
+          "away": {
+            "id": null,
+            "name": "Stoke City FC",
+            "fullName": "Stoke City FC",
+            "crest": null,
+            "normalized": "stoke city"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "fd:561998",
+          "date": "2026-12-09",
+          "kickoff": "16:45",
+          "utcDate": "2026-12-09T19:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 2016,
+            "idProvider": "football-data",
+            "code": "ELC",
+            "name": "Championship",
+            "logo": "https://crests.football-data.org/ELC.png",
+            "normalized": "championship"
+          },
+          "home": {
+            "id": 1081,
+            "idProvider": "football-data",
+            "name": "Preston NE",
+            "fullName": "Preston North End FC",
+            "crest": "https://crests.football-data.org/1081.png",
+            "normalized": "preston ne"
+          },
+          "away": {
+            "id": 325,
+            "idProvider": "football-data",
+            "name": "Portsmouth",
+            "fullName": "Portsmouth FC",
+            "crest": "https://crests.football-data.org/325.png",
+            "normalized": "portsmouth"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "of:61baed263470669e",
+          "date": "2026-12-09",
+          "kickoff": "16:45",
+          "utcDate": "2026-12-09T19:45:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "ELC",
+            "name": "Championship",
+            "logo": "https://crests.football-data.org/ELC.png",
+            "normalized": "championship"
+          },
+          "home": {
+            "id": null,
+            "name": "Preston North End FC",
+            "fullName": "Preston North End FC",
+            "crest": null,
+            "normalized": "preston north end"
+          },
+          "away": {
+            "id": null,
+            "name": "Portsmouth FC",
+            "fullName": "Portsmouth FC",
+            "crest": null,
+            "normalized": "portsmouth"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "fd:561997",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 2016,
+            "idProvider": "football-data",
+            "code": "ELC",
+            "name": "Championship",
+            "logo": "https://crests.football-data.org/ELC.png",
+            "normalized": "championship"
+          },
+          "home": {
+            "id": 340,
+            "idProvider": "football-data",
+            "name": "Southampton",
+            "fullName": "Southampton FC",
+            "crest": "https://crests.football-data.org/340.png",
+            "normalized": "southampton"
+          },
+          "away": {
+            "id": 328,
+            "idProvider": "football-data",
+            "name": "Burnley",
+            "fullName": "Burnley FC",
+            "crest": "https://crests.football-data.org/328.png",
+            "normalized": "burnley"
+          },
+          "sources": [
+            "football-data",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:575280",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 57,
+            "idProvider": "football-data",
+            "name": "Arsenal",
+            "fullName": "Arsenal FC",
+            "crest": "https://crests.football-data.org/57.png",
+            "normalized": "arsenal"
+          },
+          "away": {
+            "id": 86,
+            "idProvider": "football-data",
+            "name": "Real Madrid",
+            "fullName": "Real Madrid CF",
+            "crest": "https://crests.football-data.org/86.png",
+            "normalized": "real madrid"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601043",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 18,
+            "idProvider": "bsd",
+            "name": "Arsenal",
+            "fullName": "Arsenal",
+            "crest": "https://crests.football-data.org/57.png",
+            "normalized": "arsenal"
+          },
+          "away": {
+            "id": 57,
+            "idProvider": "bsd",
+            "name": "Real Madrid",
+            "fullName": "Real Madrid",
+            "crest": "https://crests.football-data.org/86.png",
+            "normalized": "real madrid"
+          },
+          "sources": [
+            "bsd",
+            "openligadb"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601043,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "bsd:601066",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 92,
+            "idProvider": "bsd",
+            "name": "Borussia Dortmund",
+            "fullName": "Borussia Dortmund",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+            "normalized": "borussia dortmund"
+          },
+          "away": {
+            "id": 77,
+            "idProvider": "bsd",
+            "name": "Inter",
+            "fullName": "Inter",
+            "crest": "https://crests.football-data.org/108.png",
+            "normalized": "inter"
+          },
+          "sources": [
+            "bsd"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601066,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "oldb:87490",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 4946,
+            "idProvider": "openligadb",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 7,
+            "idProvider": "openligadb",
+            "name": "Borussia Dortmund",
+            "fullName": "Borussia Dortmund",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+            "normalized": "borussia dortmund"
+          },
+          "away": {
+            "id": 733,
+            "idProvider": "openligadb",
+            "name": "Inter Mailand",
+            "fullName": "Inter Mailand",
+            "crest": null,
+            "normalized": "inter mailand"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 87490,
+            "providerCompetitionId": 4946,
+            "shortcut": "ucl"
+          }
+        },
+        {
+          "id": "fd:575286",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 4,
+            "idProvider": "football-data",
+            "name": "Dortmund",
+            "fullName": "Borussia Dortmund",
+            "crest": "https://crests.football-data.org/4.png",
+            "normalized": "dortmund"
+          },
+          "away": {
+            "id": 108,
+            "idProvider": "football-data",
+            "name": "Inter",
+            "fullName": "FC Internazionale Milano",
+            "crest": "https://crests.football-data.org/108.png",
+            "normalized": "inter"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:575317",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 2016,
+            "idProvider": "football-data",
+            "name": "LASK",
+            "fullName": "LASK Linz",
+            "crest": "https://crests.football-data.org/2016.png",
+            "normalized": "lask"
+          },
+          "away": {
+            "id": 613,
+            "idProvider": "football-data",
+            "name": "Fenerbahçe",
+            "fullName": "Fenerbahçe SK",
+            "crest": "https://crests.football-data.org/613.png",
+            "normalized": "fenerbahce"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601134",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 1404,
+            "idProvider": "bsd",
+            "name": "LASK",
+            "fullName": "LASK",
+            "crest": "https://crests.football-data.org/2016.png",
+            "normalized": "lask"
+          },
+          "away": {
+            "id": 134,
+            "idProvider": "bsd",
+            "name": "Fenerbahçe",
+            "fullName": "Fenerbahçe",
+            "crest": "https://crests.football-data.org/613.png",
+            "normalized": "fenerbahce"
+          },
+          "sources": [
+            "bsd"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601134,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "oldb:87494",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 4946,
+            "idProvider": "openligadb",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 5139,
+            "idProvider": "openligadb",
+            "name": "LASK",
+            "fullName": "LASK",
+            "crest": "https://crests.football-data.org/2016.png",
+            "normalized": "lask"
+          },
+          "away": {
+            "id": 366,
+            "idProvider": "openligadb",
+            "name": "Fenerbahçe SK",
+            "fullName": "Fenerbahçe SK",
+            "crest": null,
+            "normalized": "fenerbahce sk"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 87494,
+            "providerCompetitionId": 4946,
+            "shortcut": "ucl"
+          }
+        },
+        {
+          "id": "fd:575295",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 64,
+            "idProvider": "football-data",
+            "name": "Liverpool",
+            "fullName": "Liverpool FC",
+            "crest": "https://crests.football-data.org/64.png",
+            "normalized": "liverpool"
+          },
+          "away": {
+            "id": 503,
+            "idProvider": "football-data",
+            "name": "Porto",
+            "fullName": "FC Porto",
+            "crest": "https://crests.football-data.org/503.png",
+            "normalized": "porto"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601052",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 1,
+            "idProvider": "bsd",
+            "name": "Liverpool FC",
+            "fullName": "Liverpool FC",
+            "crest": null,
+            "normalized": "liverpool"
+          },
+          "away": {
+            "id": 35,
+            "idProvider": "bsd",
+            "name": "FC Porto",
+            "fullName": "FC Porto",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+            "normalized": "porto"
+          },
+          "sources": [
+            "bsd",
+            "openligadb"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601052,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "fd:575290",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 674,
+            "idProvider": "football-data",
+            "name": "PSV",
+            "fullName": "PSV",
+            "crest": "https://crests.football-data.org/674.png",
+            "normalized": "psv"
+          },
+          "away": {
+            "id": 78,
+            "idProvider": "football-data",
+            "name": "Atleti",
+            "fullName": "Club Atlético de Madrid",
+            "crest": "https://crests.football-data.org/78.png",
+            "normalized": "atleti"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601095",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 115,
+            "idProvider": "bsd",
+            "name": "PSV Eindhoven",
+            "fullName": "PSV Eindhoven",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+            "normalized": "psv eindhoven"
+          },
+          "away": {
+            "id": 54,
+            "idProvider": "bsd",
+            "name": "Atlético Madrid",
+            "fullName": "Atlético Madrid",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+            "normalized": "atletico madrid"
+          },
+          "sources": [
+            "bsd",
+            "openligadb"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601095,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "fd:575315",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 546,
+            "idProvider": "football-data",
+            "name": "RC Lens",
+            "fullName": "Racing Club de Lens",
+            "crest": "https://crests.football-data.org/546.png",
+            "normalized": "rc lens"
+          },
+          "away": {
+            "id": 5721,
+            "idProvider": "football-data",
+            "name": "Bodø/Glimt",
+            "fullName": "FK Bodø/Glimt",
+            "crest": "https://crests.football-data.org/5721.png",
+            "normalized": "bod glimt"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601118",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 99,
+            "idProvider": "bsd",
+            "name": "RC Lens",
+            "fullName": "RC Lens",
+            "crest": "https://crests.football-data.org/546.png",
+            "normalized": "rc lens"
+          },
+          "away": {
+            "id": 121,
+            "idProvider": "bsd",
+            "name": "Bodø/Glimt",
+            "fullName": "Bodø/Glimt",
+            "crest": "https://crests.football-data.org/5721.png",
+            "normalized": "bod glimt"
+          },
+          "sources": [
+            "bsd"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601118,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "oldb:87493",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 4946,
+            "idProvider": "openligadb",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 5962,
+            "idProvider": "openligadb",
+            "name": "RC Lens",
+            "fullName": "RC Lens",
+            "crest": "https://crests.football-data.org/546.png",
+            "normalized": "rc lens"
+          },
+          "away": {
+            "id": 5707,
+            "idProvider": "openligadb",
+            "name": "FK Bodö/Glimt",
+            "fullName": "FK Bodö/Glimt",
+            "crest": null,
+            "normalized": "fk bodo glimt"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 87493,
+            "providerCompetitionId": 4946,
+            "shortcut": "ucl"
+          }
+        },
+        {
+          "id": "fd:575322",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2001,
+            "idProvider": "football-data",
+            "code": "CL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 10,
+            "idProvider": "football-data",
+            "name": "Stuttgart",
+            "fullName": "VfB Stuttgart",
+            "crest": "https://crests.football-data.org/10.png",
+            "normalized": "stuttgart"
+          },
+          "away": {
+            "id": 521,
+            "idProvider": "football-data",
+            "name": "Lille",
+            "fullName": "Lille OSC",
+            "crest": "https://crests.football-data.org/521.png",
+            "normalized": "lille"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:601145",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 7,
+            "idProvider": "bsd",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 84,
+            "idProvider": "bsd",
+            "name": "VfB Stuttgart",
+            "fullName": "VfB Stuttgart",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+            "normalized": "vfb stuttgart"
+          },
+          "away": {
+            "id": 106,
+            "idProvider": "bsd",
+            "name": "LOSC Lille",
+            "fullName": "LOSC Lille",
+            "crest": null,
+            "normalized": "losc lille"
+          },
+          "sources": [
+            "bsd"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 601145,
+            "providerLeagueId": 7,
+            "providerSeasonId": 1112
+          }
+        },
+        {
+          "id": "oldb:87495",
+          "date": "2026-12-09",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-09T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 4946,
+            "idProvider": "openligadb",
+            "code": "UCL",
+            "name": "UEFA Champions League",
+            "logo": "https://crests.football-data.org/CL.png",
+            "normalized": "uefa champions league"
+          },
+          "home": {
+            "id": 16,
+            "idProvider": "openligadb",
+            "name": "VfB Stuttgart",
+            "fullName": "VfB Stuttgart",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+            "normalized": "vfb stuttgart"
+          },
+          "away": {
+            "id": 1204,
+            "idProvider": "openligadb",
+            "name": "Lille OSC",
+            "fullName": "Lille OSC",
+            "crest": null,
+            "normalized": "lille osc"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 87495,
+            "providerCompetitionId": 4946,
+            "shortcut": "ucl"
+          }
+        }
+      ]
     }
   ],
   "matches": [
-    {
-      "id": "of:156af808631a7666",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "CA Paranaense",
-        "fullName": "CA Paranaense",
-        "crest": null,
-        "normalized": "paranaense"
-      },
-      "away": {
-        "id": null,
-        "name": "São Paulo FC",
-        "fullName": "São Paulo FC",
-        "crest": null,
-        "normalized": "sao paulo"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:7e13e586d9f41904",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "CR Flamengo",
-        "fullName": "CR Flamengo",
-        "crest": null,
-        "normalized": "flamengo"
-      },
-      "away": {
-        "id": null,
-        "name": "Chapecoense AF",
-        "fullName": "Chapecoense AF",
-        "crest": null,
-        "normalized": "chapecoense af"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:dae0484b498c8101",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "CR Vasco da Gama",
-        "fullName": "CR Vasco da Gama",
-        "crest": null,
-        "normalized": "vasco gama"
-      },
-      "away": {
-        "id": null,
-        "name": "EC Vitória",
-        "fullName": "EC Vitória",
-        "crest": null,
-        "normalized": "vitoria"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:203ee458bfddc070",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "Clube do Remo",
-        "fullName": "Clube do Remo",
-        "crest": null,
-        "normalized": "remo"
-      },
-      "away": {
-        "id": null,
-        "name": "SC Corinthians Paulista",
-        "fullName": "SC Corinthians Paulista",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Corinthians23022007_%28cropped%29.jpg/330px-Corinthians23022007_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "corinthians paulista"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:4015b0c97ef5aab0",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "Cruzeiro EC",
-        "fullName": "Cruzeiro EC",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cruzeiro_Esporte_Clube_%28logo%29.svg/330px-Cruzeiro_Esporte_Clube_%28logo%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "cruzeiro"
-      },
-      "away": {
-        "id": null,
-        "name": "SC Internacional",
-        "fullName": "SC Internacional",
-        "crest": null,
-        "normalized": "internacional"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:6082b4152004227a",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "EC Bahia",
-        "fullName": "EC Bahia",
-        "crest": null,
-        "normalized": "bahia"
-      },
-      "away": {
-        "id": null,
-        "name": "CA Mineiro",
-        "fullName": "CA Mineiro",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg/330px-Clube_Atl%C3%A9tico_Mineiro_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "mineiro"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:86f950701078c348",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "Grêmio FBPA",
-        "fullName": "Grêmio FBPA",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gremio_logo.svg/330px-Gremio_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "gremio fbpa"
-      },
-      "away": {
-        "id": null,
-        "name": "Mirassol FC",
-        "fullName": "Mirassol FC",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mirassol_FC_logo.png/330px-Mirassol_FC_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "mirassol"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:68e454b081d42dce",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "RB Bragantino",
-        "fullName": "RB Bragantino",
-        "crest": null,
-        "normalized": "rb bragantino"
-      },
-      "away": {
-        "id": null,
-        "name": "Fluminense FC",
-        "fullName": "Fluminense FC",
-        "crest": null,
-        "normalized": "fluminense"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:9cbeee7701d96095",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "SE Palmeiras",
-        "fullName": "SE Palmeiras",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Palmeiras_logo.svg/330px-Palmeiras_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "palmeiras"
-      },
-      "away": {
-        "id": null,
-        "name": "Coritiba FBC",
-        "fullName": "Coritiba FBC",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Coritiba_Foot_Ball_Club_logo.svg/330px-Coritiba_Foot_Ball_Club_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "coritiba"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:225b34ecbbf5cc0a",
-      "date": "2026-12-02",
-      "kickoff": "12:00",
-      "utcDate": "2026-12-02T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": null,
-        "name": "Santos FC",
-        "fullName": "Santos FC",
-        "crest": null,
-        "normalized": "santos"
-      },
-      "away": {
-        "id": null,
-        "name": "Botafogo FR",
-        "fullName": "Botafogo FR",
-        "crest": null,
-        "normalized": "botafogo fr"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "fd:564855",
-      "date": "2026-12-02",
-      "kickoff": "15:00",
-      "utcDate": "2026-12-02T18:00:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2014,
-        "idProvider": "football-data",
-        "code": "PD",
-        "name": "Primera Division",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "normalized": "primera division"
-      },
-      "home": {
-        "id": 92,
-        "idProvider": "football-data",
-        "name": "Real Sociedad",
-        "fullName": "Real Sociedad de Fútbol",
-        "crest": "https://crests.football-data.org/92.png",
-        "normalized": "real sociedad"
-      },
-      "away": {
-        "id": 86,
-        "idProvider": "football-data",
-        "name": "Real Madrid",
-        "fullName": "Real Madrid CF",
-        "crest": "https://crests.football-data.org/86.png",
-        "normalized": "real madrid"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560665",
-      "date": "2026-12-02",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 61,
-        "idProvider": "football-data",
-        "name": "Chelsea",
-        "fullName": "Chelsea FC",
-        "crest": "https://crests.football-data.org/61.png",
-        "normalized": "chelsea"
-      },
-      "away": {
-        "id": 354,
-        "idProvider": "football-data",
-        "name": "Crystal Palace",
-        "fullName": "Crystal Palace FC",
-        "crest": "https://crests.football-data.org/354.png",
-        "normalized": "crystal palace"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560664",
-      "date": "2026-12-02",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 322,
-        "idProvider": "football-data",
-        "name": "Hull City",
-        "fullName": "Hull City AFC",
-        "crest": "https://crests.football-data.org/322.png",
-        "normalized": "hull city"
-      },
-      "away": {
-        "id": 351,
-        "idProvider": "football-data",
-        "name": "Nottingham",
-        "fullName": "Nottingham Forest FC",
-        "crest": "https://crests.football-data.org/351.png",
-        "normalized": "nottingham"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "oldb:86654",
-      "date": "2026-12-02",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 5996,
-        "idProvider": "openligadb",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 8791,
-        "idProvider": "openligadb",
-        "name": "Hull City",
-        "fullName": "Hull City",
-        "crest": "https://crests.football-data.org/322.png",
-        "normalized": "hull city"
-      },
-      "away": {
-        "id": 8793,
-        "idProvider": "openligadb",
-        "name": "Nottingham Forest",
-        "fullName": "Nottingham Forest",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "normalized": "nottingham forest"
-      },
-      "sources": [
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 70,
-      "provenance": {
-        "provider": "openligadb",
-        "providerMatchId": 86654,
-        "providerCompetitionId": 5996,
-        "shortcut": "pl"
-      }
-    },
-    {
-      "id": "fd:560663",
-      "date": "2026-12-02",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 64,
-        "idProvider": "football-data",
-        "name": "Liverpool",
-        "fullName": "Liverpool FC",
-        "crest": "https://crests.football-data.org/64.png",
-        "normalized": "liverpool"
-      },
-      "away": {
-        "id": 71,
-        "idProvider": "football-data",
-        "name": "Sunderland",
-        "fullName": "Sunderland AFC",
-        "crest": "https://crests.football-data.org/71.png",
-        "normalized": "sunderland"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560669",
-      "date": "2026-12-02",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-02T19:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 65,
-        "idProvider": "football-data",
-        "name": "Man City",
-        "fullName": "Manchester City FC",
-        "crest": "https://crests.football-data.org/65.png",
-        "normalized": "man city"
-      },
-      "away": {
-        "id": 341,
-        "idProvider": "football-data",
-        "name": "Leeds United",
-        "fullName": "Leeds United FC",
-        "crest": "https://crests.football-data.org/341.png",
-        "normalized": "leeds united"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "of:7aba5669575100d7",
-      "date": "2026-12-02",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-02T20:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": null,
-        "name": "Coventry City FC",
-        "fullName": "Coventry City FC",
-        "crest": null,
-        "normalized": "coventry city"
-      },
-      "away": {
-        "id": null,
-        "name": "Ipswich Town FC",
-        "fullName": "Ipswich Town FC",
-        "crest": null,
-        "normalized": "ipswich town"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:d3edf82805494148",
-      "date": "2026-12-02",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-02T20:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": null,
-        "name": "Tottenham Hotspur FC",
-        "fullName": "Tottenham Hotspur FC",
-        "crest": null,
-        "normalized": "tottenham hotspur"
-      },
-      "away": {
-        "id": null,
-        "name": "Fulham FC",
-        "fullName": "Fulham FC",
-        "crest": null,
-        "normalized": "fulham"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "oldb:86649",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 5996,
-        "idProvider": "openligadb",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 2942,
-        "idProvider": "openligadb",
-        "name": "AFC Bournemouth",
-        "fullName": "AFC Bournemouth",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "normalized": "bournemouth"
-      },
-      "away": {
-        "id": 8790,
-        "idProvider": "openligadb",
-        "name": "Brighton & Hove Albion",
-        "fullName": "Brighton & Hove Albion",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "normalized": "brighton hove albion"
-      },
-      "sources": [
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 70,
-      "provenance": {
-        "provider": "openligadb",
-        "providerMatchId": 86649,
-        "providerCompetitionId": 5996,
-        "shortcut": "pl"
-      }
-    },
-    {
-      "id": "fd:560666",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 58,
-        "idProvider": "football-data",
-        "name": "Aston Villa",
-        "fullName": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png",
-        "normalized": "aston villa"
-      },
-      "away": {
-        "id": 62,
-        "idProvider": "football-data",
-        "name": "Everton",
-        "fullName": "Everton FC",
-        "crest": "https://crests.football-data.org/62.png",
-        "normalized": "everton"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560671",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 1044,
-        "idProvider": "football-data",
-        "name": "Bournemouth",
-        "fullName": "AFC Bournemouth",
-        "crest": "https://crests.football-data.org/bournemouth.png",
-        "normalized": "bournemouth"
-      },
-      "away": {
-        "id": 397,
-        "idProvider": "football-data",
-        "name": "Brighton Hove",
-        "fullName": "Brighton & Hove Albion FC",
-        "crest": "https://crests.football-data.org/397.png",
-        "normalized": "brighton hove"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560667",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 402,
-        "idProvider": "football-data",
-        "name": "Brentford",
-        "fullName": "Brentford FC",
-        "crest": "https://crests.football-data.org/402.png",
-        "normalized": "brentford"
-      },
-      "away": {
-        "id": 57,
-        "idProvider": "football-data",
-        "name": "Arsenal",
-        "fullName": "Arsenal FC",
-        "crest": "https://crests.football-data.org/57.png",
-        "normalized": "arsenal"
-      },
-      "sources": [
-        "football-data",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "oldb:86651",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 5996,
-        "idProvider": "openligadb",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 5967,
-        "idProvider": "openligadb",
-        "name": "Brentford F.C.",
-        "fullName": "Brentford F.C.",
-        "crest": null,
-        "normalized": "brentford f c"
-      },
-      "away": {
-        "id": 2617,
-        "idProvider": "openligadb",
-        "name": "FC Arsenal",
-        "fullName": "FC Arsenal",
-        "crest": null,
-        "normalized": "arsenal"
-      },
-      "sources": [
-        "openligadb"
-      ],
-      "sourcePriority": 70,
-      "provenance": {
-        "provider": "openligadb",
-        "providerMatchId": 86651,
-        "providerCompetitionId": 5996,
-        "shortcut": "pl"
-      }
-    },
-    {
-      "id": "fd:560670",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 67,
-        "idProvider": "football-data",
-        "name": "Newcastle",
-        "fullName": "Newcastle United FC",
-        "crest": "https://crests.football-data.org/67.png",
-        "normalized": "newcastle"
-      },
-      "away": {
-        "id": 66,
-        "idProvider": "football-data",
-        "name": "Man United",
-        "fullName": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png",
-        "normalized": "man united"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "oldb:86657",
-      "date": "2026-12-02",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-02T20:15:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 5996,
-        "idProvider": "openligadb",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 1075,
-        "idProvider": "openligadb",
-        "name": "Newcastle United FC",
-        "fullName": "Newcastle United FC",
-        "crest": null,
-        "normalized": "newcastle united"
-      },
-      "away": {
-        "id": 2556,
-        "idProvider": "openligadb",
-        "name": "Manchester United FC",
-        "fullName": "Manchester United FC",
-        "crest": null,
-        "normalized": "manchester united"
-      },
-      "sources": [
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 70,
-      "provenance": {
-        "provider": "openligadb",
-        "providerMatchId": 86657,
-        "providerCompetitionId": 5996,
-        "shortcut": "pl"
-      }
-    },
-    {
-      "id": "fd:564857",
-      "date": "2026-12-02",
-      "kickoff": "17:30",
-      "utcDate": "2026-12-02T20:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2014,
-        "idProvider": "football-data",
-        "code": "PD",
-        "name": "Primera Division",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "normalized": "primera division"
-      },
-      "home": {
-        "id": 81,
-        "idProvider": "football-data",
-        "name": "Barça",
-        "fullName": "FC Barcelona",
-        "crest": "https://crests.football-data.org/81.png",
-        "normalized": "barca"
-      },
-      "away": {
-        "id": 78,
-        "idProvider": "football-data",
-        "name": "Atleti",
-        "fullName": "Club Atlético de Madrid",
-        "crest": "https://crests.football-data.org/78.png",
-        "normalized": "atleti"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "bsd:7364",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 9,
-        "idProvider": "bsd",
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": 371,
-        "idProvider": "bsd",
-        "name": "Athletico",
-        "fullName": "Athletico",
-        "crest": null,
-        "normalized": "athletico"
-      },
-      "away": {
-        "id": 158,
-        "idProvider": "bsd",
-        "name": "São Paulo",
-        "fullName": "São Paulo",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
-        "normalized": "sao paulo"
-      },
-      "sources": [
-        "bsd"
-      ],
-      "sourcePriority": 80,
-      "provenance": {
-        "provider": "bsd",
-        "providerEventId": 7364,
-        "providerLeagueId": 9,
-        "providerSeasonId": 28
-      }
-    },
-    {
-      "id": "bsd:7365",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 9,
-        "idProvider": "bsd",
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": 166,
-        "idProvider": "bsd",
-        "name": "Bahia",
-        "fullName": "Bahia",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-        "normalized": "bahia"
-      },
-      "away": {
-        "id": 155,
-        "idProvider": "bsd",
-        "name": "Atlético Mineiro",
-        "fullName": "Atlético Mineiro",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-        "normalized": "atletico mineiro"
-      },
-      "sources": [
-        "bsd"
-      ],
-      "sourcePriority": 80,
-      "provenance": {
-        "provider": "bsd",
-        "providerEventId": 7365,
-        "providerLeagueId": 9,
-        "providerSeasonId": 28
-      }
-    },
-    {
-      "id": "bsd:7370",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 9,
-        "idProvider": "bsd",
-        "code": "BSA",
-        "name": "Brasileirão Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "brasileirao serie a"
-      },
-      "home": {
-        "id": 168,
-        "idProvider": "bsd",
-        "name": "Red Bull Bragantino",
-        "fullName": "Red Bull Bragantino",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
-        "normalized": "red bull bragantino"
-      },
-      "away": {
-        "id": 153,
-        "idProvider": "bsd",
-        "name": "Fluminense",
-        "fullName": "Fluminense",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
-        "normalized": "fluminense"
-      },
-      "sources": [
-        "bsd"
-      ],
-      "sourcePriority": 80,
-      "provenance": {
-        "provider": "bsd",
-        "providerEventId": 7370,
-        "providerLeagueId": 9,
-        "providerSeasonId": 28
-      }
-    },
-    {
-      "id": "fd:555111",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1777,
-        "idProvider": "football-data",
-        "name": "Bahia",
-        "fullName": "EC Bahia",
-        "crest": "https://crests.football-data.org/1777.png",
-        "normalized": "bahia"
-      },
-      "away": {
-        "id": 1766,
-        "idProvider": "football-data",
-        "name": "Mineiro",
-        "fullName": "CA Mineiro",
-        "crest": "https://crests.football-data.org/1766.png",
-        "normalized": "mineiro"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555112",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 4286,
-        "idProvider": "football-data",
-        "name": "Bragantino",
-        "fullName": "RB Bragantino",
-        "crest": "https://crests.football-data.org/4286.png",
-        "normalized": "bragantino"
-      },
-      "away": {
-        "id": 1765,
-        "idProvider": "football-data",
-        "name": "Fluminense",
-        "fullName": "Fluminense FC",
-        "crest": "https://crests.football-data.org/1765.png",
-        "normalized": "fluminense"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555117",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 4287,
-        "idProvider": "football-data",
-        "name": "Clube do Remo",
-        "fullName": "Clube do Remo",
-        "crest": "https://crests.football-data.org/4287.png",
-        "normalized": "remo"
-      },
-      "away": {
-        "id": 1779,
-        "idProvider": "football-data",
-        "name": "Corinthians",
-        "fullName": "SC Corinthians Paulista",
-        "crest": "https://crests.football-data.org/1779.png",
-        "normalized": "corinthians"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555113",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1771,
-        "idProvider": "football-data",
-        "name": "Cruzeiro",
-        "fullName": "Cruzeiro EC",
-        "crest": "https://crests.football-data.org/1771.png",
-        "normalized": "cruzeiro"
-      },
-      "away": {
-        "id": 6684,
-        "idProvider": "football-data",
-        "name": "Internacional",
-        "fullName": "SC Internacional",
-        "crest": "https://crests.football-data.org/6684.png",
-        "normalized": "internacional"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555114",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1783,
-        "idProvider": "football-data",
-        "name": "Flamengo",
-        "fullName": "CR Flamengo",
-        "crest": "https://crests.football-data.org/1783.png",
-        "normalized": "flamengo"
-      },
-      "away": {
-        "id": 1772,
-        "idProvider": "football-data",
-        "name": "Chapecoense",
-        "fullName": "Chapecoense AF",
-        "crest": "https://crests.football-data.org/1772_large.png",
-        "normalized": "chapecoense"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555115",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1767,
-        "idProvider": "football-data",
-        "name": "Grêmio",
-        "fullName": "Grêmio FBPA",
-        "crest": "https://crests.football-data.org/1767.png",
-        "normalized": "gremio"
-      },
-      "away": {
-        "id": 4364,
-        "idProvider": "football-data",
-        "name": "Mirassol",
-        "fullName": "Mirassol FC",
-        "crest": "https://crests.football-data.org/4364.png",
-        "normalized": "mirassol"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555116",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1769,
-        "idProvider": "football-data",
-        "name": "Palmeiras",
-        "fullName": "SE Palmeiras",
-        "crest": "https://crests.football-data.org/1769.png",
-        "normalized": "palmeiras"
-      },
-      "away": {
-        "id": 4241,
-        "idProvider": "football-data",
-        "name": "Coritiba",
-        "fullName": "Coritiba FBC",
-        "crest": "https://crests.football-data.org/4241.png",
-        "normalized": "coritiba"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555110",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1768,
-        "idProvider": "football-data",
-        "name": "Paranaense",
-        "fullName": "CA Paranaense",
-        "crest": "https://crests.football-data.org/1768.png",
-        "normalized": "paranaense"
-      },
-      "away": {
-        "id": 1776,
-        "idProvider": "football-data",
-        "name": "São Paulo",
-        "fullName": "São Paulo FC",
-        "crest": "https://crests.football-data.org/1776.png",
-        "normalized": "sao paulo"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555118",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 6685,
-        "idProvider": "football-data",
-        "name": "Santos",
-        "fullName": "Santos FC",
-        "crest": "https://crests.football-data.org/6685.png",
-        "normalized": "santos"
-      },
-      "away": {
-        "id": 1770,
-        "idProvider": "football-data",
-        "name": "Botafogo",
-        "fullName": "Botafogo FR",
-        "crest": "https://crests.football-data.org/1770.png",
-        "normalized": "botafogo"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:555119",
-      "date": "2026-12-02",
-      "kickoff": "21:30",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2013,
-        "idProvider": "football-data",
-        "code": "BSA",
-        "name": "Campeonato Brasileiro Série A",
-        "logo": "https://crests.football-data.org/bsa.png",
-        "normalized": "campeonato brasileiro serie a"
-      },
-      "home": {
-        "id": 1780,
-        "idProvider": "football-data",
-        "name": "Vasco da Gama",
-        "fullName": "CR Vasco da Gama",
-        "crest": "https://crests.football-data.org/1780.png",
-        "normalized": "vasco gama"
-      },
-      "away": {
-        "id": 1782,
-        "idProvider": "football-data",
-        "name": "Vitória",
-        "fullName": "EC Vitória",
-        "crest": "https://crests.football-data.org/1782.png",
-        "normalized": "vitoria"
-      },
-      "sources": [
-        "football-data",
-        "bsd"
-      ],
-      "sourcePriority": 100
-    },
     {
       "id": "fd:560662",
       "date": "2026-12-03",
@@ -18347,6 +16741,1180 @@
         "openfootball"
       ],
       "sourcePriority": 50
+    },
+    {
+      "id": "fd:575422",
+      "date": "2026-12-09",
+      "kickoff": "14:45",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 90,
+        "idProvider": "football-data",
+        "name": "Real Betis",
+        "fullName": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png",
+        "normalized": "real betis"
+      },
+      "away": {
+        "id": 7397,
+        "idProvider": "football-data",
+        "name": "Como 1907",
+        "fullName": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png",
+        "normalized": "como 1907"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601082",
+      "date": "2026-12-09",
+      "kickoff": "14:45",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 56,
+        "idProvider": "bsd",
+        "name": "Real Betis",
+        "fullName": "Real Betis",
+        "crest": "https://crests.football-data.org/90.png",
+        "normalized": "real betis"
+      },
+      "away": {
+        "id": 69,
+        "idProvider": "bsd",
+        "name": "Como",
+        "fullName": "Como",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "normalized": "como"
+      },
+      "sources": [
+        "bsd"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601082,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "oldb:87487",
+      "date": "2026-12-09",
+      "kickoff": "14:45",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 4946,
+        "idProvider": "openligadb",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 1804,
+        "idProvider": "openligadb",
+        "name": "Real Betis",
+        "fullName": "Real Betis",
+        "crest": "https://crests.football-data.org/90.png",
+        "normalized": "real betis"
+      },
+      "away": {
+        "id": 8787,
+        "idProvider": "openligadb",
+        "name": "Como 1907",
+        "fullName": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png",
+        "normalized": "como 1907"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 87487,
+        "providerCompetitionId": 4946,
+        "shortcut": "ucl"
+      }
+    },
+    {
+      "id": "fd:575423",
+      "date": "2026-12-09",
+      "kickoff": "14:45",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 7509,
+        "idProvider": "football-data",
+        "name": "Sl. Bratislava",
+        "fullName": "ŠK Slovan Bratislava",
+        "crest": "https://crests.football-data.org/7509.png",
+        "normalized": "sl bratislava"
+      },
+      "away": {
+        "id": 1887,
+        "idProvider": "football-data",
+        "name": "Shaktar",
+        "fullName": "FK Shakhtar Donetsk",
+        "crest": "https://crests.football-data.org/1887.png",
+        "normalized": "shaktar"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "oldb:87488",
+      "date": "2026-12-09",
+      "kickoff": "14:45",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 4946,
+        "idProvider": "openligadb",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 5699,
+        "idProvider": "openligadb",
+        "name": "Slovan Bratislava",
+        "fullName": "Slovan Bratislava",
+        "crest": null,
+        "normalized": "slovan bratislava"
+      },
+      "away": {
+        "id": 1186,
+        "idProvider": "openligadb",
+        "name": "Shakhtar Donetsk",
+        "fullName": "Shakhtar Donetsk",
+        "crest": null,
+        "normalized": "shakhtar donetsk"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 87488,
+        "providerCompetitionId": 4946,
+        "shortcut": "ucl"
+      }
+    },
+    {
+      "id": "bsd:601164",
+      "date": "2026-12-09",
+      "kickoff": "14:45",
+      "utcDate": "2026-12-09T17:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 374,
+        "idProvider": "bsd",
+        "name": "ŠK Slovan Bratislava",
+        "fullName": "ŠK Slovan Bratislava",
+        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/SK_Slovan_Bratislava_logo.svg/330px-SK_Slovan_Bratislava_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "normalized": "sk slovan bratislava"
+      },
+      "away": {
+        "id": 402,
+        "idProvider": "bsd",
+        "name": "Shakhtar Donetsk",
+        "fullName": "Shakhtar Donetsk",
+        "crest": null,
+        "normalized": "shakhtar donetsk"
+      },
+      "sources": [
+        "bsd"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601164,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "fd:564698",
+      "date": "2026-12-09",
+      "kickoff": "16:00",
+      "utcDate": "2026-12-09T19:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2014,
+        "idProvider": "football-data",
+        "code": "PD",
+        "name": "Primera Division",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "normalized": "primera division"
+      },
+      "home": {
+        "id": 87,
+        "idProvider": "football-data",
+        "name": "Rayo Vallecano",
+        "fullName": "Rayo Vallecano de Madrid",
+        "crest": "https://crests.football-data.org/87.png",
+        "normalized": "rayo vallecano"
+      },
+      "away": {
+        "id": 77,
+        "idProvider": "football-data",
+        "name": "Athletic",
+        "fullName": "Athletic Club",
+        "crest": "https://crests.football-data.org/77.png",
+        "normalized": "athletic"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:562000",
+      "date": "2026-12-09",
+      "kickoff": "16:45",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 2016,
+        "idProvider": "football-data",
+        "code": "ELC",
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "normalized": "championship"
+      },
+      "home": {
+        "id": 342,
+        "idProvider": "football-data",
+        "name": "Derby County",
+        "fullName": "Derby County FC",
+        "crest": "https://crests.football-data.org/342.png",
+        "normalized": "derby county"
+      },
+      "away": {
+        "id": 387,
+        "idProvider": "football-data",
+        "name": "Bristol City",
+        "fullName": "Bristol City FC",
+        "crest": "https://crests.football-data.org/387.png",
+        "normalized": "bristol city"
+      },
+      "sources": [
+        "football-data",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:561999",
+      "date": "2026-12-09",
+      "kickoff": "16:45",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 2016,
+        "idProvider": "football-data",
+        "code": "ELC",
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "normalized": "championship"
+      },
+      "home": {
+        "id": 1126,
+        "idProvider": "football-data",
+        "name": "Lincoln City",
+        "fullName": "Lincoln City FC",
+        "crest": "https://crests.football-data.org/1126.png",
+        "normalized": "lincoln city"
+      },
+      "away": {
+        "id": 70,
+        "idProvider": "football-data",
+        "name": "Stoke",
+        "fullName": "Stoke City FC",
+        "crest": "https://crests.football-data.org/70.png",
+        "normalized": "stoke"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "of:cf00ac16bc34e407",
+      "date": "2026-12-09",
+      "kickoff": "16:45",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "ELC",
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "normalized": "championship"
+      },
+      "home": {
+        "id": null,
+        "name": "Lincoln City FC",
+        "fullName": "Lincoln City FC",
+        "crest": null,
+        "normalized": "lincoln city"
+      },
+      "away": {
+        "id": null,
+        "name": "Stoke City FC",
+        "fullName": "Stoke City FC",
+        "crest": null,
+        "normalized": "stoke city"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "fd:561998",
+      "date": "2026-12-09",
+      "kickoff": "16:45",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 2016,
+        "idProvider": "football-data",
+        "code": "ELC",
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "normalized": "championship"
+      },
+      "home": {
+        "id": 1081,
+        "idProvider": "football-data",
+        "name": "Preston NE",
+        "fullName": "Preston North End FC",
+        "crest": "https://crests.football-data.org/1081.png",
+        "normalized": "preston ne"
+      },
+      "away": {
+        "id": 325,
+        "idProvider": "football-data",
+        "name": "Portsmouth",
+        "fullName": "Portsmouth FC",
+        "crest": "https://crests.football-data.org/325.png",
+        "normalized": "portsmouth"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "of:61baed263470669e",
+      "date": "2026-12-09",
+      "kickoff": "16:45",
+      "utcDate": "2026-12-09T19:45:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "ELC",
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "normalized": "championship"
+      },
+      "home": {
+        "id": null,
+        "name": "Preston North End FC",
+        "fullName": "Preston North End FC",
+        "crest": null,
+        "normalized": "preston north end"
+      },
+      "away": {
+        "id": null,
+        "name": "Portsmouth FC",
+        "fullName": "Portsmouth FC",
+        "crest": null,
+        "normalized": "portsmouth"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "fd:561997",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 2016,
+        "idProvider": "football-data",
+        "code": "ELC",
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png",
+        "normalized": "championship"
+      },
+      "home": {
+        "id": 340,
+        "idProvider": "football-data",
+        "name": "Southampton",
+        "fullName": "Southampton FC",
+        "crest": "https://crests.football-data.org/340.png",
+        "normalized": "southampton"
+      },
+      "away": {
+        "id": 328,
+        "idProvider": "football-data",
+        "name": "Burnley",
+        "fullName": "Burnley FC",
+        "crest": "https://crests.football-data.org/328.png",
+        "normalized": "burnley"
+      },
+      "sources": [
+        "football-data",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:575280",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 57,
+        "idProvider": "football-data",
+        "name": "Arsenal",
+        "fullName": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png",
+        "normalized": "arsenal"
+      },
+      "away": {
+        "id": 86,
+        "idProvider": "football-data",
+        "name": "Real Madrid",
+        "fullName": "Real Madrid CF",
+        "crest": "https://crests.football-data.org/86.png",
+        "normalized": "real madrid"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601043",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 18,
+        "idProvider": "bsd",
+        "name": "Arsenal",
+        "fullName": "Arsenal",
+        "crest": "https://crests.football-data.org/57.png",
+        "normalized": "arsenal"
+      },
+      "away": {
+        "id": 57,
+        "idProvider": "bsd",
+        "name": "Real Madrid",
+        "fullName": "Real Madrid",
+        "crest": "https://crests.football-data.org/86.png",
+        "normalized": "real madrid"
+      },
+      "sources": [
+        "bsd",
+        "openligadb"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601043,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "bsd:601066",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 92,
+        "idProvider": "bsd",
+        "name": "Borussia Dortmund",
+        "fullName": "Borussia Dortmund",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "normalized": "borussia dortmund"
+      },
+      "away": {
+        "id": 77,
+        "idProvider": "bsd",
+        "name": "Inter",
+        "fullName": "Inter",
+        "crest": "https://crests.football-data.org/108.png",
+        "normalized": "inter"
+      },
+      "sources": [
+        "bsd"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601066,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "oldb:87490",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 4946,
+        "idProvider": "openligadb",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 7,
+        "idProvider": "openligadb",
+        "name": "Borussia Dortmund",
+        "fullName": "Borussia Dortmund",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "normalized": "borussia dortmund"
+      },
+      "away": {
+        "id": 733,
+        "idProvider": "openligadb",
+        "name": "Inter Mailand",
+        "fullName": "Inter Mailand",
+        "crest": null,
+        "normalized": "inter mailand"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 87490,
+        "providerCompetitionId": 4946,
+        "shortcut": "ucl"
+      }
+    },
+    {
+      "id": "fd:575286",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 4,
+        "idProvider": "football-data",
+        "name": "Dortmund",
+        "fullName": "Borussia Dortmund",
+        "crest": "https://crests.football-data.org/4.png",
+        "normalized": "dortmund"
+      },
+      "away": {
+        "id": 108,
+        "idProvider": "football-data",
+        "name": "Inter",
+        "fullName": "FC Internazionale Milano",
+        "crest": "https://crests.football-data.org/108.png",
+        "normalized": "inter"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:575317",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 2016,
+        "idProvider": "football-data",
+        "name": "LASK",
+        "fullName": "LASK Linz",
+        "crest": "https://crests.football-data.org/2016.png",
+        "normalized": "lask"
+      },
+      "away": {
+        "id": 613,
+        "idProvider": "football-data",
+        "name": "Fenerbahçe",
+        "fullName": "Fenerbahçe SK",
+        "crest": "https://crests.football-data.org/613.png",
+        "normalized": "fenerbahce"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601134",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 1404,
+        "idProvider": "bsd",
+        "name": "LASK",
+        "fullName": "LASK",
+        "crest": "https://crests.football-data.org/2016.png",
+        "normalized": "lask"
+      },
+      "away": {
+        "id": 134,
+        "idProvider": "bsd",
+        "name": "Fenerbahçe",
+        "fullName": "Fenerbahçe",
+        "crest": "https://crests.football-data.org/613.png",
+        "normalized": "fenerbahce"
+      },
+      "sources": [
+        "bsd"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601134,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "oldb:87494",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 4946,
+        "idProvider": "openligadb",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 5139,
+        "idProvider": "openligadb",
+        "name": "LASK",
+        "fullName": "LASK",
+        "crest": "https://crests.football-data.org/2016.png",
+        "normalized": "lask"
+      },
+      "away": {
+        "id": 366,
+        "idProvider": "openligadb",
+        "name": "Fenerbahçe SK",
+        "fullName": "Fenerbahçe SK",
+        "crest": null,
+        "normalized": "fenerbahce sk"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 87494,
+        "providerCompetitionId": 4946,
+        "shortcut": "ucl"
+      }
+    },
+    {
+      "id": "fd:575295",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 64,
+        "idProvider": "football-data",
+        "name": "Liverpool",
+        "fullName": "Liverpool FC",
+        "crest": "https://crests.football-data.org/64.png",
+        "normalized": "liverpool"
+      },
+      "away": {
+        "id": 503,
+        "idProvider": "football-data",
+        "name": "Porto",
+        "fullName": "FC Porto",
+        "crest": "https://crests.football-data.org/503.png",
+        "normalized": "porto"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601052",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 1,
+        "idProvider": "bsd",
+        "name": "Liverpool FC",
+        "fullName": "Liverpool FC",
+        "crest": null,
+        "normalized": "liverpool"
+      },
+      "away": {
+        "id": 35,
+        "idProvider": "bsd",
+        "name": "FC Porto",
+        "fullName": "FC Porto",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+        "normalized": "porto"
+      },
+      "sources": [
+        "bsd",
+        "openligadb"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601052,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "fd:575290",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 674,
+        "idProvider": "football-data",
+        "name": "PSV",
+        "fullName": "PSV",
+        "crest": "https://crests.football-data.org/674.png",
+        "normalized": "psv"
+      },
+      "away": {
+        "id": 78,
+        "idProvider": "football-data",
+        "name": "Atleti",
+        "fullName": "Club Atlético de Madrid",
+        "crest": "https://crests.football-data.org/78.png",
+        "normalized": "atleti"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601095",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 115,
+        "idProvider": "bsd",
+        "name": "PSV Eindhoven",
+        "fullName": "PSV Eindhoven",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+        "normalized": "psv eindhoven"
+      },
+      "away": {
+        "id": 54,
+        "idProvider": "bsd",
+        "name": "Atlético Madrid",
+        "fullName": "Atlético Madrid",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "normalized": "atletico madrid"
+      },
+      "sources": [
+        "bsd",
+        "openligadb"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601095,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "fd:575315",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 546,
+        "idProvider": "football-data",
+        "name": "RC Lens",
+        "fullName": "Racing Club de Lens",
+        "crest": "https://crests.football-data.org/546.png",
+        "normalized": "rc lens"
+      },
+      "away": {
+        "id": 5721,
+        "idProvider": "football-data",
+        "name": "Bodø/Glimt",
+        "fullName": "FK Bodø/Glimt",
+        "crest": "https://crests.football-data.org/5721.png",
+        "normalized": "bod glimt"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601118",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 99,
+        "idProvider": "bsd",
+        "name": "RC Lens",
+        "fullName": "RC Lens",
+        "crest": "https://crests.football-data.org/546.png",
+        "normalized": "rc lens"
+      },
+      "away": {
+        "id": 121,
+        "idProvider": "bsd",
+        "name": "Bodø/Glimt",
+        "fullName": "Bodø/Glimt",
+        "crest": "https://crests.football-data.org/5721.png",
+        "normalized": "bod glimt"
+      },
+      "sources": [
+        "bsd"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601118,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "oldb:87493",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 4946,
+        "idProvider": "openligadb",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 5962,
+        "idProvider": "openligadb",
+        "name": "RC Lens",
+        "fullName": "RC Lens",
+        "crest": "https://crests.football-data.org/546.png",
+        "normalized": "rc lens"
+      },
+      "away": {
+        "id": 5707,
+        "idProvider": "openligadb",
+        "name": "FK Bodö/Glimt",
+        "fullName": "FK Bodö/Glimt",
+        "crest": null,
+        "normalized": "fk bodo glimt"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 87493,
+        "providerCompetitionId": 4946,
+        "shortcut": "ucl"
+      }
+    },
+    {
+      "id": "fd:575322",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2001,
+        "idProvider": "football-data",
+        "code": "CL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 10,
+        "idProvider": "football-data",
+        "name": "Stuttgart",
+        "fullName": "VfB Stuttgart",
+        "crest": "https://crests.football-data.org/10.png",
+        "normalized": "stuttgart"
+      },
+      "away": {
+        "id": 521,
+        "idProvider": "football-data",
+        "name": "Lille",
+        "fullName": "Lille OSC",
+        "crest": "https://crests.football-data.org/521.png",
+        "normalized": "lille"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:601145",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 7,
+        "idProvider": "bsd",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 84,
+        "idProvider": "bsd",
+        "name": "VfB Stuttgart",
+        "fullName": "VfB Stuttgart",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "normalized": "vfb stuttgart"
+      },
+      "away": {
+        "id": 106,
+        "idProvider": "bsd",
+        "name": "LOSC Lille",
+        "fullName": "LOSC Lille",
+        "crest": null,
+        "normalized": "losc lille"
+      },
+      "sources": [
+        "bsd"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 601145,
+        "providerLeagueId": 7,
+        "providerSeasonId": 1112
+      }
+    },
+    {
+      "id": "oldb:87495",
+      "date": "2026-12-09",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 4946,
+        "idProvider": "openligadb",
+        "code": "UCL",
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png",
+        "normalized": "uefa champions league"
+      },
+      "home": {
+        "id": 16,
+        "idProvider": "openligadb",
+        "name": "VfB Stuttgart",
+        "fullName": "VfB Stuttgart",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+        "normalized": "vfb stuttgart"
+      },
+      "away": {
+        "id": 1204,
+        "idProvider": "openligadb",
+        "name": "Lille OSC",
+        "fullName": "Lille OSC",
+        "crest": null,
+        "normalized": "lille osc"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 87495,
+        "providerCompetitionId": 4946,
+        "shortcut": "ucl"
+      }
     }
   ]
 }
