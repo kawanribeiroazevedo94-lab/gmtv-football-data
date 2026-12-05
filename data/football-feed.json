@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T13:26:35.200007Z",
+  "generatedAt": "2026-12-05T21:57:35.530398Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-05",
@@ -160,7 +160,7 @@
     {
       "date": "2026-12-05",
       "label": "HOJE",
-      "count": 91,
+      "count": 92,
       "matches": [
         {
           "id": "of:1b985e1f917245da",
@@ -743,7 +743,7 @@
           "date": "2026-12-05",
           "kickoff": "09:00",
           "utcDate": "2026-12-05T12:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 94,
             "idProvider": "bsd",
@@ -785,7 +785,7 @@
           "date": "2026-12-05",
           "kickoff": "09:00",
           "utcDate": "2026-12-05T12:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 94,
             "idProvider": "bsd",
@@ -826,7 +826,7 @@
           "date": "2026-12-05",
           "kickoff": "09:00",
           "utcDate": "2026-12-05T12:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 4938,
             "idProvider": "openligadb",
@@ -867,7 +867,7 @@
           "date": "2026-12-05",
           "kickoff": "09:00",
           "utcDate": "2026-12-05T12:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 94,
             "idProvider": "bsd",
@@ -909,7 +909,7 @@
           "date": "2026-12-05",
           "kickoff": "09:30",
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -976,7 +976,7 @@
           "date": "2026-12-05",
           "kickoff": "09:30",
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1043,7 +1043,7 @@
           "date": "2026-12-05",
           "kickoff": "09:30",
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1079,7 +1079,7 @@
           "date": "2026-12-05",
           "kickoff": "09:30",
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1114,7 +1114,7 @@
           "date": "2026-12-05",
           "kickoff": "09:30",
           "utcDate": "2026-12-05T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -1150,7 +1150,7 @@
           "date": "2026-12-05",
           "kickoff": "10:00",
           "utcDate": "2026-12-05T13:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "id": 2014,
             "idProvider": "football-data",
@@ -1185,7 +1185,7 @@
           "date": "2026-12-05",
           "kickoff": "11:00",
           "utcDate": "2026-12-05T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2019,
             "idProvider": "football-data",
@@ -1220,7 +1220,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 5,
             "idProvider": "bsd",
@@ -1262,7 +1262,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2002,
             "idProvider": "football-data",
@@ -1299,7 +1299,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 5,
             "idProvider": "bsd",
@@ -1340,7 +1340,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 4937,
             "idProvider": "openligadb",
@@ -1381,7 +1381,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2002,
             "idProvider": "football-data",
@@ -1416,7 +1416,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2002,
             "idProvider": "football-data",
@@ -1451,7 +1451,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2002,
             "idProvider": "football-data",
@@ -1486,7 +1486,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 5,
             "idProvider": "bsd",
@@ -1528,7 +1528,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 5,
             "idProvider": "bsd",
@@ -1570,7 +1570,7 @@
           "date": "2026-12-05",
           "kickoff": "11:30",
           "utcDate": "2026-12-05T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2002,
             "idProvider": "football-data",
@@ -1605,7 +1605,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1672,7 +1672,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1739,7 +1739,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1806,7 +1806,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1873,7 +1873,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -1972,7 +1972,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -2039,7 +2039,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -2076,7 +2076,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -2209,7 +2209,7 @@
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -2242,41 +2242,46 @@
           "sourcePriority": 100
         },
         {
-          "id": "fd:560673",
+          "id": "oldb:86665",
           "date": "2026-12-05",
           "kickoff": "12:00",
           "utcDate": "2026-12-05T15:00:00Z",
-          "status": "TIMED",
+          "status": "SCHEDULED",
           "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
+            "id": 5996,
+            "idProvider": "openligadb",
             "code": "PL",
             "name": "Premier League",
             "logo": "https://crests.football-data.org/PL.png",
             "normalized": "premier league"
           },
           "home": {
-            "id": 66,
-            "idProvider": "football-data",
-            "name": "Man United",
+            "id": 2556,
+            "idProvider": "openligadb",
+            "name": "Manchester United FC",
             "fullName": "Manchester United FC",
-            "crest": "https://crests.football-data.org/66.png",
-            "normalized": "man united"
+            "crest": null,
+            "normalized": "manchester united"
           },
           "away": {
-            "id": 1076,
-            "idProvider": "football-data",
+            "id": 8795,
+            "idProvider": "openligadb",
             "name": "Coventry City",
-            "fullName": "Coventry City FC",
+            "fullName": "Coventry City",
             "crest": "https://crests.football-data.org/1076.png",
             "normalized": "coventry city"
           },
           "sources": [
-            "football-data",
             "openligadb",
             "openfootball"
           ],
-          "sourcePriority": 100
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 86665,
+            "providerCompetitionId": 5996,
+            "shortcut": "pl"
+          }
         },
         {
           "id": "of:c883b740c0fdf3c5",
@@ -2379,7 +2384,7 @@
           "date": "2026-12-05",
           "kickoff": "12:15",
           "utcDate": "2026-12-05T15:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2014,
             "idProvider": "football-data",
@@ -2414,7 +2419,7 @@
           "date": "2026-12-05",
           "kickoff": "12:30",
           "utcDate": "2026-12-05T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2003,
             "idProvider": "football-data",
@@ -2481,7 +2486,7 @@
           "date": "2026-12-05",
           "kickoff": "12:30",
           "utcDate": "2026-12-05T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2017,
             "idProvider": "football-data",
@@ -2516,7 +2521,7 @@
           "date": "2026-12-05",
           "kickoff": "13:15",
           "utcDate": "2026-12-05T16:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2015,
             "idProvider": "football-data",
@@ -2547,11 +2552,46 @@
           "sourcePriority": 100
         },
         {
+          "id": "fd:560673",
+          "date": "2026-12-05",
+          "kickoff": "13:35",
+          "utcDate": "2026-12-05T16:35:00Z",
+          "status": "FINISHED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 66,
+            "idProvider": "football-data",
+            "name": "Man United",
+            "fullName": "Manchester United FC",
+            "crest": "https://crests.football-data.org/66.png",
+            "normalized": "man united"
+          },
+          "away": {
+            "id": 1076,
+            "idProvider": "football-data",
+            "name": "Coventry City",
+            "fullName": "Coventry City FC",
+            "crest": "https://crests.football-data.org/1076.png",
+            "normalized": "coventry city"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
           "id": "fd:558501",
           "date": "2026-12-05",
           "kickoff": "14:00",
           "utcDate": "2026-12-05T17:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2019,
             "idProvider": "football-data",
@@ -2586,7 +2626,7 @@
           "date": "2026-12-05",
           "kickoff": "14:30",
           "utcDate": "2026-12-05T17:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 5,
             "idProvider": "bsd",
@@ -2628,7 +2668,7 @@
           "date": "2026-12-05",
           "kickoff": "14:30",
           "utcDate": "2026-12-05T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2002,
             "idProvider": "football-data",
@@ -2663,7 +2703,7 @@
           "date": "2026-12-05",
           "kickoff": "14:30",
           "utcDate": "2026-12-05T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -2739,7 +2779,7 @@
           "date": "2026-12-05",
           "kickoff": "14:30",
           "utcDate": "2026-12-05T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2014,
             "idProvider": "football-data",
@@ -2774,7 +2814,7 @@
           "date": "2026-12-05",
           "kickoff": "14:45",
           "utcDate": "2026-12-05T17:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2003,
             "idProvider": "football-data",
@@ -2841,7 +2881,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "utcDate": "2026-12-05T18:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2017,
             "idProvider": "football-data",
@@ -2876,7 +2916,7 @@
           "date": "2026-12-05",
           "kickoff": "16:00",
           "utcDate": "2026-12-05T19:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2003,
             "idProvider": "football-data",
@@ -2912,7 +2952,7 @@
           "date": "2026-12-05",
           "kickoff": "16:30",
           "utcDate": "2026-12-05T19:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 94,
             "idProvider": "bsd",
@@ -2954,7 +2994,7 @@
           "date": "2026-12-05",
           "kickoff": "16:45",
           "utcDate": "2026-12-05T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2015,
             "idProvider": "football-data",
@@ -2989,7 +3029,7 @@
           "date": "2026-12-05",
           "kickoff": "16:45",
           "utcDate": "2026-12-05T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2015,
             "idProvider": "football-data",
@@ -3024,7 +3064,7 @@
           "date": "2026-12-05",
           "kickoff": "16:45",
           "utcDate": "2026-12-05T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2015,
             "idProvider": "football-data",
@@ -3059,7 +3099,7 @@
           "date": "2026-12-05",
           "kickoff": "16:45",
           "utcDate": "2026-12-05T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2015,
             "idProvider": "football-data",
@@ -3094,7 +3134,7 @@
           "date": "2026-12-05",
           "kickoff": "16:45",
           "utcDate": "2026-12-05T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2019,
             "idProvider": "football-data",
@@ -3161,7 +3201,7 @@
           "date": "2026-12-05",
           "kickoff": "17:00",
           "utcDate": "2026-12-05T20:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2003,
             "idProvider": "football-data",
@@ -3196,7 +3236,7 @@
           "date": "2026-12-05",
           "kickoff": "17:00",
           "utcDate": "2026-12-05T20:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -3272,7 +3312,7 @@
           "date": "2026-12-05",
           "kickoff": "17:00",
           "utcDate": "2026-12-05T20:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2014,
             "idProvider": "football-data",
@@ -3307,7 +3347,7 @@
           "date": "2026-12-05",
           "kickoff": "17:30",
           "utcDate": "2026-12-05T20:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2017,
             "idProvider": "football-data",
@@ -11554,7 +11594,7 @@
       "date": "2026-12-05",
       "kickoff": "09:00",
       "utcDate": "2026-12-05T12:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 94,
         "idProvider": "bsd",
@@ -11596,7 +11636,7 @@
       "date": "2026-12-05",
       "kickoff": "09:00",
       "utcDate": "2026-12-05T12:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 94,
         "idProvider": "bsd",
@@ -11637,7 +11677,7 @@
       "date": "2026-12-05",
       "kickoff": "09:00",
       "utcDate": "2026-12-05T12:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 4938,
         "idProvider": "openligadb",
@@ -11678,7 +11718,7 @@
       "date": "2026-12-05",
       "kickoff": "09:00",
       "utcDate": "2026-12-05T12:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 94,
         "idProvider": "bsd",
@@ -11720,7 +11760,7 @@
       "date": "2026-12-05",
       "kickoff": "09:30",
       "utcDate": "2026-12-05T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -11787,7 +11827,7 @@
       "date": "2026-12-05",
       "kickoff": "09:30",
       "utcDate": "2026-12-05T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -11854,7 +11894,7 @@
       "date": "2026-12-05",
       "kickoff": "09:30",
       "utcDate": "2026-12-05T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -11890,7 +11930,7 @@
       "date": "2026-12-05",
       "kickoff": "09:30",
       "utcDate": "2026-12-05T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -11925,7 +11965,7 @@
       "date": "2026-12-05",
       "kickoff": "09:30",
       "utcDate": "2026-12-05T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -11961,7 +12001,7 @@
       "date": "2026-12-05",
       "kickoff": "10:00",
       "utcDate": "2026-12-05T13:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "id": 2014,
         "idProvider": "football-data",
@@ -11996,7 +12036,7 @@
       "date": "2026-12-05",
       "kickoff": "11:00",
       "utcDate": "2026-12-05T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2019,
         "idProvider": "football-data",
@@ -12031,7 +12071,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 5,
         "idProvider": "bsd",
@@ -12073,7 +12113,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2002,
         "idProvider": "football-data",
@@ -12110,7 +12150,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 5,
         "idProvider": "bsd",
@@ -12151,7 +12191,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 4937,
         "idProvider": "openligadb",
@@ -12192,7 +12232,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2002,
         "idProvider": "football-data",
@@ -12227,7 +12267,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2002,
         "idProvider": "football-data",
@@ -12262,7 +12302,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2002,
         "idProvider": "football-data",
@@ -12297,7 +12337,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 5,
         "idProvider": "bsd",
@@ -12339,7 +12379,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 5,
         "idProvider": "bsd",
@@ -12381,7 +12421,7 @@
       "date": "2026-12-05",
       "kickoff": "11:30",
       "utcDate": "2026-12-05T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2002,
         "idProvider": "football-data",
@@ -12416,7 +12456,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -12483,7 +12523,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -12550,7 +12590,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -12617,7 +12657,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -12684,7 +12724,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -12783,7 +12823,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -12850,7 +12890,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -12887,7 +12927,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -13020,7 +13060,7 @@
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -13053,41 +13093,46 @@
       "sourcePriority": 100
     },
     {
-      "id": "fd:560673",
+      "id": "oldb:86665",
       "date": "2026-12-05",
       "kickoff": "12:00",
       "utcDate": "2026-12-05T15:00:00Z",
-      "status": "TIMED",
+      "status": "SCHEDULED",
       "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
+        "id": 5996,
+        "idProvider": "openligadb",
         "code": "PL",
         "name": "Premier League",
         "logo": "https://crests.football-data.org/PL.png",
         "normalized": "premier league"
       },
       "home": {
-        "id": 66,
-        "idProvider": "football-data",
-        "name": "Man United",
+        "id": 2556,
+        "idProvider": "openligadb",
+        "name": "Manchester United FC",
         "fullName": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png",
-        "normalized": "man united"
+        "crest": null,
+        "normalized": "manchester united"
       },
       "away": {
-        "id": 1076,
-        "idProvider": "football-data",
+        "id": 8795,
+        "idProvider": "openligadb",
         "name": "Coventry City",
-        "fullName": "Coventry City FC",
+        "fullName": "Coventry City",
         "crest": "https://crests.football-data.org/1076.png",
         "normalized": "coventry city"
       },
       "sources": [
-        "football-data",
         "openligadb",
         "openfootball"
       ],
-      "sourcePriority": 100
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 86665,
+        "providerCompetitionId": 5996,
+        "shortcut": "pl"
+      }
     },
     {
       "id": "of:c883b740c0fdf3c5",
@@ -13190,7 +13235,7 @@
       "date": "2026-12-05",
       "kickoff": "12:15",
       "utcDate": "2026-12-05T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2014,
         "idProvider": "football-data",
@@ -13225,7 +13270,7 @@
       "date": "2026-12-05",
       "kickoff": "12:30",
       "utcDate": "2026-12-05T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2003,
         "idProvider": "football-data",
@@ -13292,7 +13337,7 @@
       "date": "2026-12-05",
       "kickoff": "12:30",
       "utcDate": "2026-12-05T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2017,
         "idProvider": "football-data",
@@ -13327,7 +13372,7 @@
       "date": "2026-12-05",
       "kickoff": "13:15",
       "utcDate": "2026-12-05T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2015,
         "idProvider": "football-data",
@@ -13358,11 +13403,46 @@
       "sourcePriority": 100
     },
     {
+      "id": "fd:560673",
+      "date": "2026-12-05",
+      "kickoff": "13:35",
+      "utcDate": "2026-12-05T16:35:00Z",
+      "status": "FINISHED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 66,
+        "idProvider": "football-data",
+        "name": "Man United",
+        "fullName": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png",
+        "normalized": "man united"
+      },
+      "away": {
+        "id": 1076,
+        "idProvider": "football-data",
+        "name": "Coventry City",
+        "fullName": "Coventry City FC",
+        "crest": "https://crests.football-data.org/1076.png",
+        "normalized": "coventry city"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
       "id": "fd:558501",
       "date": "2026-12-05",
       "kickoff": "14:00",
       "utcDate": "2026-12-05T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2019,
         "idProvider": "football-data",
@@ -13397,7 +13477,7 @@
       "date": "2026-12-05",
       "kickoff": "14:30",
       "utcDate": "2026-12-05T17:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 5,
         "idProvider": "bsd",
@@ -13439,7 +13519,7 @@
       "date": "2026-12-05",
       "kickoff": "14:30",
       "utcDate": "2026-12-05T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2002,
         "idProvider": "football-data",
@@ -13474,7 +13554,7 @@
       "date": "2026-12-05",
       "kickoff": "14:30",
       "utcDate": "2026-12-05T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -13550,7 +13630,7 @@
       "date": "2026-12-05",
       "kickoff": "14:30",
       "utcDate": "2026-12-05T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2014,
         "idProvider": "football-data",
@@ -13585,7 +13665,7 @@
       "date": "2026-12-05",
       "kickoff": "14:45",
       "utcDate": "2026-12-05T17:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2003,
         "idProvider": "football-data",
@@ -13652,7 +13732,7 @@
       "date": "2026-12-05",
       "kickoff": "15:00",
       "utcDate": "2026-12-05T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2017,
         "idProvider": "football-data",
@@ -13687,7 +13767,7 @@
       "date": "2026-12-05",
       "kickoff": "16:00",
       "utcDate": "2026-12-05T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2003,
         "idProvider": "football-data",
@@ -13723,7 +13803,7 @@
       "date": "2026-12-05",
       "kickoff": "16:30",
       "utcDate": "2026-12-05T19:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 94,
         "idProvider": "bsd",
@@ -13765,7 +13845,7 @@
       "date": "2026-12-05",
       "kickoff": "16:45",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2015,
         "idProvider": "football-data",
@@ -13800,7 +13880,7 @@
       "date": "2026-12-05",
       "kickoff": "16:45",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2015,
         "idProvider": "football-data",
@@ -13835,7 +13915,7 @@
       "date": "2026-12-05",
       "kickoff": "16:45",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2015,
         "idProvider": "football-data",
@@ -13870,7 +13950,7 @@
       "date": "2026-12-05",
       "kickoff": "16:45",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2015,
         "idProvider": "football-data",
@@ -13905,7 +13985,7 @@
       "date": "2026-12-05",
       "kickoff": "16:45",
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2019,
         "idProvider": "football-data",
@@ -13972,7 +14052,7 @@
       "date": "2026-12-05",
       "kickoff": "17:00",
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2003,
         "idProvider": "football-data",
@@ -14007,7 +14087,7 @@
       "date": "2026-12-05",
       "kickoff": "17:00",
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -14083,7 +14163,7 @@
       "date": "2026-12-05",
       "kickoff": "17:00",
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2014,
         "idProvider": "football-data",
@@ -14118,7 +14198,7 @@
       "date": "2026-12-05",
       "kickoff": "17:30",
       "utcDate": "2026-12-05T20:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2017,
         "idProvider": "football-data",
