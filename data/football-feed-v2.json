@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-06T13:35:36.877119Z",
+  "generatedAt": "2026-12-06T21:57:47.045073Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-06",
@@ -9,7 +9,7 @@
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 103,
+      "matches": 102,
       "error": null
     },
     "openFootball": {
@@ -164,7 +164,7 @@
     {
       "date": "2026-12-06",
       "label": "HOJE",
-      "count": 67,
+      "count": 66,
       "matches": [
         {
           "id": "of:1f297735b634a28d",
@@ -1991,7 +1991,7 @@
           "date": "2026-12-06",
           "kickoff": "08:15",
           "utcDate": "2026-12-06T11:15:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -2276,7 +2276,7 @@
           "date": "2026-12-06",
           "kickoff": "09:00",
           "utcDate": "2026-12-06T12:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3283,7 +3283,7 @@
           "date": "2026-12-06",
           "kickoff": "09:30",
           "utcDate": "2026-12-06T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3385,7 +3385,7 @@
           "date": "2026-12-06",
           "kickoff": "09:30",
           "utcDate": "2026-12-06T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3487,7 +3487,7 @@
           "date": "2026-12-06",
           "kickoff": "09:30",
           "utcDate": "2026-12-06T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3589,7 +3589,7 @@
           "date": "2026-12-06",
           "kickoff": "09:30",
           "utcDate": "2026-12-06T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3691,7 +3691,7 @@
           "date": "2026-12-06",
           "kickoff": "09:30",
           "utcDate": "2026-12-06T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3795,7 +3795,7 @@
           "date": "2026-12-06",
           "kickoff": "10:00",
           "utcDate": "2026-12-06T13:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3892,7 +3892,7 @@
           "date": "2026-12-06",
           "kickoff": "10:30",
           "utcDate": "2026-12-06T13:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3991,7 +3991,7 @@
           "date": "2026-12-06",
           "kickoff": "10:30",
           "utcDate": "2026-12-06T13:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4179,7 +4179,7 @@
           "date": "2026-12-06",
           "kickoff": "11:00",
           "utcDate": "2026-12-06T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4276,7 +4276,7 @@
           "date": "2026-12-06",
           "kickoff": "11:00",
           "utcDate": "2026-12-06T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4375,7 +4375,7 @@
           "date": "2026-12-06",
           "kickoff": "11:00",
           "utcDate": "2026-12-06T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4574,7 +4574,7 @@
           "date": "2026-12-06",
           "kickoff": "11:00",
           "utcDate": "2026-12-06T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4671,7 +4671,7 @@
           "date": "2026-12-06",
           "kickoff": "11:30",
           "utcDate": "2026-12-06T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4775,7 +4775,7 @@
           "date": "2026-12-06",
           "kickoff": "11:30",
           "utcDate": "2026-12-06T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4872,7 +4872,7 @@
           "date": "2026-12-06",
           "kickoff": "12:15",
           "utcDate": "2026-12-06T15:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4969,7 +4969,7 @@
           "date": "2026-12-06",
           "kickoff": "12:30",
           "utcDate": "2026-12-06T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5066,7 +5066,7 @@
           "date": "2026-12-06",
           "kickoff": "12:30",
           "utcDate": "2026-12-06T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5250,108 +5250,11 @@
           }
         },
         {
-          "id": "fd:558810",
-          "date": "2026-12-06",
-          "kickoff": "12:45",
-          "utcDate": "2026-12-06T15:45:00Z",
-          "status": "TIMED",
-          "competition": {
-            "gmId": null,
-            "entityType": "competition",
-            "identityStatus": "unresolved",
-            "canonicalName": null,
-            "displayName": "Eredivisie",
-            "fullName": null,
-            "normalized": "eredivisie",
-            "country": null,
-            "externalIds": {
-              "football-data": "2003"
-            },
-            "wikidataQid": null,
-            "validationStatus": "unresolved",
-            "confidence": "unknown",
-            "resolutionStatus": "unresolved",
-            "artwork": {
-              "status": "validated",
-              "url": "https://crests.football-data.org/ED.png",
-              "provider": "football-data",
-              "property": "curated-file",
-              "semanticStatus": "validated",
-              "fetchStatus": "ok",
-              "visualStatus": "approved"
-            },
-            "code": "DED"
-          },
-          "home": {
-            "gmId": null,
-            "entityType": "club",
-            "identityStatus": "unresolved",
-            "canonicalName": null,
-            "displayName": "Den Haag",
-            "fullName": "ADO Den Haag",
-            "normalized": "den haag",
-            "country": null,
-            "externalIds": {
-              "football-data": "680"
-            },
-            "wikidataQid": null,
-            "validationStatus": "unresolved",
-            "confidence": "unknown",
-            "resolutionStatus": "unresolved",
-            "artwork": {
-              "status": "validated",
-              "url": "https://crests.football-data.org/680.png",
-              "provider": "football-data",
-              "property": "curated-file",
-              "semanticStatus": "validated",
-              "fetchStatus": "ok",
-              "visualStatus": "approved"
-            }
-          },
-          "away": {
-            "gmId": null,
-            "entityType": "club",
-            "identityStatus": "unresolved",
-            "canonicalName": null,
-            "displayName": "Excelsior",
-            "fullName": "SBV Excelsior",
-            "normalized": "excelsior",
-            "country": null,
-            "externalIds": {
-              "football-data": "670"
-            },
-            "wikidataQid": null,
-            "validationStatus": "unresolved",
-            "confidence": "unknown",
-            "resolutionStatus": "unresolved",
-            "artwork": {
-              "status": "validated",
-              "url": "https://crests.football-data.org/670.png",
-              "provider": "football-data",
-              "property": "curated-file",
-              "semanticStatus": "validated",
-              "fetchStatus": "ok",
-              "visualStatus": "approved"
-            }
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100,
-          "provenance": {
-            "fixtureSources": [
-              "football-data"
-            ],
-            "sourcePriority": 100,
-            "sourceDetails": {}
-          }
-        },
-        {
           "id": "fd:559608",
           "date": "2026-12-06",
           "kickoff": "13:15",
           "utcDate": "2026-12-06T16:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5448,7 +5351,7 @@
           "date": "2026-12-06",
           "kickoff": "13:30",
           "utcDate": "2026-12-06T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5545,7 +5448,7 @@
           "date": "2026-12-06",
           "kickoff": "13:30",
           "utcDate": "2026-12-06T16:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5649,7 +5552,7 @@
           "date": "2026-12-06",
           "kickoff": "13:30",
           "utcDate": "2026-12-06T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -5848,7 +5751,7 @@
           "date": "2026-12-06",
           "kickoff": "14:00",
           "utcDate": "2026-12-06T17:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5945,7 +5848,7 @@
           "date": "2026-12-06",
           "kickoff": "14:30",
           "utcDate": "2026-12-06T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6042,7 +5945,7 @@
           "date": "2026-12-06",
           "kickoff": "15:00",
           "utcDate": "2026-12-06T18:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6139,7 +6042,7 @@
           "date": "2026-12-06",
           "kickoff": "16:45",
           "utcDate": "2026-12-06T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6236,7 +6139,7 @@
           "date": "2026-12-06",
           "kickoff": "16:45",
           "utcDate": "2026-12-06T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6333,7 +6236,7 @@
           "date": "2026-12-06",
           "kickoff": "17:00",
           "utcDate": "2026-12-06T20:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6430,7 +6333,7 @@
           "date": "2026-12-06",
           "kickoff": "17:30",
           "utcDate": "2026-12-06T20:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -30464,7 +30367,7 @@
       "date": "2026-12-06",
       "kickoff": "08:15",
       "utcDate": "2026-12-06T11:15:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -30749,7 +30652,7 @@
       "date": "2026-12-06",
       "kickoff": "09:00",
       "utcDate": "2026-12-06T12:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -31756,7 +31659,7 @@
       "date": "2026-12-06",
       "kickoff": "09:30",
       "utcDate": "2026-12-06T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -31858,7 +31761,7 @@
       "date": "2026-12-06",
       "kickoff": "09:30",
       "utcDate": "2026-12-06T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -31960,7 +31863,7 @@
       "date": "2026-12-06",
       "kickoff": "09:30",
       "utcDate": "2026-12-06T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32062,7 +31965,7 @@
       "date": "2026-12-06",
       "kickoff": "09:30",
       "utcDate": "2026-12-06T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32164,7 +32067,7 @@
       "date": "2026-12-06",
       "kickoff": "09:30",
       "utcDate": "2026-12-06T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32268,7 +32171,7 @@
       "date": "2026-12-06",
       "kickoff": "10:00",
       "utcDate": "2026-12-06T13:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32365,7 +32268,7 @@
       "date": "2026-12-06",
       "kickoff": "10:30",
       "utcDate": "2026-12-06T13:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32464,7 +32367,7 @@
       "date": "2026-12-06",
       "kickoff": "10:30",
       "utcDate": "2026-12-06T13:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32652,7 +32555,7 @@
       "date": "2026-12-06",
       "kickoff": "11:00",
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -32749,7 +32652,7 @@
       "date": "2026-12-06",
       "kickoff": "11:00",
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -32848,7 +32751,7 @@
       "date": "2026-12-06",
       "kickoff": "11:00",
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -33047,7 +32950,7 @@
       "date": "2026-12-06",
       "kickoff": "11:00",
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33144,7 +33047,7 @@
       "date": "2026-12-06",
       "kickoff": "11:30",
       "utcDate": "2026-12-06T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33248,7 +33151,7 @@
       "date": "2026-12-06",
       "kickoff": "11:30",
       "utcDate": "2026-12-06T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33345,7 +33248,7 @@
       "date": "2026-12-06",
       "kickoff": "12:15",
       "utcDate": "2026-12-06T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33442,7 +33345,7 @@
       "date": "2026-12-06",
       "kickoff": "12:30",
       "utcDate": "2026-12-06T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33539,7 +33442,7 @@
       "date": "2026-12-06",
       "kickoff": "12:30",
       "utcDate": "2026-12-06T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33723,108 +33626,11 @@
       }
     },
     {
-      "id": "fd:558810",
-      "date": "2026-12-06",
-      "kickoff": "12:45",
-      "utcDate": "2026-12-06T15:45:00Z",
-      "status": "TIMED",
-      "competition": {
-        "gmId": null,
-        "entityType": "competition",
-        "identityStatus": "unresolved",
-        "canonicalName": null,
-        "displayName": "Eredivisie",
-        "fullName": null,
-        "normalized": "eredivisie",
-        "country": null,
-        "externalIds": {
-          "football-data": "2003"
-        },
-        "wikidataQid": null,
-        "validationStatus": "unresolved",
-        "confidence": "unknown",
-        "resolutionStatus": "unresolved",
-        "artwork": {
-          "status": "validated",
-          "url": "https://crests.football-data.org/ED.png",
-          "provider": "football-data",
-          "property": "curated-file",
-          "semanticStatus": "validated",
-          "fetchStatus": "ok",
-          "visualStatus": "approved"
-        },
-        "code": "DED"
-      },
-      "home": {
-        "gmId": null,
-        "entityType": "club",
-        "identityStatus": "unresolved",
-        "canonicalName": null,
-        "displayName": "Den Haag",
-        "fullName": "ADO Den Haag",
-        "normalized": "den haag",
-        "country": null,
-        "externalIds": {
-          "football-data": "680"
-        },
-        "wikidataQid": null,
-        "validationStatus": "unresolved",
-        "confidence": "unknown",
-        "resolutionStatus": "unresolved",
-        "artwork": {
-          "status": "validated",
-          "url": "https://crests.football-data.org/680.png",
-          "provider": "football-data",
-          "property": "curated-file",
-          "semanticStatus": "validated",
-          "fetchStatus": "ok",
-          "visualStatus": "approved"
-        }
-      },
-      "away": {
-        "gmId": null,
-        "entityType": "club",
-        "identityStatus": "unresolved",
-        "canonicalName": null,
-        "displayName": "Excelsior",
-        "fullName": "SBV Excelsior",
-        "normalized": "excelsior",
-        "country": null,
-        "externalIds": {
-          "football-data": "670"
-        },
-        "wikidataQid": null,
-        "validationStatus": "unresolved",
-        "confidence": "unknown",
-        "resolutionStatus": "unresolved",
-        "artwork": {
-          "status": "validated",
-          "url": "https://crests.football-data.org/670.png",
-          "provider": "football-data",
-          "property": "curated-file",
-          "semanticStatus": "validated",
-          "fetchStatus": "ok",
-          "visualStatus": "approved"
-        }
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100,
-      "provenance": {
-        "fixtureSources": [
-          "football-data"
-        ],
-        "sourcePriority": 100,
-        "sourceDetails": {}
-      }
-    },
-    {
       "id": "fd:559608",
       "date": "2026-12-06",
       "kickoff": "13:15",
       "utcDate": "2026-12-06T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -33921,7 +33727,7 @@
       "date": "2026-12-06",
       "kickoff": "13:30",
       "utcDate": "2026-12-06T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34018,7 +33824,7 @@
       "date": "2026-12-06",
       "kickoff": "13:30",
       "utcDate": "2026-12-06T16:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34122,7 +33928,7 @@
       "date": "2026-12-06",
       "kickoff": "13:30",
       "utcDate": "2026-12-06T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -34321,7 +34127,7 @@
       "date": "2026-12-06",
       "kickoff": "14:00",
       "utcDate": "2026-12-06T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34418,7 +34224,7 @@
       "date": "2026-12-06",
       "kickoff": "14:30",
       "utcDate": "2026-12-06T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34515,7 +34321,7 @@
       "date": "2026-12-06",
       "kickoff": "15:00",
       "utcDate": "2026-12-06T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34612,7 +34418,7 @@
       "date": "2026-12-06",
       "kickoff": "16:45",
       "utcDate": "2026-12-06T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34709,7 +34515,7 @@
       "date": "2026-12-06",
       "kickoff": "16:45",
       "utcDate": "2026-12-06T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34806,7 +34612,7 @@
       "date": "2026-12-06",
       "kickoff": "17:00",
       "utcDate": "2026-12-06T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -34903,7 +34709,7 @@
       "date": "2026-12-06",
       "kickoff": "17:30",
       "utcDate": "2026-12-06T20:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "gmId": null,
         "entityType": "competition",
