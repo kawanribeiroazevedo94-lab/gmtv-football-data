@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T05:06:26.468587Z",
+  "generatedAt": "2026-12-08T18:35:15.067885Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-08",
@@ -171,7 +171,7 @@
           "date": "2026-12-08",
           "kickoff": "14:45",
           "utcDate": "2026-12-08T17:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -472,7 +472,7 @@
           "date": "2026-12-08",
           "kickoff": "14:45",
           "utcDate": "2026-12-08T17:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -29330,7 +29330,7 @@
       "date": "2026-12-08",
       "kickoff": "14:45",
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -29631,7 +29631,7 @@
       "date": "2026-12-08",
       "kickoff": "14:45",
       "utcDate": "2026-12-08T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "gmId": null,
         "entityType": "competition",
