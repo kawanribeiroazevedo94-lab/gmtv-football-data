@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T15:29:59.751258Z",
+  "generatedAt": "2026-12-08T05:06:26.468587Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-08",
+    "to": "2026-12-14"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 107,
+      "matches": 108,
       "error": null
     },
     "openFootball": {
@@ -72,7 +72,7 @@
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 63,
+      "matches": 64,
       "competitions": [
         {
           "shortcut": "bl1",
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 9,
+          "matchesInWindow": 10,
           "error": null
         }
       ]
@@ -158,155 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-07",
-      "label": "HOJE",
-      "count": 4,
-      "matches": [
-        {
-          "id": "fd:558506",
-          "date": "2026-12-07",
-          "kickoff": "14:30",
-          "utcDate": "2026-12-07T17:30:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2019,
-            "idProvider": "football-data",
-            "code": "SA",
-            "name": "Serie A",
-            "logo": "https://crests.football-data.org/c111.png",
-            "normalized": "serie a"
-          },
-          "home": {
-            "id": 454,
-            "idProvider": "football-data",
-            "name": "Venezia FC",
-            "fullName": "Venezia FC",
-            "crest": "https://crests.football-data.org/454.png",
-            "normalized": "venezia"
-          },
-          "away": {
-            "id": 471,
-            "idProvider": "football-data",
-            "name": "Sassuolo",
-            "fullName": "US Sassuolo Calcio",
-            "crest": "https://crests.football-data.org/471.png",
-            "normalized": "sassuolo"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:558503",
-          "date": "2026-12-07",
-          "kickoff": "16:45",
-          "utcDate": "2026-12-07T19:45:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2019,
-            "idProvider": "football-data",
-            "code": "SA",
-            "name": "Serie A",
-            "logo": "https://crests.football-data.org/c111.png",
-            "normalized": "serie a"
-          },
-          "home": {
-            "id": 99,
-            "idProvider": "football-data",
-            "name": "Fiorentina",
-            "fullName": "ACF Fiorentina",
-            "crest": "https://crests.football-data.org/99.png",
-            "normalized": "fiorentina"
-          },
-          "away": {
-            "id": 104,
-            "idProvider": "football-data",
-            "name": "Cagliari",
-            "fullName": "Cagliari Calcio",
-            "crest": "https://crests.football-data.org/104.png",
-            "normalized": "cagliari"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:564769",
-          "date": "2026-12-07",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-07T20:00:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2014,
-            "idProvider": "football-data",
-            "code": "PD",
-            "name": "Primera Division",
-            "logo": "https://crests.football-data.org/laliga.png",
-            "normalized": "primera division"
-          },
-          "home": {
-            "id": 559,
-            "idProvider": "football-data",
-            "name": "Sevilla FC",
-            "fullName": "Sevilla FC",
-            "crest": "https://crests.football-data.org/559.png",
-            "normalized": "sevilla"
-          },
-          "away": {
-            "id": 84,
-            "idProvider": "football-data",
-            "name": "Málaga",
-            "fullName": "Málaga CF",
-            "crest": "https://crests.football-data.org/84.png",
-            "normalized": "malaga"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:567367",
-          "date": "2026-12-07",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-07T20:15:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 7822,
-            "idProvider": "football-data",
-            "name": "Alverca",
-            "fullName": "FC Alverca",
-            "crest": "https://crests.football-data.org/7822.png",
-            "normalized": "alverca"
-          },
-          "away": {
-            "id": 583,
-            "idProvider": "football-data",
-            "name": "Moreirense",
-            "fullName": "Moreirense FC",
-            "crest": "https://crests.football-data.org/583.png",
-            "normalized": "moreirense"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
-      "label": "08/12",
+      "label": "HOJE",
       "count": 41,
       "matches": [
         {
@@ -11027,149 +10880,232 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "label": "14/12",
+      "count": 6,
+      "matches": [
+        {
+          "id": "fd:558497",
+          "date": "2026-12-14",
+          "kickoff": "14:30",
+          "utcDate": "2026-12-14T17:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 102,
+            "idProvider": "football-data",
+            "name": "Atalanta",
+            "fullName": "Atalanta BC",
+            "crest": "https://crests.football-data.org/102.png",
+            "normalized": "atalanta"
+          },
+          "away": {
+            "id": 107,
+            "idProvider": "football-data",
+            "name": "Genoa",
+            "fullName": "Genoa CFC",
+            "crest": "https://crests.football-data.org/107.png",
+            "normalized": "genoa"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:558496",
+          "date": "2026-12-14",
+          "kickoff": "16:45",
+          "utcDate": "2026-12-14T19:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 109,
+            "idProvider": "football-data",
+            "name": "Juventus",
+            "fullName": "Juventus FC",
+            "crest": "https://crests.football-data.org/109.png",
+            "normalized": "juventus"
+          },
+          "away": {
+            "id": 5911,
+            "idProvider": "football-data",
+            "name": "Monza",
+            "fullName": "AC Monza",
+            "crest": "https://crests.football-data.org/5911.png",
+            "normalized": "monza"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560684",
+          "date": "2026-12-14",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-14T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 322,
+            "idProvider": "football-data",
+            "name": "Hull City",
+            "fullName": "Hull City AFC",
+            "crest": "https://crests.football-data.org/322.png",
+            "normalized": "hull city"
+          },
+          "away": {
+            "id": 73,
+            "idProvider": "football-data",
+            "name": "Tottenham",
+            "fullName": "Tottenham Hotspur FC",
+            "crest": "https://crests.football-data.org/73.png",
+            "normalized": "tottenham"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "oldb:86674",
+          "date": "2026-12-14",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-14T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 5996,
+            "idProvider": "openligadb",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 8791,
+            "idProvider": "openligadb",
+            "name": "Hull City",
+            "fullName": "Hull City",
+            "crest": "https://crests.football-data.org/322.png",
+            "normalized": "hull city"
+          },
+          "away": {
+            "id": 452,
+            "idProvider": "openligadb",
+            "name": "Tottenham Hotspur FC",
+            "fullName": "Tottenham Hotspur FC",
+            "crest": null,
+            "normalized": "tottenham hotspur"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 86674,
+            "providerCompetitionId": 5996,
+            "shortcut": "pl"
+          }
+        },
+        {
+          "id": "fd:564778",
+          "date": "2026-12-14",
+          "kickoff": "17:00",
+          "utcDate": "2026-12-14T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2014,
+            "idProvider": "football-data",
+            "code": "PD",
+            "name": "Primera Division",
+            "logo": "https://crests.football-data.org/laliga.png",
+            "normalized": "primera division"
+          },
+          "home": {
+            "id": 80,
+            "idProvider": "football-data",
+            "name": "Espanyol",
+            "fullName": "RCD Espanyol de Barcelona",
+            "crest": "https://crests.football-data.org/80.png",
+            "normalized": "espanyol"
+          },
+          "away": {
+            "id": 558,
+            "idProvider": "football-data",
+            "name": "Celta",
+            "fullName": "RC Celta de Vigo",
+            "crest": "https://crests.football-data.org/558.png",
+            "normalized": "celta"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:567381",
+          "date": "2026-12-14",
+          "kickoff": "17:15",
+          "utcDate": "2026-12-14T20:15:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 1903,
+            "idProvider": "football-data",
+            "name": "SL Benfica",
+            "fullName": "Sport Lisboa e Benfica",
+            "crest": "https://crests.football-data.org/1903.png",
+            "normalized": "sl benfica"
+          },
+          "away": {
+            "id": 5613,
+            "idProvider": "football-data",
+            "name": "Braga",
+            "fullName": "Sporting Clube de Braga",
+            "crest": "https://crests.football-data.org/5613.png",
+            "normalized": "braga"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
-    {
-      "id": "fd:558506",
-      "date": "2026-12-07",
-      "kickoff": "14:30",
-      "utcDate": "2026-12-07T17:30:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2019,
-        "idProvider": "football-data",
-        "code": "SA",
-        "name": "Serie A",
-        "logo": "https://crests.football-data.org/c111.png",
-        "normalized": "serie a"
-      },
-      "home": {
-        "id": 454,
-        "idProvider": "football-data",
-        "name": "Venezia FC",
-        "fullName": "Venezia FC",
-        "crest": "https://crests.football-data.org/454.png",
-        "normalized": "venezia"
-      },
-      "away": {
-        "id": 471,
-        "idProvider": "football-data",
-        "name": "Sassuolo",
-        "fullName": "US Sassuolo Calcio",
-        "crest": "https://crests.football-data.org/471.png",
-        "normalized": "sassuolo"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:558503",
-      "date": "2026-12-07",
-      "kickoff": "16:45",
-      "utcDate": "2026-12-07T19:45:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2019,
-        "idProvider": "football-data",
-        "code": "SA",
-        "name": "Serie A",
-        "logo": "https://crests.football-data.org/c111.png",
-        "normalized": "serie a"
-      },
-      "home": {
-        "id": 99,
-        "idProvider": "football-data",
-        "name": "Fiorentina",
-        "fullName": "ACF Fiorentina",
-        "crest": "https://crests.football-data.org/99.png",
-        "normalized": "fiorentina"
-      },
-      "away": {
-        "id": 104,
-        "idProvider": "football-data",
-        "name": "Cagliari",
-        "fullName": "Cagliari Calcio",
-        "crest": "https://crests.football-data.org/104.png",
-        "normalized": "cagliari"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:564769",
-      "date": "2026-12-07",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-07T20:00:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2014,
-        "idProvider": "football-data",
-        "code": "PD",
-        "name": "Primera Division",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "normalized": "primera division"
-      },
-      "home": {
-        "id": 559,
-        "idProvider": "football-data",
-        "name": "Sevilla FC",
-        "fullName": "Sevilla FC",
-        "crest": "https://crests.football-data.org/559.png",
-        "normalized": "sevilla"
-      },
-      "away": {
-        "id": 84,
-        "idProvider": "football-data",
-        "name": "Málaga",
-        "fullName": "Málaga CF",
-        "crest": "https://crests.football-data.org/84.png",
-        "normalized": "malaga"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:567367",
-      "date": "2026-12-07",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-07T20:15:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 7822,
-        "idProvider": "football-data",
-        "name": "Alverca",
-        "fullName": "FC Alverca",
-        "crest": "https://crests.football-data.org/7822.png",
-        "normalized": "alverca"
-      },
-      "away": {
-        "id": 583,
-        "idProvider": "football-data",
-        "name": "Moreirense",
-        "fullName": "Moreirense FC",
-        "crest": "https://crests.football-data.org/583.png",
-        "normalized": "moreirense"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
     {
       "id": "fd:575414",
       "date": "2026-12-08",
@@ -21846,6 +21782,222 @@
         "fullName": "CF Estrela da Amadora",
         "crest": "https://crests.football-data.org/9136.png",
         "normalized": "amadora"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558497",
+      "date": "2026-12-14",
+      "kickoff": "14:30",
+      "utcDate": "2026-12-14T17:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 102,
+        "idProvider": "football-data",
+        "name": "Atalanta",
+        "fullName": "Atalanta BC",
+        "crest": "https://crests.football-data.org/102.png",
+        "normalized": "atalanta"
+      },
+      "away": {
+        "id": 107,
+        "idProvider": "football-data",
+        "name": "Genoa",
+        "fullName": "Genoa CFC",
+        "crest": "https://crests.football-data.org/107.png",
+        "normalized": "genoa"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558496",
+      "date": "2026-12-14",
+      "kickoff": "16:45",
+      "utcDate": "2026-12-14T19:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 109,
+        "idProvider": "football-data",
+        "name": "Juventus",
+        "fullName": "Juventus FC",
+        "crest": "https://crests.football-data.org/109.png",
+        "normalized": "juventus"
+      },
+      "away": {
+        "id": 5911,
+        "idProvider": "football-data",
+        "name": "Monza",
+        "fullName": "AC Monza",
+        "crest": "https://crests.football-data.org/5911.png",
+        "normalized": "monza"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560684",
+      "date": "2026-12-14",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 322,
+        "idProvider": "football-data",
+        "name": "Hull City",
+        "fullName": "Hull City AFC",
+        "crest": "https://crests.football-data.org/322.png",
+        "normalized": "hull city"
+      },
+      "away": {
+        "id": 73,
+        "idProvider": "football-data",
+        "name": "Tottenham",
+        "fullName": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png",
+        "normalized": "tottenham"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "oldb:86674",
+      "date": "2026-12-14",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 5996,
+        "idProvider": "openligadb",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 8791,
+        "idProvider": "openligadb",
+        "name": "Hull City",
+        "fullName": "Hull City",
+        "crest": "https://crests.football-data.org/322.png",
+        "normalized": "hull city"
+      },
+      "away": {
+        "id": 452,
+        "idProvider": "openligadb",
+        "name": "Tottenham Hotspur FC",
+        "fullName": "Tottenham Hotspur FC",
+        "crest": null,
+        "normalized": "tottenham hotspur"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 86674,
+        "providerCompetitionId": 5996,
+        "shortcut": "pl"
+      }
+    },
+    {
+      "id": "fd:564778",
+      "date": "2026-12-14",
+      "kickoff": "17:00",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2014,
+        "idProvider": "football-data",
+        "code": "PD",
+        "name": "Primera Division",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "normalized": "primera division"
+      },
+      "home": {
+        "id": 80,
+        "idProvider": "football-data",
+        "name": "Espanyol",
+        "fullName": "RCD Espanyol de Barcelona",
+        "crest": "https://crests.football-data.org/80.png",
+        "normalized": "espanyol"
+      },
+      "away": {
+        "id": 558,
+        "idProvider": "football-data",
+        "name": "Celta",
+        "fullName": "RC Celta de Vigo",
+        "crest": "https://crests.football-data.org/558.png",
+        "normalized": "celta"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567381",
+      "date": "2026-12-14",
+      "kickoff": "17:15",
+      "utcDate": "2026-12-14T20:15:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 1903,
+        "idProvider": "football-data",
+        "name": "SL Benfica",
+        "fullName": "Sport Lisboa e Benfica",
+        "crest": "https://crests.football-data.org/1903.png",
+        "normalized": "sl benfica"
+      },
+      "away": {
+        "id": 5613,
+        "idProvider": "football-data",
+        "name": "Braga",
+        "fullName": "Sporting Clube de Braga",
+        "crest": "https://crests.football-data.org/5613.png",
+        "normalized": "braga"
       },
       "sources": [
         "football-data"
