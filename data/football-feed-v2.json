@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T05:56:18.260054Z",
+  "generatedAt": "2026-12-11T23:36:31.463772Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-11",
@@ -136,8 +136,8 @@
           "key": "uecl",
           "page": "2026–27 UEFA Conference League league phase",
           "pageId": 84084273,
-          "revisionId": 1390802072,
-          "revisionTimestamp": "2026-12-11T01:02:46Z",
+          "revisionId": 1390920160,
+          "revisionTimestamp": "2026-12-11T13:04:17Z",
           "ok": true,
           "matchesInWindow": 0,
           "error": null
@@ -171,7 +171,7 @@
           "date": "2026-12-11",
           "kickoff": "14:30",
           "utcDate": "2026-12-11T17:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -275,7 +275,7 @@
           "date": "2026-12-11",
           "kickoff": "14:30",
           "utcDate": "2026-12-11T17:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -377,7 +377,7 @@
           "date": "2026-12-11",
           "kickoff": "14:30",
           "utcDate": "2026-12-11T17:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -479,7 +479,7 @@
           "date": "2026-12-11",
           "kickoff": "16:30",
           "utcDate": "2026-12-11T19:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -576,7 +576,7 @@
           "date": "2026-12-11",
           "kickoff": "16:30",
           "utcDate": "2026-12-11T19:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -680,7 +680,7 @@
           "date": "2026-12-11",
           "kickoff": "16:45",
           "utcDate": "2026-12-11T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -777,7 +777,7 @@
           "date": "2026-12-11",
           "kickoff": "16:45",
           "utcDate": "2026-12-11T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -874,7 +874,7 @@
           "date": "2026-12-11",
           "kickoff": "17:00",
           "utcDate": "2026-12-11T20:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -1062,7 +1062,7 @@
           "date": "2026-12-11",
           "kickoff": "17:00",
           "utcDate": "2026-12-11T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -1159,7 +1159,7 @@
           "date": "2026-12-11",
           "kickoff": "17:15",
           "utcDate": "2026-12-11T20:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -19837,7 +19837,7 @@
       "date": "2026-12-11",
       "kickoff": "14:30",
       "utcDate": "2026-12-11T17:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -19941,7 +19941,7 @@
       "date": "2026-12-11",
       "kickoff": "14:30",
       "utcDate": "2026-12-11T17:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20043,7 +20043,7 @@
       "date": "2026-12-11",
       "kickoff": "14:30",
       "utcDate": "2026-12-11T17:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20145,7 +20145,7 @@
       "date": "2026-12-11",
       "kickoff": "16:30",
       "utcDate": "2026-12-11T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20242,7 +20242,7 @@
       "date": "2026-12-11",
       "kickoff": "16:30",
       "utcDate": "2026-12-11T19:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20346,7 +20346,7 @@
       "date": "2026-12-11",
       "kickoff": "16:45",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20443,7 +20443,7 @@
       "date": "2026-12-11",
       "kickoff": "16:45",
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20540,7 +20540,7 @@
       "date": "2026-12-11",
       "kickoff": "17:00",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20728,7 +20728,7 @@
       "date": "2026-12-11",
       "kickoff": "17:00",
       "utcDate": "2026-12-11T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20825,7 +20825,7 @@
       "date": "2026-12-11",
       "kickoff": "17:15",
       "utcDate": "2026-12-11T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
