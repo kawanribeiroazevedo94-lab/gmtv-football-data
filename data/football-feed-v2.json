@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T06:28:40.898505Z",
+  "generatedAt": "2026-12-13T23:52:08.876328Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-13",
@@ -1991,7 +1991,7 @@
           "date": "2026-12-13",
           "kickoff": "08:15",
           "utcDate": "2026-12-13T11:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -2179,7 +2179,7 @@
           "date": "2026-12-13",
           "kickoff": "08:30",
           "utcDate": "2026-12-13T11:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3095,7 +3095,7 @@
           "date": "2026-12-13",
           "kickoff": "09:30",
           "utcDate": "2026-12-13T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3199,7 +3199,7 @@
           "date": "2026-12-13",
           "kickoff": "09:30",
           "utcDate": "2026-12-13T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3301,7 +3301,7 @@
           "date": "2026-12-13",
           "kickoff": "09:30",
           "utcDate": "2026-12-13T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3403,7 +3403,7 @@
           "date": "2026-12-13",
           "kickoff": "09:30",
           "utcDate": "2026-12-13T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3507,7 +3507,7 @@
           "date": "2026-12-13",
           "kickoff": "10:00",
           "utcDate": "2026-12-13T13:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3695,7 +3695,7 @@
           "date": "2026-12-13",
           "kickoff": "10:30",
           "utcDate": "2026-12-13T13:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3792,7 +3792,7 @@
           "date": "2026-12-13",
           "kickoff": "10:30",
           "utcDate": "2026-12-13T13:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -3980,7 +3980,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4077,7 +4077,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4174,7 +4174,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4273,7 +4273,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4375,7 +4375,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4472,7 +4472,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4569,7 +4569,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -4671,7 +4671,7 @@
           "date": "2026-12-13",
           "kickoff": "11:00",
           "utcDate": "2026-12-13T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4768,7 +4768,7 @@
           "date": "2026-12-13",
           "kickoff": "11:30",
           "utcDate": "2026-12-13T14:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4872,7 +4872,7 @@
           "date": "2026-12-13",
           "kickoff": "11:30",
           "utcDate": "2026-12-13T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -4969,7 +4969,7 @@
           "date": "2026-12-13",
           "kickoff": "12:15",
           "utcDate": "2026-12-13T15:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5066,7 +5066,7 @@
           "date": "2026-12-13",
           "kickoff": "12:30",
           "utcDate": "2026-12-13T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5163,7 +5163,7 @@
           "date": "2026-12-13",
           "kickoff": "12:30",
           "utcDate": "2026-12-13T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5260,7 +5260,7 @@
           "date": "2026-12-13",
           "kickoff": "12:45",
           "utcDate": "2026-12-13T15:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5359,7 +5359,7 @@
           "date": "2026-12-13",
           "kickoff": "13:15",
           "utcDate": "2026-12-13T16:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5456,7 +5456,7 @@
           "date": "2026-12-13",
           "kickoff": "13:30",
           "utcDate": "2026-12-13T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5553,7 +5553,7 @@
           "date": "2026-12-13",
           "kickoff": "13:30",
           "utcDate": "2026-12-13T16:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5657,7 +5657,7 @@
           "date": "2026-12-13",
           "kickoff": "13:30",
           "utcDate": "2026-12-13T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -5756,7 +5756,7 @@
           "date": "2026-12-13",
           "kickoff": "14:00",
           "utcDate": "2026-12-13T17:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5853,7 +5853,7 @@
           "date": "2026-12-13",
           "kickoff": "14:30",
           "utcDate": "2026-12-13T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5950,7 +5950,7 @@
           "date": "2026-12-13",
           "kickoff": "15:00",
           "utcDate": "2026-12-13T18:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6047,7 +6047,7 @@
           "date": "2026-12-13",
           "kickoff": "15:30",
           "utcDate": "2026-12-13T18:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6144,7 +6144,7 @@
           "date": "2026-12-13",
           "kickoff": "15:30",
           "utcDate": "2026-12-13T18:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6339,7 +6339,7 @@
           "date": "2026-12-13",
           "kickoff": "16:00",
           "utcDate": "2026-12-13T19:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6436,7 +6436,7 @@
           "date": "2026-12-13",
           "kickoff": "16:00",
           "utcDate": "2026-12-13T19:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -6535,7 +6535,7 @@
           "date": "2026-12-13",
           "kickoff": "16:45",
           "utcDate": "2026-12-13T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6723,7 +6723,7 @@
           "date": "2026-12-13",
           "kickoff": "16:45",
           "utcDate": "2026-12-13T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6820,7 +6820,7 @@
           "date": "2026-12-13",
           "kickoff": "17:00",
           "utcDate": "2026-12-13T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6917,7 +6917,7 @@
           "date": "2026-12-13",
           "kickoff": "17:30",
           "utcDate": "2026-12-13T20:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -20270,7 +20270,7 @@
       "date": "2026-12-13",
       "kickoff": "08:15",
       "utcDate": "2026-12-13T11:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -20458,7 +20458,7 @@
       "date": "2026-12-13",
       "kickoff": "08:30",
       "utcDate": "2026-12-13T11:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21374,7 +21374,7 @@
       "date": "2026-12-13",
       "kickoff": "09:30",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21478,7 +21478,7 @@
       "date": "2026-12-13",
       "kickoff": "09:30",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21580,7 +21580,7 @@
       "date": "2026-12-13",
       "kickoff": "09:30",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21682,7 +21682,7 @@
       "date": "2026-12-13",
       "kickoff": "09:30",
       "utcDate": "2026-12-13T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21786,7 +21786,7 @@
       "date": "2026-12-13",
       "kickoff": "10:00",
       "utcDate": "2026-12-13T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -21974,7 +21974,7 @@
       "date": "2026-12-13",
       "kickoff": "10:30",
       "utcDate": "2026-12-13T13:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -22071,7 +22071,7 @@
       "date": "2026-12-13",
       "kickoff": "10:30",
       "utcDate": "2026-12-13T13:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -22259,7 +22259,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -22356,7 +22356,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -22453,7 +22453,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -22552,7 +22552,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -22654,7 +22654,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -22751,7 +22751,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -22848,7 +22848,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -22950,7 +22950,7 @@
       "date": "2026-12-13",
       "kickoff": "11:00",
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23047,7 +23047,7 @@
       "date": "2026-12-13",
       "kickoff": "11:30",
       "utcDate": "2026-12-13T14:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23151,7 +23151,7 @@
       "date": "2026-12-13",
       "kickoff": "11:30",
       "utcDate": "2026-12-13T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23248,7 +23248,7 @@
       "date": "2026-12-13",
       "kickoff": "12:15",
       "utcDate": "2026-12-13T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23345,7 +23345,7 @@
       "date": "2026-12-13",
       "kickoff": "12:30",
       "utcDate": "2026-12-13T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23442,7 +23442,7 @@
       "date": "2026-12-13",
       "kickoff": "12:30",
       "utcDate": "2026-12-13T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23539,7 +23539,7 @@
       "date": "2026-12-13",
       "kickoff": "12:45",
       "utcDate": "2026-12-13T15:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23638,7 +23638,7 @@
       "date": "2026-12-13",
       "kickoff": "13:15",
       "utcDate": "2026-12-13T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23735,7 +23735,7 @@
       "date": "2026-12-13",
       "kickoff": "13:30",
       "utcDate": "2026-12-13T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23832,7 +23832,7 @@
       "date": "2026-12-13",
       "kickoff": "13:30",
       "utcDate": "2026-12-13T16:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -23936,7 +23936,7 @@
       "date": "2026-12-13",
       "kickoff": "13:30",
       "utcDate": "2026-12-13T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -24035,7 +24035,7 @@
       "date": "2026-12-13",
       "kickoff": "14:00",
       "utcDate": "2026-12-13T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -24132,7 +24132,7 @@
       "date": "2026-12-13",
       "kickoff": "14:30",
       "utcDate": "2026-12-13T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -24229,7 +24229,7 @@
       "date": "2026-12-13",
       "kickoff": "15:00",
       "utcDate": "2026-12-13T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -24326,7 +24326,7 @@
       "date": "2026-12-13",
       "kickoff": "15:30",
       "utcDate": "2026-12-13T18:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -24423,7 +24423,7 @@
       "date": "2026-12-13",
       "kickoff": "15:30",
       "utcDate": "2026-12-13T18:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -24618,7 +24618,7 @@
       "date": "2026-12-13",
       "kickoff": "16:00",
       "utcDate": "2026-12-13T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -24715,7 +24715,7 @@
       "date": "2026-12-13",
       "kickoff": "16:00",
       "utcDate": "2026-12-13T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -24814,7 +24814,7 @@
       "date": "2026-12-13",
       "kickoff": "16:45",
       "utcDate": "2026-12-13T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -25002,7 +25002,7 @@
       "date": "2026-12-13",
       "kickoff": "16:45",
       "utcDate": "2026-12-13T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -25099,7 +25099,7 @@
       "date": "2026-12-13",
       "kickoff": "17:00",
       "utcDate": "2026-12-13T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -25196,7 +25196,7 @@
       "date": "2026-12-13",
       "kickoff": "17:30",
       "utcDate": "2026-12-13T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
