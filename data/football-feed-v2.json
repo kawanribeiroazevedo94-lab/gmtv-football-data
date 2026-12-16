@@ -1,15 +1,15 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-15T11:31:05.350157Z",
+  "generatedAt": "2026-12-16T06:01:02.357419Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 67,
+      "matches": 69,
       "error": null
     },
     "openFootball": {
@@ -136,8 +136,8 @@
           "key": "uecl",
           "page": "2026–27 UEFA Conference League league phase",
           "pageId": 84084273,
-          "revisionId": 1391137518,
-          "revisionTimestamp": "2026-12-12T16:14:42Z",
+          "revisionId": 1391828637,
+          "revisionTimestamp": "2026-12-16T05:34:40Z",
           "ok": true,
           "matchesInWindow": 0,
           "error": null
@@ -162,14 +162,8 @@
   },
   "days": [
     {
-      "date": "2026-12-15",
-      "label": "HOJE",
-      "count": 0,
-      "matches": []
-    },
-    {
       "date": "2026-12-16",
-      "label": "16/12",
+      "label": "HOJE",
       "count": 9,
       "matches": [
         {
@@ -18053,6 +18047,207 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "22/12",
+      "count": 2,
+      "matches": [
+        {
+          "id": "fd:567384",
+          "date": "2026-12-22",
+          "kickoff": "15:45",
+          "utcDate": "2026-12-22T18:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "gmId": null,
+            "entityType": "competition",
+            "identityStatus": "unresolved",
+            "canonicalName": null,
+            "displayName": "Primeira Liga",
+            "fullName": null,
+            "normalized": "primeira liga",
+            "country": null,
+            "externalIds": {
+              "football-data": "2017"
+            },
+            "wikidataQid": null,
+            "validationStatus": "unresolved",
+            "confidence": "unknown",
+            "resolutionStatus": "unresolved",
+            "artwork": {
+              "status": "validated",
+              "url": "https://crests.football-data.org/PPL.png",
+              "provider": "football-data",
+              "property": "curated-file",
+              "semanticStatus": "validated",
+              "fetchStatus": "ok",
+              "visualStatus": "approved"
+            },
+            "code": "PPL"
+          },
+          "home": {
+            "gmId": null,
+            "entityType": "club",
+            "identityStatus": "unresolved",
+            "canonicalName": null,
+            "displayName": "Braga",
+            "fullName": "Sporting Clube de Braga",
+            "normalized": "braga",
+            "country": null,
+            "externalIds": {
+              "football-data": "5613"
+            },
+            "wikidataQid": null,
+            "validationStatus": "unresolved",
+            "confidence": "unknown",
+            "resolutionStatus": "unresolved",
+            "artwork": {
+              "status": "validated",
+              "url": "https://crests.football-data.org/5613.png",
+              "provider": "football-data",
+              "property": "curated-file",
+              "semanticStatus": "validated",
+              "fetchStatus": "ok",
+              "visualStatus": "approved"
+            }
+          },
+          "away": {
+            "gmId": null,
+            "entityType": "club",
+            "identityStatus": "unresolved",
+            "canonicalName": null,
+            "displayName": "Acad. Viseu",
+            "fullName": "Académico de Viseu FC",
+            "normalized": "acad viseu",
+            "country": null,
+            "externalIds": {
+              "football-data": "5527"
+            },
+            "wikidataQid": null,
+            "validationStatus": "unresolved",
+            "confidence": "unknown",
+            "resolutionStatus": "unresolved",
+            "artwork": {
+              "status": "validated",
+              "url": "https://crests.football-data.org/5527.png",
+              "provider": "football-data",
+              "property": "curated-file",
+              "semanticStatus": "validated",
+              "fetchStatus": "ok",
+              "visualStatus": "approved"
+            }
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100,
+          "provenance": {
+            "fixtureSources": [
+              "football-data"
+            ],
+            "sourcePriority": 100,
+            "sourceDetails": {}
+          }
+        },
+        {
+          "id": "fd:567385",
+          "date": "2026-12-22",
+          "kickoff": "17:45",
+          "utcDate": "2026-12-22T20:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "gmId": null,
+            "entityType": "competition",
+            "identityStatus": "unresolved",
+            "canonicalName": null,
+            "displayName": "Primeira Liga",
+            "fullName": null,
+            "normalized": "primeira liga",
+            "country": null,
+            "externalIds": {
+              "football-data": "2017"
+            },
+            "wikidataQid": null,
+            "validationStatus": "unresolved",
+            "confidence": "unknown",
+            "resolutionStatus": "unresolved",
+            "artwork": {
+              "status": "validated",
+              "url": "https://crests.football-data.org/PPL.png",
+              "provider": "football-data",
+              "property": "curated-file",
+              "semanticStatus": "validated",
+              "fetchStatus": "ok",
+              "visualStatus": "approved"
+            },
+            "code": "PPL"
+          },
+          "home": {
+            "gmId": null,
+            "entityType": "club",
+            "identityStatus": "unresolved",
+            "canonicalName": null,
+            "displayName": "Sporting CP",
+            "fullName": "Sporting Clube de Portugal",
+            "normalized": "sporting cp",
+            "country": null,
+            "externalIds": {
+              "football-data": "498"
+            },
+            "wikidataQid": null,
+            "validationStatus": "unresolved",
+            "confidence": "unknown",
+            "resolutionStatus": "unresolved",
+            "artwork": {
+              "status": "validated",
+              "url": "https://crests.football-data.org/498.png",
+              "provider": "football-data",
+              "property": "curated-file",
+              "semanticStatus": "validated",
+              "fetchStatus": "ok",
+              "visualStatus": "approved"
+            }
+          },
+          "away": {
+            "gmId": null,
+            "entityType": "club",
+            "identityStatus": "unresolved",
+            "canonicalName": null,
+            "displayName": "Estoril Praia",
+            "fullName": "GD Estoril Praia",
+            "normalized": "estoril praia",
+            "country": null,
+            "externalIds": {
+              "football-data": "582"
+            },
+            "wikidataQid": null,
+            "validationStatus": "unresolved",
+            "confidence": "unknown",
+            "resolutionStatus": "unresolved",
+            "artwork": {
+              "status": "validated",
+              "url": "https://crests.football-data.org/582.png",
+              "provider": "football-data",
+              "property": "curated-file",
+              "semanticStatus": "validated",
+              "fetchStatus": "ok",
+              "visualStatus": "approved"
+            }
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100,
+          "provenance": {
+            "fixtureSources": [
+              "football-data"
+            ],
+            "sourcePriority": 100,
+            "sourceDetails": {}
+          }
+        }
+      ]
     }
   ],
   "matches": [
@@ -35882,6 +36077,200 @@
         "artwork": {
           "status": "validated",
           "url": "https://crests.football-data.org/503.png",
+          "provider": "football-data",
+          "property": "curated-file",
+          "semanticStatus": "validated",
+          "fetchStatus": "ok",
+          "visualStatus": "approved"
+        }
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100,
+      "provenance": {
+        "fixtureSources": [
+          "football-data"
+        ],
+        "sourcePriority": 100,
+        "sourceDetails": {}
+      }
+    },
+    {
+      "id": "fd:567384",
+      "date": "2026-12-22",
+      "kickoff": "15:45",
+      "utcDate": "2026-12-22T18:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "gmId": null,
+        "entityType": "competition",
+        "identityStatus": "unresolved",
+        "canonicalName": null,
+        "displayName": "Primeira Liga",
+        "fullName": null,
+        "normalized": "primeira liga",
+        "country": null,
+        "externalIds": {
+          "football-data": "2017"
+        },
+        "wikidataQid": null,
+        "validationStatus": "unresolved",
+        "confidence": "unknown",
+        "resolutionStatus": "unresolved",
+        "artwork": {
+          "status": "validated",
+          "url": "https://crests.football-data.org/PPL.png",
+          "provider": "football-data",
+          "property": "curated-file",
+          "semanticStatus": "validated",
+          "fetchStatus": "ok",
+          "visualStatus": "approved"
+        },
+        "code": "PPL"
+      },
+      "home": {
+        "gmId": null,
+        "entityType": "club",
+        "identityStatus": "unresolved",
+        "canonicalName": null,
+        "displayName": "Braga",
+        "fullName": "Sporting Clube de Braga",
+        "normalized": "braga",
+        "country": null,
+        "externalIds": {
+          "football-data": "5613"
+        },
+        "wikidataQid": null,
+        "validationStatus": "unresolved",
+        "confidence": "unknown",
+        "resolutionStatus": "unresolved",
+        "artwork": {
+          "status": "validated",
+          "url": "https://crests.football-data.org/5613.png",
+          "provider": "football-data",
+          "property": "curated-file",
+          "semanticStatus": "validated",
+          "fetchStatus": "ok",
+          "visualStatus": "approved"
+        }
+      },
+      "away": {
+        "gmId": null,
+        "entityType": "club",
+        "identityStatus": "unresolved",
+        "canonicalName": null,
+        "displayName": "Acad. Viseu",
+        "fullName": "Académico de Viseu FC",
+        "normalized": "acad viseu",
+        "country": null,
+        "externalIds": {
+          "football-data": "5527"
+        },
+        "wikidataQid": null,
+        "validationStatus": "unresolved",
+        "confidence": "unknown",
+        "resolutionStatus": "unresolved",
+        "artwork": {
+          "status": "validated",
+          "url": "https://crests.football-data.org/5527.png",
+          "provider": "football-data",
+          "property": "curated-file",
+          "semanticStatus": "validated",
+          "fetchStatus": "ok",
+          "visualStatus": "approved"
+        }
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100,
+      "provenance": {
+        "fixtureSources": [
+          "football-data"
+        ],
+        "sourcePriority": 100,
+        "sourceDetails": {}
+      }
+    },
+    {
+      "id": "fd:567385",
+      "date": "2026-12-22",
+      "kickoff": "17:45",
+      "utcDate": "2026-12-22T20:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "gmId": null,
+        "entityType": "competition",
+        "identityStatus": "unresolved",
+        "canonicalName": null,
+        "displayName": "Primeira Liga",
+        "fullName": null,
+        "normalized": "primeira liga",
+        "country": null,
+        "externalIds": {
+          "football-data": "2017"
+        },
+        "wikidataQid": null,
+        "validationStatus": "unresolved",
+        "confidence": "unknown",
+        "resolutionStatus": "unresolved",
+        "artwork": {
+          "status": "validated",
+          "url": "https://crests.football-data.org/PPL.png",
+          "provider": "football-data",
+          "property": "curated-file",
+          "semanticStatus": "validated",
+          "fetchStatus": "ok",
+          "visualStatus": "approved"
+        },
+        "code": "PPL"
+      },
+      "home": {
+        "gmId": null,
+        "entityType": "club",
+        "identityStatus": "unresolved",
+        "canonicalName": null,
+        "displayName": "Sporting CP",
+        "fullName": "Sporting Clube de Portugal",
+        "normalized": "sporting cp",
+        "country": null,
+        "externalIds": {
+          "football-data": "498"
+        },
+        "wikidataQid": null,
+        "validationStatus": "unresolved",
+        "confidence": "unknown",
+        "resolutionStatus": "unresolved",
+        "artwork": {
+          "status": "validated",
+          "url": "https://crests.football-data.org/498.png",
+          "provider": "football-data",
+          "property": "curated-file",
+          "semanticStatus": "validated",
+          "fetchStatus": "ok",
+          "visualStatus": "approved"
+        }
+      },
+      "away": {
+        "gmId": null,
+        "entityType": "club",
+        "identityStatus": "unresolved",
+        "canonicalName": null,
+        "displayName": "Estoril Praia",
+        "fullName": "GD Estoril Praia",
+        "normalized": "estoril praia",
+        "country": null,
+        "externalIds": {
+          "football-data": "582"
+        },
+        "wikidataQid": null,
+        "validationStatus": "unresolved",
+        "confidence": "unknown",
+        "resolutionStatus": "unresolved",
+        "artwork": {
+          "status": "validated",
+          "url": "https://crests.football-data.org/582.png",
           "provider": "football-data",
           "property": "curated-file",
           "semanticStatus": "validated",

@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T11:31:05.350157Z",
+  "generatedAt": "2026-12-16T06:01:02.357419Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 67,
+      "matches": 69,
       "error": null
     },
     "openFootball": {
@@ -136,8 +136,8 @@
           "key": "uecl",
           "page": "2026–27 UEFA Conference League league phase",
           "pageId": 84084273,
-          "revisionId": 1391137518,
-          "revisionTimestamp": "2026-12-12T16:14:42Z",
+          "revisionId": 1391828637,
+          "revisionTimestamp": "2026-12-16T05:34:40Z",
           "ok": true,
           "matchesInWindow": 0,
           "error": null
@@ -158,14 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-15",
-      "label": "HOJE",
-      "count": 0,
-      "matches": []
-    },
-    {
       "date": "2026-12-16",
-      "label": "16/12",
+      "label": "HOJE",
       "count": 9,
       "matches": [
         {
@@ -6853,6 +6847,83 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "22/12",
+      "count": 2,
+      "matches": [
+        {
+          "id": "fd:567384",
+          "date": "2026-12-22",
+          "kickoff": "15:45",
+          "utcDate": "2026-12-22T18:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 5613,
+            "idProvider": "football-data",
+            "name": "Braga",
+            "fullName": "Sporting Clube de Braga",
+            "crest": "https://crests.football-data.org/5613.png",
+            "normalized": "braga"
+          },
+          "away": {
+            "id": 5527,
+            "idProvider": "football-data",
+            "name": "Acad. Viseu",
+            "fullName": "Académico de Viseu FC",
+            "crest": "https://crests.football-data.org/5527.png",
+            "normalized": "acad viseu"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:567385",
+          "date": "2026-12-22",
+          "kickoff": "17:45",
+          "utcDate": "2026-12-22T20:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 498,
+            "idProvider": "football-data",
+            "name": "Sporting CP",
+            "fullName": "Sporting Clube de Portugal",
+            "crest": "https://crests.football-data.org/498.png",
+            "normalized": "sporting cp"
+          },
+          "away": {
+            "id": 582,
+            "idProvider": "football-data",
+            "name": "Estoril Praia",
+            "fullName": "GD Estoril Praia",
+            "crest": "https://crests.football-data.org/582.png",
+            "normalized": "estoril praia"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
@@ -13499,6 +13570,76 @@
         "fullName": "FC Porto",
         "crest": "https://crests.football-data.org/503.png",
         "normalized": "porto"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567384",
+      "date": "2026-12-22",
+      "kickoff": "15:45",
+      "utcDate": "2026-12-22T18:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 5613,
+        "idProvider": "football-data",
+        "name": "Braga",
+        "fullName": "Sporting Clube de Braga",
+        "crest": "https://crests.football-data.org/5613.png",
+        "normalized": "braga"
+      },
+      "away": {
+        "id": 5527,
+        "idProvider": "football-data",
+        "name": "Acad. Viseu",
+        "fullName": "Académico de Viseu FC",
+        "crest": "https://crests.football-data.org/5527.png",
+        "normalized": "acad viseu"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567385",
+      "date": "2026-12-22",
+      "kickoff": "17:45",
+      "utcDate": "2026-12-22T20:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 498,
+        "idProvider": "football-data",
+        "name": "Sporting CP",
+        "fullName": "Sporting Clube de Portugal",
+        "crest": "https://crests.football-data.org/498.png",
+        "normalized": "sporting cp"
+      },
+      "away": {
+        "id": 582,
+        "idProvider": "football-data",
+        "name": "Estoril Praia",
+        "fullName": "GD Estoril Praia",
+        "crest": "https://crests.football-data.org/582.png",
+        "normalized": "estoril praia"
       },
       "sources": [
         "football-data"
