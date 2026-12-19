@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T23:46:16.183409Z",
+  "generatedAt": "2026-12-19T05:18:34.567778Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-18",
-    "to": "2026-12-24"
+    "from": "2026-12-19",
+    "to": "2026-12-25"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 69,
+      "matches": 64,
       "error": null
     },
     "openFootball": {
       "ok": true,
-      "matches": 69,
+      "matches": 67,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
@@ -24,7 +24,7 @@
         {
           "dataset": "2026-27/en.2.json",
           "ok": true,
-          "matchesInWindow": 12
+          "matchesInWindow": 11
         },
         {
           "dataset": "2026-27/de.1.json",
@@ -49,7 +49,7 @@
         {
           "dataset": "2026-27/nl.1.json",
           "ok": true,
-          "matchesInWindow": 9
+          "matchesInWindow": 8
         },
         {
           "dataset": "2026-27/pt.1.json",
@@ -66,26 +66,26 @@
     "bsd": {
       "configured": true,
       "ok": true,
-      "matches": 18,
+      "matches": 15,
       "pages": 3,
       "error": null
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 28,
+      "matches": 25,
       "competitions": [
         {
           "shortcut": "bl1",
           "providerCompetitionId": 4937,
           "ok": true,
-          "matchesInWindow": 9,
+          "matchesInWindow": 8,
           "error": null
         },
         {
           "shortcut": "bl2",
           "providerCompetitionId": 4938,
           "ok": true,
-          "matchesInWindow": 9,
+          "matchesInWindow": 7,
           "error": null
         },
         {
@@ -158,380 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-18",
-      "label": "HOJE",
-      "count": 10,
-      "matches": [
-        {
-          "id": "bsd:602759",
-          "date": "2026-12-18",
-          "kickoff": "14:30",
-          "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 94,
-            "idProvider": "bsd",
-            "code": "BL2",
-            "name": "2. Bundesliga",
-            "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/97.png",
-            "normalized": "2 bundesliga"
-          },
-          "home": {
-            "id": 1287,
-            "idProvider": "bsd",
-            "name": "1. FC Nürnberg",
-            "fullName": "1. FC Nürnberg",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1._FC_N%C3%BCrnberg_logo.svg/330px-1._FC_N%C3%BCrnberg_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "1 nurnberg"
-          },
-          "away": {
-            "id": 3853,
-            "idProvider": "bsd",
-            "name": "VfL Osnabrück",
-            "fullName": "VfL Osnabrück",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/VfL_Osnabr%C3%BCck_%281930er_Jahre_Kurmark%29.svg/330px-VfL_Osnabr%C3%BCck_%281930er_Jahre_Kurmark%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "vfl osnabruck"
-          },
-          "sources": [
-            "bsd",
-            "openligadb"
-          ],
-          "sourcePriority": 80,
-          "provenance": {
-            "provider": "bsd",
-            "providerEventId": 602759,
-            "providerLeagueId": 94,
-            "providerSeasonId": 1967
-          }
-        },
-        {
-          "id": "bsd:602761",
-          "date": "2026-12-18",
-          "kickoff": "14:30",
-          "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 94,
-            "idProvider": "bsd",
-            "code": "BL2",
-            "name": "2. Bundesliga",
-            "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/97.png",
-            "normalized": "2 bundesliga"
-          },
-          "home": {
-            "id": 1836,
-            "idProvider": "bsd",
-            "name": "Energie Cottbus",
-            "fullName": "Energie Cottbus",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Logo_Energie_Cottbus.svg/330px-Logo_Energie_Cottbus.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "energie cottbus"
-          },
-          "away": {
-            "id": 1296,
-            "idProvider": "bsd",
-            "name": "Holstein Kiel",
-            "fullName": "Holstein Kiel",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "holstein kiel"
-          },
-          "sources": [
-            "bsd",
-            "openligadb"
-          ],
-          "sourcePriority": 80,
-          "provenance": {
-            "provider": "bsd",
-            "providerEventId": 602761,
-            "providerLeagueId": 94,
-            "providerSeasonId": 1967
-          }
-        },
-        {
-          "id": "fd:558482",
-          "date": "2026-12-18",
-          "kickoff": "14:30",
-          "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2019,
-            "idProvider": "football-data",
-            "code": "SA",
-            "name": "Serie A",
-            "logo": "https://crests.football-data.org/c111.png",
-            "normalized": "serie a"
-          },
-          "home": {
-            "id": 470,
-            "idProvider": "football-data",
-            "name": "Frosinone",
-            "fullName": "Frosinone Calcio",
-            "crest": "https://crests.football-data.org/470.png",
-            "normalized": "frosinone"
-          },
-          "away": {
-            "id": 110,
-            "idProvider": "football-data",
-            "name": "Lazio",
-            "fullName": "SS Lazio",
-            "crest": "https://crests.football-data.org/110.png",
-            "normalized": "lazio"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:558794",
-          "date": "2026-12-18",
-          "kickoff": "16:00",
-          "utcDate": "2026-12-18T19:00:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2003,
-            "idProvider": "football-data",
-            "code": "DED",
-            "name": "Eredivisie",
-            "logo": "https://crests.football-data.org/ED.png",
-            "normalized": "eredivisie"
-          },
-          "home": {
-            "id": 1912,
-            "idProvider": "football-data",
-            "name": "Telstar",
-            "fullName": "Telstar 1963",
-            "crest": "https://crests.football-data.org/1912.png",
-            "normalized": "telstar"
-          },
-          "away": {
-            "id": 672,
-            "idProvider": "football-data",
-            "name": "Willem II",
-            "fullName": "Willem II Tilburg",
-            "crest": "https://crests.football-data.org/672.png",
-            "normalized": "willem ii"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "of:a0df8b1ecf119acc",
-          "date": "2026-12-18",
-          "kickoff": "16:00",
-          "utcDate": "2026-12-18T19:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "DED",
-            "name": "Eredivisie",
-            "logo": "https://crests.football-data.org/ED.png",
-            "normalized": "eredivisie"
-          },
-          "home": {
-            "id": null,
-            "name": "Telstar 1963",
-            "fullName": "Telstar 1963",
-            "crest": null,
-            "normalized": "telstar 1963"
-          },
-          "away": {
-            "id": null,
-            "name": "Willem II Tilburg",
-            "fullName": "Willem II Tilburg",
-            "crest": null,
-            "normalized": "willem ii tilburg"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "fd:565894",
-          "date": "2026-12-18",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-18T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2002,
-            "idProvider": "football-data",
-            "code": "BL1",
-            "name": "Bundesliga",
-            "logo": "https://crests.football-data.org/BL1.png",
-            "normalized": "bundesliga"
-          },
-          "home": {
-            "id": 5,
-            "idProvider": "football-data",
-            "name": "Bayern",
-            "fullName": "FC Bayern München",
-            "crest": "https://crests.football-data.org/5.png",
-            "normalized": "bayern"
-          },
-          "away": {
-            "id": 12,
-            "idProvider": "football-data",
-            "name": "Bremen",
-            "fullName": "SV Werder Bremen",
-            "crest": "https://crests.football-data.org/12.png",
-            "normalized": "bremen"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "bsd:213789",
-          "date": "2026-12-18",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-18T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 5,
-            "idProvider": "bsd",
-            "code": "BL1",
-            "name": "Bundesliga",
-            "logo": "https://crests.football-data.org/BL1.png",
-            "normalized": "bundesliga"
-          },
-          "home": {
-            "id": 79,
-            "idProvider": "bsd",
-            "name": "FC Bayern München",
-            "fullName": "FC Bayern München",
-            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/330px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "normalized": "bayern munchen"
-          },
-          "away": {
-            "id": 88,
-            "idProvider": "bsd",
-            "name": "SV Werder Bremen",
-            "fullName": "SV Werder Bremen",
-            "crest": null,
-            "normalized": "sv werder bremen"
-          },
-          "sources": [
-            "bsd",
-            "openligadb"
-          ],
-          "sourcePriority": 80,
-          "provenance": {
-            "provider": "bsd",
-            "providerEventId": 213789,
-            "providerLeagueId": 5,
-            "providerSeasonId": 1091
-          }
-        },
-        {
-          "id": "fd:558486",
-          "date": "2026-12-18",
-          "kickoff": "16:45",
-          "utcDate": "2026-12-18T19:45:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2019,
-            "idProvider": "football-data",
-            "code": "SA",
-            "name": "Serie A",
-            "logo": "https://crests.football-data.org/c111.png",
-            "normalized": "serie a"
-          },
-          "home": {
-            "id": 5890,
-            "idProvider": "football-data",
-            "name": "Lecce",
-            "fullName": "US Lecce",
-            "crest": "https://crests.football-data.org/5890.png",
-            "normalized": "lecce"
-          },
-          "away": {
-            "id": 108,
-            "idProvider": "football-data",
-            "name": "Inter",
-            "fullName": "FC Internazionale Milano",
-            "crest": "https://crests.football-data.org/108.png",
-            "normalized": "inter"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562021",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-18T20:00:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 74,
-            "idProvider": "football-data",
-            "name": "West Brom",
-            "fullName": "West Bromwich Albion FC",
-            "crest": "https://crests.football-data.org/74.png",
-            "normalized": "west brom"
-          },
-          "away": {
-            "id": 356,
-            "idProvider": "football-data",
-            "name": "Sheffield Utd",
-            "fullName": "Sheffield United FC",
-            "crest": "https://crests.football-data.org/356.png",
-            "normalized": "sheffield utd"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "of:c497b81bd626c901",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-18T20:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "West Bromwich Albion FC",
-            "fullName": "West Bromwich Albion FC",
-            "crest": null,
-            "normalized": "west bromwich albion"
-          },
-          "away": {
-            "id": null,
-            "name": "Sheffield United FC",
-            "fullName": "Sheffield United FC",
-            "crest": null,
-            "normalized": "sheffield united"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        }
-      ]
-    },
-    {
       "date": "2026-12-19",
-      "label": "19/12",
+      "label": "HOJE",
       "count": 74,
       "matches": [
         {
@@ -5806,374 +5434,15 @@
       "label": "24/12",
       "count": 0,
       "matches": []
+    },
+    {
+      "date": "2026-12-25",
+      "label": "25/12",
+      "count": 0,
+      "matches": []
     }
   ],
   "matches": [
-    {
-      "id": "bsd:602759",
-      "date": "2026-12-18",
-      "kickoff": "14:30",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 94,
-        "idProvider": "bsd",
-        "code": "BL2",
-        "name": "2. Bundesliga",
-        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/97.png",
-        "normalized": "2 bundesliga"
-      },
-      "home": {
-        "id": 1287,
-        "idProvider": "bsd",
-        "name": "1. FC Nürnberg",
-        "fullName": "1. FC Nürnberg",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1._FC_N%C3%BCrnberg_logo.svg/330px-1._FC_N%C3%BCrnberg_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "1 nurnberg"
-      },
-      "away": {
-        "id": 3853,
-        "idProvider": "bsd",
-        "name": "VfL Osnabrück",
-        "fullName": "VfL Osnabrück",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/VfL_Osnabr%C3%BCck_%281930er_Jahre_Kurmark%29.svg/330px-VfL_Osnabr%C3%BCck_%281930er_Jahre_Kurmark%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "vfl osnabruck"
-      },
-      "sources": [
-        "bsd",
-        "openligadb"
-      ],
-      "sourcePriority": 80,
-      "provenance": {
-        "provider": "bsd",
-        "providerEventId": 602759,
-        "providerLeagueId": 94,
-        "providerSeasonId": 1967
-      }
-    },
-    {
-      "id": "bsd:602761",
-      "date": "2026-12-18",
-      "kickoff": "14:30",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 94,
-        "idProvider": "bsd",
-        "code": "BL2",
-        "name": "2. Bundesliga",
-        "logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/97.png",
-        "normalized": "2 bundesliga"
-      },
-      "home": {
-        "id": 1836,
-        "idProvider": "bsd",
-        "name": "Energie Cottbus",
-        "fullName": "Energie Cottbus",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Logo_Energie_Cottbus.svg/330px-Logo_Energie_Cottbus.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "energie cottbus"
-      },
-      "away": {
-        "id": 1296,
-        "idProvider": "bsd",
-        "name": "Holstein Kiel",
-        "fullName": "Holstein Kiel",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "holstein kiel"
-      },
-      "sources": [
-        "bsd",
-        "openligadb"
-      ],
-      "sourcePriority": 80,
-      "provenance": {
-        "provider": "bsd",
-        "providerEventId": 602761,
-        "providerLeagueId": 94,
-        "providerSeasonId": 1967
-      }
-    },
-    {
-      "id": "fd:558482",
-      "date": "2026-12-18",
-      "kickoff": "14:30",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2019,
-        "idProvider": "football-data",
-        "code": "SA",
-        "name": "Serie A",
-        "logo": "https://crests.football-data.org/c111.png",
-        "normalized": "serie a"
-      },
-      "home": {
-        "id": 470,
-        "idProvider": "football-data",
-        "name": "Frosinone",
-        "fullName": "Frosinone Calcio",
-        "crest": "https://crests.football-data.org/470.png",
-        "normalized": "frosinone"
-      },
-      "away": {
-        "id": 110,
-        "idProvider": "football-data",
-        "name": "Lazio",
-        "fullName": "SS Lazio",
-        "crest": "https://crests.football-data.org/110.png",
-        "normalized": "lazio"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:558794",
-      "date": "2026-12-18",
-      "kickoff": "16:00",
-      "utcDate": "2026-12-18T19:00:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2003,
-        "idProvider": "football-data",
-        "code": "DED",
-        "name": "Eredivisie",
-        "logo": "https://crests.football-data.org/ED.png",
-        "normalized": "eredivisie"
-      },
-      "home": {
-        "id": 1912,
-        "idProvider": "football-data",
-        "name": "Telstar",
-        "fullName": "Telstar 1963",
-        "crest": "https://crests.football-data.org/1912.png",
-        "normalized": "telstar"
-      },
-      "away": {
-        "id": 672,
-        "idProvider": "football-data",
-        "name": "Willem II",
-        "fullName": "Willem II Tilburg",
-        "crest": "https://crests.football-data.org/672.png",
-        "normalized": "willem ii"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "of:a0df8b1ecf119acc",
-      "date": "2026-12-18",
-      "kickoff": "16:00",
-      "utcDate": "2026-12-18T19:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "DED",
-        "name": "Eredivisie",
-        "logo": "https://crests.football-data.org/ED.png",
-        "normalized": "eredivisie"
-      },
-      "home": {
-        "id": null,
-        "name": "Telstar 1963",
-        "fullName": "Telstar 1963",
-        "crest": null,
-        "normalized": "telstar 1963"
-      },
-      "away": {
-        "id": null,
-        "name": "Willem II Tilburg",
-        "fullName": "Willem II Tilburg",
-        "crest": null,
-        "normalized": "willem ii tilburg"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "fd:565894",
-      "date": "2026-12-18",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-18T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2002,
-        "idProvider": "football-data",
-        "code": "BL1",
-        "name": "Bundesliga",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "normalized": "bundesliga"
-      },
-      "home": {
-        "id": 5,
-        "idProvider": "football-data",
-        "name": "Bayern",
-        "fullName": "FC Bayern München",
-        "crest": "https://crests.football-data.org/5.png",
-        "normalized": "bayern"
-      },
-      "away": {
-        "id": 12,
-        "idProvider": "football-data",
-        "name": "Bremen",
-        "fullName": "SV Werder Bremen",
-        "crest": "https://crests.football-data.org/12.png",
-        "normalized": "bremen"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "bsd:213789",
-      "date": "2026-12-18",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-18T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 5,
-        "idProvider": "bsd",
-        "code": "BL1",
-        "name": "Bundesliga",
-        "logo": "https://crests.football-data.org/BL1.png",
-        "normalized": "bundesliga"
-      },
-      "home": {
-        "id": 79,
-        "idProvider": "bsd",
-        "name": "FC Bayern München",
-        "fullName": "FC Bayern München",
-        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg/330px-FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "normalized": "bayern munchen"
-      },
-      "away": {
-        "id": 88,
-        "idProvider": "bsd",
-        "name": "SV Werder Bremen",
-        "fullName": "SV Werder Bremen",
-        "crest": null,
-        "normalized": "sv werder bremen"
-      },
-      "sources": [
-        "bsd",
-        "openligadb"
-      ],
-      "sourcePriority": 80,
-      "provenance": {
-        "provider": "bsd",
-        "providerEventId": 213789,
-        "providerLeagueId": 5,
-        "providerSeasonId": 1091
-      }
-    },
-    {
-      "id": "fd:558486",
-      "date": "2026-12-18",
-      "kickoff": "16:45",
-      "utcDate": "2026-12-18T19:45:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2019,
-        "idProvider": "football-data",
-        "code": "SA",
-        "name": "Serie A",
-        "logo": "https://crests.football-data.org/c111.png",
-        "normalized": "serie a"
-      },
-      "home": {
-        "id": 5890,
-        "idProvider": "football-data",
-        "name": "Lecce",
-        "fullName": "US Lecce",
-        "crest": "https://crests.football-data.org/5890.png",
-        "normalized": "lecce"
-      },
-      "away": {
-        "id": 108,
-        "idProvider": "football-data",
-        "name": "Inter",
-        "fullName": "FC Internazionale Milano",
-        "crest": "https://crests.football-data.org/108.png",
-        "normalized": "inter"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562021",
-      "date": "2026-12-18",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-18T20:00:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 74,
-        "idProvider": "football-data",
-        "name": "West Brom",
-        "fullName": "West Bromwich Albion FC",
-        "crest": "https://crests.football-data.org/74.png",
-        "normalized": "west brom"
-      },
-      "away": {
-        "id": 356,
-        "idProvider": "football-data",
-        "name": "Sheffield Utd",
-        "fullName": "Sheffield United FC",
-        "crest": "https://crests.football-data.org/356.png",
-        "normalized": "sheffield utd"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "of:c497b81bd626c901",
-      "date": "2026-12-18",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-18T20:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "West Bromwich Albion FC",
-        "fullName": "West Bromwich Albion FC",
-        "crest": null,
-        "normalized": "west bromwich albion"
-      },
-      "away": {
-        "id": null,
-        "name": "Sheffield United FC",
-        "fullName": "Sheffield United FC",
-        "crest": null,
-        "normalized": "sheffield united"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
     {
       "id": "of:277030047bb866e8",
       "date": "2026-12-19",
