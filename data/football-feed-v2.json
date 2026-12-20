@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T20:08:12.677693Z",
+  "generatedAt": "2026-12-20T23:38:27.789978Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-20",
@@ -6042,7 +6042,7 @@
           "date": "2026-12-20",
           "kickoff": "15:30",
           "utcDate": "2026-12-20T18:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6144,7 +6144,7 @@
           "date": "2026-12-20",
           "kickoff": "15:30",
           "utcDate": "2026-12-20T18:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6246,7 +6246,7 @@
           "date": "2026-12-20",
           "kickoff": "15:30",
           "utcDate": "2026-12-20T18:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6343,7 +6343,7 @@
           "date": "2026-12-20",
           "kickoff": "16:00",
           "utcDate": "2026-12-20T19:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6531,7 +6531,7 @@
           "date": "2026-12-20",
           "kickoff": "16:45",
           "utcDate": "2026-12-20T19:45:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6628,7 +6628,7 @@
           "date": "2026-12-20",
           "kickoff": "17:00",
           "utcDate": "2026-12-20T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -6725,7 +6725,7 @@
           "date": "2026-12-20",
           "kickoff": "17:30",
           "utcDate": "2026-12-20T20:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -16594,7 +16594,7 @@
       "date": "2026-12-20",
       "kickoff": "15:30",
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -16696,7 +16696,7 @@
       "date": "2026-12-20",
       "kickoff": "15:30",
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -16798,7 +16798,7 @@
       "date": "2026-12-20",
       "kickoff": "15:30",
       "utcDate": "2026-12-20T18:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -16895,7 +16895,7 @@
       "date": "2026-12-20",
       "kickoff": "16:00",
       "utcDate": "2026-12-20T19:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -17083,7 +17083,7 @@
       "date": "2026-12-20",
       "kickoff": "16:45",
       "utcDate": "2026-12-20T19:45:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -17180,7 +17180,7 @@
       "date": "2026-12-20",
       "kickoff": "17:00",
       "utcDate": "2026-12-20T20:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -17277,7 +17277,7 @@
       "date": "2026-12-20",
       "kickoff": "17:30",
       "utcDate": "2026-12-20T20:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
