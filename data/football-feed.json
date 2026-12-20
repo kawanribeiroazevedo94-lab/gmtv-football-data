@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T08:15:21.198061Z",
+  "generatedAt": "2026-12-20T14:38:06.352408Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-20",
@@ -1197,7 +1197,7 @@
           "date": "2026-12-20",
           "kickoff": "09:30",
           "utcDate": "2026-12-20T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 94,
             "idProvider": "bsd",
@@ -1238,7 +1238,7 @@
           "date": "2026-12-20",
           "kickoff": "09:30",
           "utcDate": "2026-12-20T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 4938,
             "idProvider": "openligadb",
@@ -1279,7 +1279,7 @@
           "date": "2026-12-20",
           "kickoff": "09:30",
           "utcDate": "2026-12-20T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 94,
             "idProvider": "bsd",
@@ -1362,7 +1362,7 @@
           "date": "2026-12-20",
           "kickoff": "09:30",
           "utcDate": "2026-12-20T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 4938,
             "idProvider": "openligadb",
@@ -5062,7 +5062,7 @@
       "date": "2026-12-20",
       "kickoff": "09:30",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 94,
         "idProvider": "bsd",
@@ -5103,7 +5103,7 @@
       "date": "2026-12-20",
       "kickoff": "09:30",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 4938,
         "idProvider": "openligadb",
@@ -5144,7 +5144,7 @@
       "date": "2026-12-20",
       "kickoff": "09:30",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 94,
         "idProvider": "bsd",
@@ -5227,7 +5227,7 @@
       "date": "2026-12-20",
       "kickoff": "09:30",
       "utcDate": "2026-12-20T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 4938,
         "idProvider": "openligadb",
