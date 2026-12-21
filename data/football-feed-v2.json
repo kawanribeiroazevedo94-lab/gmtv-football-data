@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T15:29:36.165633Z",
+  "generatedAt": "2026-12-21T23:04:55.114662Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-21",
@@ -171,7 +171,7 @@
           "date": "2026-12-21",
           "kickoff": "15:45",
           "utcDate": "2026-12-21T18:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -268,7 +268,7 @@
           "date": "2026-12-21",
           "kickoff": "17:00",
           "utcDate": "2026-12-21T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": "competition:premier-league",
             "entityType": "competition",
@@ -367,7 +367,7 @@
           "date": "2026-12-21",
           "kickoff": "17:00",
           "utcDate": "2026-12-21T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -464,7 +464,7 @@
           "date": "2026-12-21",
           "kickoff": "17:45",
           "utcDate": "2026-12-21T20:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -5391,7 +5391,7 @@
       "date": "2026-12-21",
       "kickoff": "15:45",
       "utcDate": "2026-12-21T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -5488,7 +5488,7 @@
       "date": "2026-12-21",
       "kickoff": "17:00",
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": "competition:premier-league",
         "entityType": "competition",
@@ -5587,7 +5587,7 @@
       "date": "2026-12-21",
       "kickoff": "17:00",
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -5684,7 +5684,7 @@
       "date": "2026-12-21",
       "kickoff": "17:45",
       "utcDate": "2026-12-21T20:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
