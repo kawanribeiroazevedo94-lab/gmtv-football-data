@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T23:04:55.114662Z",
+  "generatedAt": "2026-12-22T06:47:02.135884Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-21",
-    "to": "2026-12-27"
+    "from": "2026-12-22",
+    "to": "2026-12-28"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 29,
+      "matches": 28,
       "error": null
     },
     "openFootball": {
@@ -72,7 +72,7 @@
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 11,
+      "matches": 10,
       "competitions": [
         {
           "shortcut": "bl1",
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 11,
+          "matchesInWindow": 10,
           "error": null
         }
       ]
@@ -158,156 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-21",
-      "label": "HOJE",
-      "count": 4,
-      "matches": [
-        {
-          "id": "fd:567383",
-          "date": "2026-12-21",
-          "kickoff": "15:45",
-          "utcDate": "2026-12-21T18:45:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 496,
-            "idProvider": "football-data",
-            "name": "Rio Ave",
-            "fullName": "Rio Ave FC",
-            "crest": "https://crests.football-data.org/496.png",
-            "normalized": "rio ave"
-          },
-          "away": {
-            "id": 1903,
-            "idProvider": "football-data",
-            "name": "SL Benfica",
-            "fullName": "Sport Lisboa e Benfica",
-            "crest": "https://crests.football-data.org/1903.png",
-            "normalized": "sl benfica"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560701",
-          "date": "2026-12-21",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-21T20:00:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 61,
-            "idProvider": "football-data",
-            "name": "Chelsea",
-            "fullName": "Chelsea FC",
-            "crest": "https://crests.football-data.org/61.png",
-            "normalized": "chelsea"
-          },
-          "away": {
-            "id": 58,
-            "idProvider": "football-data",
-            "name": "Aston Villa",
-            "fullName": "Aston Villa FC",
-            "crest": "https://crests.football-data.org/58.png",
-            "normalized": "aston villa"
-          },
-          "sources": [
-            "football-data",
-            "openligadb"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:564788",
-          "date": "2026-12-21",
-          "kickoff": "17:00",
-          "utcDate": "2026-12-21T20:00:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2014,
-            "idProvider": "football-data",
-            "code": "PD",
-            "name": "Primera Division",
-            "logo": "https://crests.football-data.org/laliga.png",
-            "normalized": "primera division"
-          },
-          "home": {
-            "id": 77,
-            "idProvider": "football-data",
-            "name": "Athletic",
-            "fullName": "Athletic Club",
-            "crest": "https://crests.football-data.org/77.png",
-            "normalized": "athletic"
-          },
-          "away": {
-            "id": 90,
-            "idProvider": "football-data",
-            "name": "Real Betis",
-            "fullName": "Real Betis Balompié",
-            "crest": "https://crests.football-data.org/90.png",
-            "normalized": "real betis"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:567387",
-          "date": "2026-12-21",
-          "kickoff": "17:45",
-          "utcDate": "2026-12-21T20:45:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 5531,
-            "idProvider": "football-data",
-            "name": "Famalicão",
-            "fullName": "FC Famalicão",
-            "crest": "https://crests.football-data.org/5531.png",
-            "normalized": "famalicao"
-          },
-          "away": {
-            "id": 503,
-            "idProvider": "football-data",
-            "name": "Porto",
-            "fullName": "FC Porto",
-            "crest": "https://crests.football-data.org/503.png",
-            "normalized": "porto"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        }
-      ]
-    },
-    {
       "date": "2026-12-22",
-      "label": "22/12",
+      "label": "HOJE",
       "count": 2,
       "matches": [
         {
@@ -2079,150 +1931,121 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "label": "28/12",
+      "count": 3,
+      "matches": [
+        {
+          "id": "fd:567399",
+          "date": "2026-12-28",
+          "kickoff": "15:00",
+          "utcDate": "2026-12-28T18:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 5575,
+            "idProvider": "football-data",
+            "name": "Marítimo",
+            "fullName": "CS Marítimo",
+            "crest": "https://crests.football-data.org/5575.png",
+            "normalized": "maritimo"
+          },
+          "away": {
+            "id": 5613,
+            "idProvider": "football-data",
+            "name": "Braga",
+            "fullName": "Sporting Clube de Braga",
+            "crest": "https://crests.football-data.org/5613.png",
+            "normalized": "braga"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:567398",
+          "date": "2026-12-28",
+          "kickoff": "15:45",
+          "utcDate": "2026-12-28T18:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 5533,
+            "idProvider": "football-data",
+            "name": "Gil Vicente",
+            "fullName": "Gil Vicente FC",
+            "crest": "https://crests.football-data.org/5533.png",
+            "normalized": "gil vicente"
+          },
+          "away": {
+            "id": 712,
+            "idProvider": "football-data",
+            "name": "Arouca",
+            "fullName": "FC Arouca",
+            "crest": "https://crests.football-data.org/712.png",
+            "normalized": "arouca"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:567394",
+          "date": "2026-12-28",
+          "kickoff": "17:45",
+          "utcDate": "2026-12-28T20:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 503,
+            "idProvider": "football-data",
+            "name": "Porto",
+            "fullName": "FC Porto",
+            "crest": "https://crests.football-data.org/503.png",
+            "normalized": "porto"
+          },
+          "away": {
+            "id": 5529,
+            "idProvider": "football-data",
+            "name": "CD Nacional",
+            "fullName": "CD Nacional",
+            "crest": "https://crests.football-data.org/5529.png",
+            "normalized": "cd nacional"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
-    {
-      "id": "fd:567383",
-      "date": "2026-12-21",
-      "kickoff": "15:45",
-      "utcDate": "2026-12-21T18:45:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 496,
-        "idProvider": "football-data",
-        "name": "Rio Ave",
-        "fullName": "Rio Ave FC",
-        "crest": "https://crests.football-data.org/496.png",
-        "normalized": "rio ave"
-      },
-      "away": {
-        "id": 1903,
-        "idProvider": "football-data",
-        "name": "SL Benfica",
-        "fullName": "Sport Lisboa e Benfica",
-        "crest": "https://crests.football-data.org/1903.png",
-        "normalized": "sl benfica"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560701",
-      "date": "2026-12-21",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 61,
-        "idProvider": "football-data",
-        "name": "Chelsea",
-        "fullName": "Chelsea FC",
-        "crest": "https://crests.football-data.org/61.png",
-        "normalized": "chelsea"
-      },
-      "away": {
-        "id": 58,
-        "idProvider": "football-data",
-        "name": "Aston Villa",
-        "fullName": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png",
-        "normalized": "aston villa"
-      },
-      "sources": [
-        "football-data",
-        "openligadb"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:564788",
-      "date": "2026-12-21",
-      "kickoff": "17:00",
-      "utcDate": "2026-12-21T20:00:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2014,
-        "idProvider": "football-data",
-        "code": "PD",
-        "name": "Primera Division",
-        "logo": "https://crests.football-data.org/laliga.png",
-        "normalized": "primera division"
-      },
-      "home": {
-        "id": 77,
-        "idProvider": "football-data",
-        "name": "Athletic",
-        "fullName": "Athletic Club",
-        "crest": "https://crests.football-data.org/77.png",
-        "normalized": "athletic"
-      },
-      "away": {
-        "id": 90,
-        "idProvider": "football-data",
-        "name": "Real Betis",
-        "fullName": "Real Betis Balompié",
-        "crest": "https://crests.football-data.org/90.png",
-        "normalized": "real betis"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:567387",
-      "date": "2026-12-21",
-      "kickoff": "17:45",
-      "utcDate": "2026-12-21T20:45:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 5531,
-        "idProvider": "football-data",
-        "name": "Famalicão",
-        "fullName": "FC Famalicão",
-        "crest": "https://crests.football-data.org/5531.png",
-        "normalized": "famalicao"
-      },
-      "away": {
-        "id": 503,
-        "idProvider": "football-data",
-        "name": "Porto",
-        "fullName": "FC Porto",
-        "crest": "https://crests.football-data.org/503.png",
-        "normalized": "porto"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
     {
       "id": "fd:567384",
       "date": "2026-12-22",
@@ -3956,6 +3779,111 @@
         "football-data",
         "openligadb",
         "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567399",
+      "date": "2026-12-28",
+      "kickoff": "15:00",
+      "utcDate": "2026-12-28T18:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 5575,
+        "idProvider": "football-data",
+        "name": "Marítimo",
+        "fullName": "CS Marítimo",
+        "crest": "https://crests.football-data.org/5575.png",
+        "normalized": "maritimo"
+      },
+      "away": {
+        "id": 5613,
+        "idProvider": "football-data",
+        "name": "Braga",
+        "fullName": "Sporting Clube de Braga",
+        "crest": "https://crests.football-data.org/5613.png",
+        "normalized": "braga"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567398",
+      "date": "2026-12-28",
+      "kickoff": "15:45",
+      "utcDate": "2026-12-28T18:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 5533,
+        "idProvider": "football-data",
+        "name": "Gil Vicente",
+        "fullName": "Gil Vicente FC",
+        "crest": "https://crests.football-data.org/5533.png",
+        "normalized": "gil vicente"
+      },
+      "away": {
+        "id": 712,
+        "idProvider": "football-data",
+        "name": "Arouca",
+        "fullName": "FC Arouca",
+        "crest": "https://crests.football-data.org/712.png",
+        "normalized": "arouca"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567394",
+      "date": "2026-12-28",
+      "kickoff": "17:45",
+      "utcDate": "2026-12-28T20:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 503,
+        "idProvider": "football-data",
+        "name": "Porto",
+        "fullName": "FC Porto",
+        "crest": "https://crests.football-data.org/503.png",
+        "normalized": "porto"
+      },
+      "away": {
+        "id": 5529,
+        "idProvider": "football-data",
+        "name": "CD Nacional",
+        "fullName": "CD Nacional",
+        "crest": "https://crests.football-data.org/5529.png",
+        "normalized": "cd nacional"
+      },
+      "sources": [
+        "football-data"
       ],
       "sourcePriority": 100
     }
