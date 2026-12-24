@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T00:25:47.686317Z",
+  "generatedAt": "2026-12-24T08:55:34.935004Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-23",
-    "to": "2026-12-29"
+    "from": "2026-12-24",
+    "to": "2026-12-30"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 43,
+      "matches": 51,
       "error": null
     },
     "openFootball": {
       "ok": true,
-      "matches": 46,
+      "matches": 53,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
           "ok": true,
-          "matchesInWindow": 13
+          "matchesInWindow": 20
         },
         {
           "dataset": "2026-27/en.2.json",
@@ -72,7 +72,7 @@
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 13,
+      "matches": 20,
       "competitions": [
         {
           "shortcut": "bl1",
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 13,
+          "matchesInWindow": 20,
           "error": null
         }
       ]
@@ -158,14 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-23",
-      "label": "HOJE",
-      "count": 0,
-      "matches": []
-    },
-    {
       "date": "2026-12-24",
-      "label": "24/12",
+      "label": "HOJE",
       "count": 0,
       "matches": []
     },
@@ -2936,6 +2930,387 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "label": "30/12",
+      "count": 10,
+      "matches": [
+        {
+          "id": "fd:560713",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 1076,
+            "idProvider": "football-data",
+            "name": "Coventry City",
+            "fullName": "Coventry City FC",
+            "crest": "https://crests.football-data.org/1076.png",
+            "normalized": "coventry city"
+          },
+          "away": {
+            "id": 402,
+            "idProvider": "football-data",
+            "name": "Brentford",
+            "fullName": "Brentford FC",
+            "crest": "https://crests.football-data.org/402.png",
+            "normalized": "brentford"
+          },
+          "sources": [
+            "football-data",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "oldb:86700",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 5996,
+            "idProvider": "openligadb",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 8795,
+            "idProvider": "openligadb",
+            "name": "Coventry City",
+            "fullName": "Coventry City",
+            "crest": "https://crests.football-data.org/1076.png",
+            "normalized": "coventry city"
+          },
+          "away": {
+            "id": 5967,
+            "idProvider": "openligadb",
+            "name": "Brentford F.C.",
+            "fullName": "Brentford F.C.",
+            "crest": null,
+            "normalized": "brentford f c"
+          },
+          "sources": [
+            "openligadb"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 86700,
+            "providerCompetitionId": 5996,
+            "shortcut": "pl"
+          }
+        },
+        {
+          "id": "fd:560721",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 354,
+            "idProvider": "football-data",
+            "name": "Crystal Palace",
+            "fullName": "Crystal Palace FC",
+            "crest": "https://crests.football-data.org/354.png",
+            "normalized": "crystal palace"
+          },
+          "away": {
+            "id": 1044,
+            "idProvider": "football-data",
+            "name": "Bournemouth",
+            "fullName": "AFC Bournemouth",
+            "crest": "https://crests.football-data.org/bournemouth.png",
+            "normalized": "bournemouth"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560712",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 63,
+            "idProvider": "football-data",
+            "name": "Fulham",
+            "fullName": "Fulham FC",
+            "crest": "https://crests.football-data.org/63.png",
+            "normalized": "fulham"
+          },
+          "away": {
+            "id": 57,
+            "idProvider": "football-data",
+            "name": "Arsenal",
+            "fullName": "Arsenal FC",
+            "crest": "https://crests.football-data.org/57.png",
+            "normalized": "arsenal"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560717",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 66,
+            "idProvider": "football-data",
+            "name": "Man United",
+            "fullName": "Manchester United FC",
+            "crest": "https://crests.football-data.org/66.png",
+            "normalized": "man united"
+          },
+          "away": {
+            "id": 71,
+            "idProvider": "football-data",
+            "name": "Sunderland",
+            "fullName": "Sunderland AFC",
+            "crest": "https://crests.football-data.org/71.png",
+            "normalized": "sunderland"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560715",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 67,
+            "idProvider": "football-data",
+            "name": "Newcastle",
+            "fullName": "Newcastle United FC",
+            "crest": "https://crests.football-data.org/67.png",
+            "normalized": "newcastle"
+          },
+          "away": {
+            "id": 351,
+            "idProvider": "football-data",
+            "name": "Nottingham",
+            "fullName": "Nottingham Forest FC",
+            "crest": "https://crests.football-data.org/351.png",
+            "normalized": "nottingham"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "oldb:86707",
+          "date": "2026-12-30",
+          "kickoff": "16:30",
+          "utcDate": "2026-12-30T19:30:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 5996,
+            "idProvider": "openligadb",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 1075,
+            "idProvider": "openligadb",
+            "name": "Newcastle United FC",
+            "fullName": "Newcastle United FC",
+            "crest": null,
+            "normalized": "newcastle united"
+          },
+          "away": {
+            "id": 8793,
+            "idProvider": "openligadb",
+            "name": "Nottingham Forest",
+            "fullName": "Nottingham Forest",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+            "normalized": "nottingham forest"
+          },
+          "sources": [
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 86707,
+            "providerCompetitionId": 5996,
+            "shortcut": "pl"
+          }
+        },
+        {
+          "id": "fd:560714",
+          "date": "2026-12-30",
+          "kickoff": "17:15",
+          "utcDate": "2026-12-30T20:15:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 58,
+            "idProvider": "football-data",
+            "name": "Aston Villa",
+            "fullName": "Aston Villa FC",
+            "crest": "https://crests.football-data.org/58.png",
+            "normalized": "aston villa"
+          },
+          "away": {
+            "id": 64,
+            "idProvider": "football-data",
+            "name": "Liverpool",
+            "fullName": "Liverpool FC",
+            "crest": "https://crests.football-data.org/64.png",
+            "normalized": "liverpool"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560718",
+          "date": "2026-12-30",
+          "kickoff": "17:15",
+          "utcDate": "2026-12-30T20:15:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 349,
+            "idProvider": "football-data",
+            "name": "Ipswich Town",
+            "fullName": "Ipswich Town FC",
+            "crest": "https://crests.football-data.org/349.png",
+            "normalized": "ipswich town"
+          },
+          "away": {
+            "id": 61,
+            "idProvider": "football-data",
+            "name": "Chelsea",
+            "fullName": "Chelsea FC",
+            "crest": "https://crests.football-data.org/61.png",
+            "normalized": "chelsea"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:567400",
+          "date": "2026-12-30",
+          "kickoff": "17:15",
+          "utcDate": "2026-12-30T20:15:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 582,
+            "idProvider": "football-data",
+            "name": "Estoril Praia",
+            "fullName": "GD Estoril Praia",
+            "crest": "https://crests.football-data.org/582.png",
+            "normalized": "estoril praia"
+          },
+          "away": {
+            "id": 7822,
+            "idProvider": "football-data",
+            "name": "Alverca",
+            "fullName": "FC Alverca",
+            "crest": "https://crests.football-data.org/7822.png",
+            "normalized": "alverca"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
@@ -5667,6 +6042,380 @@
         "fullName": "Sporting Clube de Portugal",
         "crest": "https://crests.football-data.org/498.png",
         "normalized": "sporting cp"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560713",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 1076,
+        "idProvider": "football-data",
+        "name": "Coventry City",
+        "fullName": "Coventry City FC",
+        "crest": "https://crests.football-data.org/1076.png",
+        "normalized": "coventry city"
+      },
+      "away": {
+        "id": 402,
+        "idProvider": "football-data",
+        "name": "Brentford",
+        "fullName": "Brentford FC",
+        "crest": "https://crests.football-data.org/402.png",
+        "normalized": "brentford"
+      },
+      "sources": [
+        "football-data",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "oldb:86700",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 5996,
+        "idProvider": "openligadb",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 8795,
+        "idProvider": "openligadb",
+        "name": "Coventry City",
+        "fullName": "Coventry City",
+        "crest": "https://crests.football-data.org/1076.png",
+        "normalized": "coventry city"
+      },
+      "away": {
+        "id": 5967,
+        "idProvider": "openligadb",
+        "name": "Brentford F.C.",
+        "fullName": "Brentford F.C.",
+        "crest": null,
+        "normalized": "brentford f c"
+      },
+      "sources": [
+        "openligadb"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 86700,
+        "providerCompetitionId": 5996,
+        "shortcut": "pl"
+      }
+    },
+    {
+      "id": "fd:560721",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 354,
+        "idProvider": "football-data",
+        "name": "Crystal Palace",
+        "fullName": "Crystal Palace FC",
+        "crest": "https://crests.football-data.org/354.png",
+        "normalized": "crystal palace"
+      },
+      "away": {
+        "id": 1044,
+        "idProvider": "football-data",
+        "name": "Bournemouth",
+        "fullName": "AFC Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png",
+        "normalized": "bournemouth"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560712",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 63,
+        "idProvider": "football-data",
+        "name": "Fulham",
+        "fullName": "Fulham FC",
+        "crest": "https://crests.football-data.org/63.png",
+        "normalized": "fulham"
+      },
+      "away": {
+        "id": 57,
+        "idProvider": "football-data",
+        "name": "Arsenal",
+        "fullName": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png",
+        "normalized": "arsenal"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560717",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 66,
+        "idProvider": "football-data",
+        "name": "Man United",
+        "fullName": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png",
+        "normalized": "man united"
+      },
+      "away": {
+        "id": 71,
+        "idProvider": "football-data",
+        "name": "Sunderland",
+        "fullName": "Sunderland AFC",
+        "crest": "https://crests.football-data.org/71.png",
+        "normalized": "sunderland"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560715",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 67,
+        "idProvider": "football-data",
+        "name": "Newcastle",
+        "fullName": "Newcastle United FC",
+        "crest": "https://crests.football-data.org/67.png",
+        "normalized": "newcastle"
+      },
+      "away": {
+        "id": 351,
+        "idProvider": "football-data",
+        "name": "Nottingham",
+        "fullName": "Nottingham Forest FC",
+        "crest": "https://crests.football-data.org/351.png",
+        "normalized": "nottingham"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "oldb:86707",
+      "date": "2026-12-30",
+      "kickoff": "16:30",
+      "utcDate": "2026-12-30T19:30:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 5996,
+        "idProvider": "openligadb",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 1075,
+        "idProvider": "openligadb",
+        "name": "Newcastle United FC",
+        "fullName": "Newcastle United FC",
+        "crest": null,
+        "normalized": "newcastle united"
+      },
+      "away": {
+        "id": 8793,
+        "idProvider": "openligadb",
+        "name": "Nottingham Forest",
+        "fullName": "Nottingham Forest",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+        "normalized": "nottingham forest"
+      },
+      "sources": [
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 86707,
+        "providerCompetitionId": 5996,
+        "shortcut": "pl"
+      }
+    },
+    {
+      "id": "fd:560714",
+      "date": "2026-12-30",
+      "kickoff": "17:15",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 58,
+        "idProvider": "football-data",
+        "name": "Aston Villa",
+        "fullName": "Aston Villa FC",
+        "crest": "https://crests.football-data.org/58.png",
+        "normalized": "aston villa"
+      },
+      "away": {
+        "id": 64,
+        "idProvider": "football-data",
+        "name": "Liverpool",
+        "fullName": "Liverpool FC",
+        "crest": "https://crests.football-data.org/64.png",
+        "normalized": "liverpool"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560718",
+      "date": "2026-12-30",
+      "kickoff": "17:15",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 349,
+        "idProvider": "football-data",
+        "name": "Ipswich Town",
+        "fullName": "Ipswich Town FC",
+        "crest": "https://crests.football-data.org/349.png",
+        "normalized": "ipswich town"
+      },
+      "away": {
+        "id": 61,
+        "idProvider": "football-data",
+        "name": "Chelsea",
+        "fullName": "Chelsea FC",
+        "crest": "https://crests.football-data.org/61.png",
+        "normalized": "chelsea"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567400",
+      "date": "2026-12-30",
+      "kickoff": "17:15",
+      "utcDate": "2026-12-30T20:15:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 582,
+        "idProvider": "football-data",
+        "name": "Estoril Praia",
+        "fullName": "GD Estoril Praia",
+        "crest": "https://crests.football-data.org/582.png",
+        "normalized": "estoril praia"
+      },
+      "away": {
+        "id": 7822,
+        "idProvider": "football-data",
+        "name": "Alverca",
+        "fullName": "FC Alverca",
+        "crest": "https://crests.football-data.org/7822.png",
+        "normalized": "alverca"
       },
       "sources": [
         "football-data"
