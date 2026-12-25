@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T22:59:43.499818Z",
+  "generatedAt": "2026-12-25T06:07:07.026916Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-24",
-    "to": "2026-12-30"
+    "from": "2026-12-25",
+    "to": "2026-12-31"
   },
   "sources": {
     "footballData": {
@@ -162,14 +162,8 @@
   },
   "days": [
     {
-      "date": "2026-12-24",
-      "label": "HOJE",
-      "count": 0,
-      "matches": []
-    },
-    {
       "date": "2026-12-25",
-      "label": "25/12",
+      "label": "HOJE",
       "count": 0,
       "matches": []
     },
@@ -8770,6 +8764,12 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "label": "31/12",
+      "count": 0,
+      "matches": []
     }
   ],
   "matches": [
