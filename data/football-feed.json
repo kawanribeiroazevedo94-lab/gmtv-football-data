@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T05:58:15.095124Z",
+  "generatedAt": "2026-12-26T13:12:07.806901Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-26",
@@ -167,7 +167,7 @@
           "date": "2026-12-26",
           "kickoff": "09:30",
           "utcDate": "2026-12-26T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -266,7 +266,7 @@
           "date": "2026-12-26",
           "kickoff": "09:30",
           "utcDate": "2026-12-26T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -301,7 +301,7 @@
           "date": "2026-12-26",
           "kickoff": "09:30",
           "utcDate": "2026-12-26T12:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -4161,7 +4161,7 @@
       "date": "2026-12-26",
       "kickoff": "09:30",
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -4260,7 +4260,7 @@
       "date": "2026-12-26",
       "kickoff": "09:30",
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
@@ -4295,7 +4295,7 @@
       "date": "2026-12-26",
       "kickoff": "09:30",
       "utcDate": "2026-12-26T12:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
