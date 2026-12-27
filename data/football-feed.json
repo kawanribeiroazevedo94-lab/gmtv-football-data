@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T13:23:37.381321Z",
+  "generatedAt": "2026-12-27T18:55:19.814128Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-27",
@@ -455,7 +455,7 @@
           "date": "2026-12-27",
           "kickoff": "11:00",
           "utcDate": "2026-12-27T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -492,7 +492,7 @@
           "date": "2026-12-27",
           "kickoff": "12:30",
           "utcDate": "2026-12-27T15:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2017,
             "idProvider": "football-data",
@@ -527,7 +527,7 @@
           "date": "2026-12-27",
           "kickoff": "13:30",
           "utcDate": "2026-12-27T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -562,7 +562,7 @@
           "date": "2026-12-27",
           "kickoff": "13:30",
           "utcDate": "2026-12-27T16:30:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "competition": {
             "id": 5996,
             "idProvider": "openligadb",
@@ -4417,7 +4417,7 @@
       "date": "2026-12-27",
       "kickoff": "11:00",
       "utcDate": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -4454,7 +4454,7 @@
       "date": "2026-12-27",
       "kickoff": "12:30",
       "utcDate": "2026-12-27T15:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2017,
         "idProvider": "football-data",
@@ -4489,7 +4489,7 @@
       "date": "2026-12-27",
       "kickoff": "13:30",
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
@@ -4524,7 +4524,7 @@
       "date": "2026-12-27",
       "kickoff": "13:30",
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "competition": {
         "id": 5996,
         "idProvider": "openligadb",
