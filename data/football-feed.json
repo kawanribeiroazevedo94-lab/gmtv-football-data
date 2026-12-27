@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T18:55:19.814128Z",
+  "generatedAt": "2026-12-27T23:59:06.408537Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-27",
@@ -604,7 +604,7 @@
           "date": "2026-12-27",
           "kickoff": "16:00",
           "utcDate": "2026-12-27T19:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "id": 2021,
             "idProvider": "football-data",
@@ -4566,7 +4566,7 @@
       "date": "2026-12-27",
       "kickoff": "16:00",
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "id": 2021,
         "idProvider": "football-data",
