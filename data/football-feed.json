@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T06:44:44.897057Z",
+  "generatedAt": "2026-12-28T19:07:56.022139Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-28",
@@ -14,12 +14,12 @@
     },
     "openFootball": {
       "ok": true,
-      "matches": 73,
+      "matches": 53,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
-          "ok": true,
-          "matchesInWindow": 20
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "dataset": "2026-27/en.2.json",
@@ -408,8 +408,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -479,8 +478,7 @@
             "normalized": "brighton hove albion"
           },
           "sources": [
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 70,
           "provenance": {
@@ -1197,8 +1195,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -1275,8 +1272,7 @@
             "normalized": "brentford"
           },
           "sources": [
-            "football-data",
-            "openfootball"
+            "football-data"
           ],
           "sourcePriority": 100
         },
@@ -1353,8 +1349,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -1390,8 +1385,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -1427,8 +1421,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -1498,8 +1491,7 @@
             "normalized": "nottingham forest"
           },
           "sources": [
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 70,
           "provenance": {
@@ -1541,8 +1533,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -1578,8 +1569,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -2467,8 +2457,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         }
@@ -2801,8 +2790,7 @@
             "normalized": "manchester united"
           },
           "sources": [
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 70,
           "provenance": {
@@ -2984,8 +2972,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -3020,8 +3007,7 @@
             "normalized": "crystal palace"
           },
           "sources": [
-            "football-data",
-            "openfootball"
+            "football-data"
           ],
           "sourcePriority": 100
         },
@@ -3098,8 +3084,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -3169,8 +3154,7 @@
             "normalized": "fulham"
           },
           "sources": [
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 70,
           "provenance": {
@@ -3212,8 +3196,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -3354,8 +3337,7 @@
           },
           "sources": [
             "football-data",
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 100
         },
@@ -4457,8 +4439,7 @@
             "normalized": "newcastle united"
           },
           "sources": [
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 70,
           "provenance": {
@@ -4744,8 +4725,7 @@
             "normalized": "tottenham hotspur"
           },
           "sources": [
-            "openligadb",
-            "openfootball"
+            "openligadb"
           ],
           "sourcePriority": 70,
           "provenance": {
@@ -5275,8 +5255,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -5346,8 +5325,7 @@
         "normalized": "brighton hove albion"
       },
       "sources": [
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 70,
       "provenance": {
@@ -6064,8 +6042,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -6135,8 +6112,7 @@
         "normalized": "brentford"
       },
       "sources": [
-        "football-data",
-        "openfootball"
+        "football-data"
       ],
       "sourcePriority": 100
     },
@@ -6213,8 +6189,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -6250,8 +6225,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -6287,8 +6261,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -6358,8 +6331,7 @@
         "normalized": "nottingham forest"
       },
       "sources": [
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 70,
       "provenance": {
@@ -6401,8 +6373,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -6438,8 +6409,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -7314,8 +7284,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -7641,8 +7610,7 @@
         "normalized": "manchester united"
       },
       "sources": [
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 70,
       "provenance": {
@@ -7824,8 +7792,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -7860,8 +7827,7 @@
         "normalized": "crystal palace"
       },
       "sources": [
-        "football-data",
-        "openfootball"
+        "football-data"
       ],
       "sourcePriority": 100
     },
@@ -7938,8 +7904,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -8009,8 +7974,7 @@
         "normalized": "fulham"
       },
       "sources": [
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 70,
       "provenance": {
@@ -8052,8 +8016,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -8194,8 +8157,7 @@
       },
       "sources": [
         "football-data",
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 100
     },
@@ -9290,8 +9252,7 @@
         "normalized": "newcastle united"
       },
       "sources": [
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 70,
       "provenance": {
@@ -9577,8 +9538,7 @@
         "normalized": "tottenham hotspur"
       },
       "sources": [
-        "openligadb",
-        "openfootball"
+        "openligadb"
       ],
       "sourcePriority": 70,
       "provenance": {
