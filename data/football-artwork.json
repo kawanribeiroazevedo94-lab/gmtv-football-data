@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T23:59:06Z",
+  "generatedAt": "2026-12-28T06:44:45Z",
   "records": [
     {
       "id": "espn:competition:630",
@@ -8322,7 +8322,9 @@
       "name": "FC Getafe",
       "kind": "team",
       "entityType": "club",
-      "aliases": [],
+      "aliases": [
+        "Getafe CF"
+      ],
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Getafe_CF_Logo.png/330px-Getafe_CF_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "league": null,
       "leagues": [
