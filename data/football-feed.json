@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T03:01:09.809634Z",
+  "generatedAt": "2026-12-29T12:40:17.667285Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-28",
-    "to": "2027-01-03"
+    "from": "2026-12-29",
+    "to": "2027-01-04"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 81,
+      "matches": 80,
       "error": null
     },
     "openFootball": {
@@ -158,120 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-28",
-      "label": "HOJE",
-      "count": 3,
-      "matches": [
-        {
-          "id": "fd:567399",
-          "date": "2026-12-28",
-          "kickoff": "15:00",
-          "utcDate": "2026-12-28T18:00:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 5575,
-            "idProvider": "football-data",
-            "name": "Marítimo",
-            "fullName": "CS Marítimo",
-            "crest": "https://crests.football-data.org/5575.png",
-            "normalized": "maritimo"
-          },
-          "away": {
-            "id": 5613,
-            "idProvider": "football-data",
-            "name": "Braga",
-            "fullName": "Sporting Clube de Braga",
-            "crest": "https://crests.football-data.org/5613.png",
-            "normalized": "braga"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:567398",
-          "date": "2026-12-28",
-          "kickoff": "15:45",
-          "utcDate": "2026-12-28T18:45:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 5533,
-            "idProvider": "football-data",
-            "name": "Gil Vicente",
-            "fullName": "Gil Vicente FC",
-            "crest": "https://crests.football-data.org/5533.png",
-            "normalized": "gil vicente"
-          },
-          "away": {
-            "id": 712,
-            "idProvider": "football-data",
-            "name": "Arouca",
-            "fullName": "FC Arouca",
-            "crest": "https://crests.football-data.org/712.png",
-            "normalized": "arouca"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:567394",
-          "date": "2026-12-28",
-          "kickoff": "17:45",
-          "utcDate": "2026-12-28T20:45:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 503,
-            "idProvider": "football-data",
-            "name": "Porto",
-            "fullName": "FC Porto",
-            "crest": "https://crests.football-data.org/503.png",
-            "normalized": "porto"
-          },
-          "away": {
-            "id": 5529,
-            "idProvider": "football-data",
-            "name": "CD Nacional",
-            "fullName": "CD Nacional",
-            "crest": "https://crests.football-data.org/5529.png",
-            "normalized": "cd nacional"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        }
-      ]
-    },
-    {
       "date": "2026-12-29",
-      "label": "29/12",
+      "label": "HOJE",
       "count": 28,
       "matches": [
         {
@@ -5033,114 +4921,86 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2027-01-04",
+      "label": "04/01",
+      "count": 2,
+      "matches": [
+        {
+          "id": "fd:564803",
+          "date": "2027-01-04",
+          "kickoff": "17:00",
+          "utcDate": "2027-01-04T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2014,
+            "idProvider": "football-data",
+            "code": "PD",
+            "name": "Primera Division",
+            "logo": "https://crests.football-data.org/laliga.png",
+            "normalized": "primera division"
+          },
+          "home": {
+            "id": 90,
+            "idProvider": "football-data",
+            "name": "Real Betis",
+            "fullName": "Real Betis Balompié",
+            "crest": "https://crests.football-data.org/90.png",
+            "normalized": "real betis"
+          },
+          "away": {
+            "id": 263,
+            "idProvider": "football-data",
+            "name": "Alavés",
+            "fullName": "Deportivo Alavés",
+            "crest": "https://crests.football-data.org/263.png",
+            "normalized": "alaves"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:567348",
+          "date": "2027-01-04",
+          "kickoff": "17:15",
+          "utcDate": "2027-01-04T20:15:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2017,
+            "idProvider": "football-data",
+            "code": "PPL",
+            "name": "Primeira Liga",
+            "logo": "https://crests.football-data.org/PPL.png",
+            "normalized": "primeira liga"
+          },
+          "home": {
+            "id": 582,
+            "idProvider": "football-data",
+            "name": "Estoril Praia",
+            "fullName": "GD Estoril Praia",
+            "crest": "https://crests.football-data.org/582.png",
+            "normalized": "estoril praia"
+          },
+          "away": {
+            "id": 5575,
+            "idProvider": "football-data",
+            "name": "Marítimo",
+            "fullName": "CS Marítimo",
+            "crest": "https://crests.football-data.org/5575.png",
+            "normalized": "maritimo"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
-    {
-      "id": "fd:567399",
-      "date": "2026-12-28",
-      "kickoff": "15:00",
-      "utcDate": "2026-12-28T18:00:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 5575,
-        "idProvider": "football-data",
-        "name": "Marítimo",
-        "fullName": "CS Marítimo",
-        "crest": "https://crests.football-data.org/5575.png",
-        "normalized": "maritimo"
-      },
-      "away": {
-        "id": 5613,
-        "idProvider": "football-data",
-        "name": "Braga",
-        "fullName": "Sporting Clube de Braga",
-        "crest": "https://crests.football-data.org/5613.png",
-        "normalized": "braga"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:567398",
-      "date": "2026-12-28",
-      "kickoff": "15:45",
-      "utcDate": "2026-12-28T18:45:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 5533,
-        "idProvider": "football-data",
-        "name": "Gil Vicente",
-        "fullName": "Gil Vicente FC",
-        "crest": "https://crests.football-data.org/5533.png",
-        "normalized": "gil vicente"
-      },
-      "away": {
-        "id": 712,
-        "idProvider": "football-data",
-        "name": "Arouca",
-        "fullName": "FC Arouca",
-        "crest": "https://crests.football-data.org/712.png",
-        "normalized": "arouca"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:567394",
-      "date": "2026-12-28",
-      "kickoff": "17:45",
-      "utcDate": "2026-12-28T20:45:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 503,
-        "idProvider": "football-data",
-        "name": "Porto",
-        "fullName": "FC Porto",
-        "crest": "https://crests.football-data.org/503.png",
-        "normalized": "porto"
-      },
-      "away": {
-        "id": 5529,
-        "idProvider": "football-data",
-        "name": "CD Nacional",
-        "fullName": "CD Nacional",
-        "crest": "https://crests.football-data.org/5529.png",
-        "normalized": "cd nacional"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
     {
       "id": "fd:562044",
       "date": "2026-12-29",
@@ -9859,6 +9719,76 @@
         "fullName": "Rio Ave FC",
         "crest": "https://crests.football-data.org/496.png",
         "normalized": "rio ave"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:564803",
+      "date": "2027-01-04",
+      "kickoff": "17:00",
+      "utcDate": "2027-01-04T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2014,
+        "idProvider": "football-data",
+        "code": "PD",
+        "name": "Primera Division",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "normalized": "primera division"
+      },
+      "home": {
+        "id": 90,
+        "idProvider": "football-data",
+        "name": "Real Betis",
+        "fullName": "Real Betis Balompié",
+        "crest": "https://crests.football-data.org/90.png",
+        "normalized": "real betis"
+      },
+      "away": {
+        "id": 263,
+        "idProvider": "football-data",
+        "name": "Alavés",
+        "fullName": "Deportivo Alavés",
+        "crest": "https://crests.football-data.org/263.png",
+        "normalized": "alaves"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:567348",
+      "date": "2027-01-04",
+      "kickoff": "17:15",
+      "utcDate": "2027-01-04T20:15:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2017,
+        "idProvider": "football-data",
+        "code": "PPL",
+        "name": "Primeira Liga",
+        "logo": "https://crests.football-data.org/PPL.png",
+        "normalized": "primeira liga"
+      },
+      "home": {
+        "id": 582,
+        "idProvider": "football-data",
+        "name": "Estoril Praia",
+        "fullName": "GD Estoril Praia",
+        "crest": "https://crests.football-data.org/582.png",
+        "normalized": "estoril praia"
+      },
+      "away": {
+        "id": 5575,
+        "idProvider": "football-data",
+        "name": "Marítimo",
+        "fullName": "CS Marítimo",
+        "crest": "https://crests.football-data.org/5575.png",
+        "normalized": "maritimo"
       },
       "sources": [
         "football-data"
