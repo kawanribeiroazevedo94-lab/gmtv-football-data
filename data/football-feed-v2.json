@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-28T19:07:56.022139Z",
+  "generatedAt": "2026-12-29T03:01:09.809634Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2026-12-28",
@@ -14,12 +14,12 @@
     },
     "openFootball": {
       "ok": true,
-      "matches": 53,
+      "matches": 73,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
-          "ok": false,
-          "error": "HTTPError"
+          "ok": true,
+          "matchesInWindow": 20
         },
         {
           "dataset": "2026-27/en.2.json",
@@ -171,7 +171,7 @@
           "date": "2026-12-28",
           "kickoff": "15:00",
           "utcDate": "2026-12-28T18:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -268,7 +268,7 @@
           "date": "2026-12-28",
           "kickoff": "15:45",
           "utcDate": "2026-12-28T18:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -365,7 +365,7 @@
           "date": "2026-12-28",
           "kickoff": "17:45",
           "utcDate": "2026-12-28T20:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -836,13 +836,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -1031,12 +1033,14 @@
             }
           },
           "sources": [
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 70,
           "provenance": {
             "fixtureSources": [
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 70,
             "sourceDetails": {
@@ -3024,13 +3028,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -3226,12 +3232,14 @@
             }
           },
           "sources": [
-            "football-data"
+            "football-data",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
-              "football-data"
+              "football-data",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -3426,13 +3434,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -3525,13 +3535,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -3624,13 +3636,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -3819,12 +3833,14 @@
             }
           },
           "sources": [
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 70,
           "provenance": {
             "fixtureSources": [
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 70,
             "sourceDetails": {
@@ -3922,13 +3938,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -4021,13 +4039,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -6486,13 +6506,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -7416,12 +7438,14 @@
             }
           },
           "sources": [
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 70,
           "provenance": {
             "fixtureSources": [
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 70,
             "sourceDetails": {
@@ -7907,13 +7931,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -8005,12 +8031,14 @@
             }
           },
           "sources": [
-            "football-data"
+            "football-data",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
-              "football-data"
+              "football-data",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -8205,13 +8233,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -8400,12 +8430,14 @@
             }
           },
           "sources": [
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 70,
           "provenance": {
             "fixtureSources": [
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 70,
             "sourceDetails": {
@@ -8503,13 +8535,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -8893,13 +8927,15 @@
           },
           "sources": [
             "football-data",
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 100,
           "provenance": {
             "fixtureSources": [
               "football-data",
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 100,
             "sourceDetails": {}
@@ -11982,12 +12018,14 @@
             }
           },
           "sources": [
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 70,
           "provenance": {
             "fixtureSources": [
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 70,
             "sourceDetails": {
@@ -12763,12 +12801,14 @@
             }
           },
           "sources": [
-            "openligadb"
+            "openligadb",
+            "openfootball"
           ],
           "sourcePriority": 70,
           "provenance": {
             "fixtureSources": [
-              "openligadb"
+              "openligadb",
+              "openfootball"
             ],
             "sourcePriority": 70,
             "sourceDetails": {
@@ -13558,7 +13598,7 @@
       "date": "2026-12-28",
       "kickoff": "15:00",
       "utcDate": "2026-12-28T18:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -13655,7 +13695,7 @@
       "date": "2026-12-28",
       "kickoff": "15:45",
       "utcDate": "2026-12-28T18:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -13752,7 +13792,7 @@
       "date": "2026-12-28",
       "kickoff": "17:45",
       "utcDate": "2026-12-28T20:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
@@ -14216,13 +14256,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -14411,12 +14453,14 @@
         }
       },
       "sources": [
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 70,
       "provenance": {
         "fixtureSources": [
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 70,
         "sourceDetails": {
@@ -16404,13 +16448,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -16599,12 +16645,14 @@
         }
       },
       "sources": [
-        "football-data"
+        "football-data",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
-          "football-data"
+          "football-data",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -16799,13 +16847,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -16898,13 +16948,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -16997,13 +17049,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -17192,12 +17246,14 @@
         }
       },
       "sources": [
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 70,
       "provenance": {
         "fixtureSources": [
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 70,
         "sourceDetails": {
@@ -17295,13 +17351,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -17394,13 +17452,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -19846,13 +19906,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -20769,12 +20831,14 @@
         }
       },
       "sources": [
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 70,
       "provenance": {
         "fixtureSources": [
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 70,
         "sourceDetails": {
@@ -21260,13 +21324,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -21358,12 +21424,14 @@
         }
       },
       "sources": [
-        "football-data"
+        "football-data",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
-          "football-data"
+          "football-data",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -21558,13 +21626,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -21753,12 +21823,14 @@
         }
       },
       "sources": [
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 70,
       "provenance": {
         "fixtureSources": [
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 70,
         "sourceDetails": {
@@ -21856,13 +21928,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -22246,13 +22320,15 @@
       },
       "sources": [
         "football-data",
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 100,
       "provenance": {
         "fixtureSources": [
           "football-data",
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 100,
         "sourceDetails": {}
@@ -25328,12 +25404,14 @@
         }
       },
       "sources": [
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 70,
       "provenance": {
         "fixtureSources": [
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 70,
         "sourceDetails": {
@@ -26109,12 +26187,14 @@
         }
       },
       "sources": [
-        "openligadb"
+        "openligadb",
+        "openfootball"
       ],
       "sourcePriority": 70,
       "provenance": {
         "fixtureSources": [
-          "openligadb"
+          "openligadb",
+          "openfootball"
         ],
         "sourcePriority": 70,
         "sourceDetails": {
