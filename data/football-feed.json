@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T01:06:06.277344Z",
+  "generatedAt": "2026-12-31T09:30:19.893420Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-30",
-    "to": "2027-01-05"
+    "from": "2026-12-31",
+    "to": "2027-01-06"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 71,
+      "matches": 72,
       "error": null
     },
     "openFootball": {
       "ok": true,
-      "matches": 63,
+      "matches": 70,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
           "ok": true,
-          "matchesInWindow": 22
+          "matchesInWindow": 19
         },
         {
           "dataset": "2026-27/en.2.json",
@@ -39,7 +39,7 @@
         {
           "dataset": "2026-27/it.1.json",
           "ok": true,
-          "matchesInWindow": 10
+          "matchesInWindow": 20
         },
         {
           "dataset": "2026-27/fr.1.json",
@@ -72,7 +72,7 @@
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 22,
+      "matches": 19,
       "competitions": [
         {
           "shortcut": "bl1",
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 22,
+          "matchesInWindow": 19,
           "error": null
         }
       ]
@@ -158,389 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-30",
-      "label": "HOJE",
-      "count": 10,
-      "matches": [
-        {
-          "id": "fd:560713",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 1076,
-            "idProvider": "football-data",
-            "name": "Coventry City",
-            "fullName": "Coventry City FC",
-            "crest": "https://crests.football-data.org/1076.png",
-            "normalized": "coventry city"
-          },
-          "away": {
-            "id": 402,
-            "idProvider": "football-data",
-            "name": "Brentford",
-            "fullName": "Brentford FC",
-            "crest": "https://crests.football-data.org/402.png",
-            "normalized": "brentford"
-          },
-          "sources": [
-            "football-data",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "oldb:86700",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 5996,
-            "idProvider": "openligadb",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 8795,
-            "idProvider": "openligadb",
-            "name": "Coventry City",
-            "fullName": "Coventry City",
-            "crest": "https://crests.football-data.org/1076.png",
-            "normalized": "coventry city"
-          },
-          "away": {
-            "id": 5967,
-            "idProvider": "openligadb",
-            "name": "Brentford F.C.",
-            "fullName": "Brentford F.C.",
-            "crest": null,
-            "normalized": "brentford f c"
-          },
-          "sources": [
-            "openligadb"
-          ],
-          "sourcePriority": 70,
-          "provenance": {
-            "provider": "openligadb",
-            "providerMatchId": 86700,
-            "providerCompetitionId": 5996,
-            "shortcut": "pl"
-          }
-        },
-        {
-          "id": "fd:560721",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 354,
-            "idProvider": "football-data",
-            "name": "Crystal Palace",
-            "fullName": "Crystal Palace FC",
-            "crest": "https://crests.football-data.org/354.png",
-            "normalized": "crystal palace"
-          },
-          "away": {
-            "id": 1044,
-            "idProvider": "football-data",
-            "name": "Bournemouth",
-            "fullName": "AFC Bournemouth",
-            "crest": "https://crests.football-data.org/bournemouth.png",
-            "normalized": "bournemouth"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560712",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 63,
-            "idProvider": "football-data",
-            "name": "Fulham",
-            "fullName": "Fulham FC",
-            "crest": "https://crests.football-data.org/63.png",
-            "normalized": "fulham"
-          },
-          "away": {
-            "id": 57,
-            "idProvider": "football-data",
-            "name": "Arsenal",
-            "fullName": "Arsenal FC",
-            "crest": "https://crests.football-data.org/57.png",
-            "normalized": "arsenal"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560717",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 66,
-            "idProvider": "football-data",
-            "name": "Man United",
-            "fullName": "Manchester United FC",
-            "crest": "https://crests.football-data.org/66.png",
-            "normalized": "man united"
-          },
-          "away": {
-            "id": 71,
-            "idProvider": "football-data",
-            "name": "Sunderland",
-            "fullName": "Sunderland AFC",
-            "crest": "https://crests.football-data.org/71.png",
-            "normalized": "sunderland"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560715",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 67,
-            "idProvider": "football-data",
-            "name": "Newcastle",
-            "fullName": "Newcastle United FC",
-            "crest": "https://crests.football-data.org/67.png",
-            "normalized": "newcastle"
-          },
-          "away": {
-            "id": 351,
-            "idProvider": "football-data",
-            "name": "Nottingham",
-            "fullName": "Nottingham Forest FC",
-            "crest": "https://crests.football-data.org/351.png",
-            "normalized": "nottingham"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "oldb:86707",
-          "date": "2026-12-30",
-          "kickoff": "16:30",
-          "utcDate": "2026-12-30T19:30:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 5996,
-            "idProvider": "openligadb",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 1075,
-            "idProvider": "openligadb",
-            "name": "Newcastle United FC",
-            "fullName": "Newcastle United FC",
-            "crest": null,
-            "normalized": "newcastle united"
-          },
-          "away": {
-            "id": 8793,
-            "idProvider": "openligadb",
-            "name": "Nottingham Forest",
-            "fullName": "Nottingham Forest",
-            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-            "normalized": "nottingham forest"
-          },
-          "sources": [
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 70,
-          "provenance": {
-            "provider": "openligadb",
-            "providerMatchId": 86707,
-            "providerCompetitionId": 5996,
-            "shortcut": "pl"
-          }
-        },
-        {
-          "id": "fd:560714",
-          "date": "2026-12-30",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-30T20:15:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 58,
-            "idProvider": "football-data",
-            "name": "Aston Villa",
-            "fullName": "Aston Villa FC",
-            "crest": "https://crests.football-data.org/58.png",
-            "normalized": "aston villa"
-          },
-          "away": {
-            "id": 64,
-            "idProvider": "football-data",
-            "name": "Liverpool",
-            "fullName": "Liverpool FC",
-            "crest": "https://crests.football-data.org/64.png",
-            "normalized": "liverpool"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560718",
-          "date": "2026-12-30",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-30T20:15:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 349,
-            "idProvider": "football-data",
-            "name": "Ipswich Town",
-            "fullName": "Ipswich Town FC",
-            "crest": "https://crests.football-data.org/349.png",
-            "normalized": "ipswich town"
-          },
-          "away": {
-            "id": 61,
-            "idProvider": "football-data",
-            "name": "Chelsea",
-            "fullName": "Chelsea FC",
-            "crest": "https://crests.football-data.org/61.png",
-            "normalized": "chelsea"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:567400",
-          "date": "2026-12-30",
-          "kickoff": "17:15",
-          "utcDate": "2026-12-30T20:15:00Z",
-          "status": "FINISHED",
-          "competition": {
-            "id": 2017,
-            "idProvider": "football-data",
-            "code": "PPL",
-            "name": "Primeira Liga",
-            "logo": "https://crests.football-data.org/PPL.png",
-            "normalized": "primeira liga"
-          },
-          "home": {
-            "id": 582,
-            "idProvider": "football-data",
-            "name": "Estoril Praia",
-            "fullName": "GD Estoril Praia",
-            "crest": "https://crests.football-data.org/582.png",
-            "normalized": "estoril praia"
-          },
-          "away": {
-            "id": 7822,
-            "idProvider": "football-data",
-            "name": "Alverca",
-            "fullName": "FC Alverca",
-            "crest": "https://crests.football-data.org/7822.png",
-            "normalized": "alverca"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        }
-      ]
-    },
-    {
       "date": "2026-12-31",
-      "label": "31/12",
+      "label": "HOJE",
       "count": 0,
       "matches": []
     },
@@ -4445,383 +4064,668 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2027-01-06",
+      "label": "06/01",
+      "count": 19,
+      "matches": [
+        {
+          "id": "of:455ccc682cd703f8",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "AC Milan",
+            "fullName": "AC Milan",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+            "normalized": "milan"
+          },
+          "away": {
+            "id": null,
+            "name": "ACF Fiorentina",
+            "fullName": "ACF Fiorentina",
+            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg/330px-ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "normalized": "acf fiorentina"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:5b936392c381545d",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "Atalanta BC",
+            "fullName": "Atalanta BC",
+            "crest": null,
+            "normalized": "atalanta bc"
+          },
+          "away": {
+            "id": null,
+            "name": "Como 1907",
+            "fullName": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "normalized": "como 1907"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:f58252a17326c298",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "Frosinone Calcio",
+            "fullName": "Frosinone Calcio",
+            "crest": null,
+            "normalized": "frosinone"
+          },
+          "away": {
+            "id": null,
+            "name": "Bologna FC 1909",
+            "fullName": "Bologna FC 1909",
+            "crest": null,
+            "normalized": "bologna 1909"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:78564e9c884ba1f0",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "Genoa CFC",
+            "fullName": "Genoa CFC",
+            "crest": null,
+            "normalized": "genoa cfc"
+          },
+          "away": {
+            "id": null,
+            "name": "AC Monza",
+            "fullName": "AC Monza",
+            "crest": null,
+            "normalized": "monza"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:06218114b37e6cc3",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "SS Lazio",
+            "fullName": "SS Lazio",
+            "crest": null,
+            "normalized": "ss lazio"
+          },
+          "away": {
+            "id": null,
+            "name": "FC Internazionale Milano",
+            "fullName": "FC Internazionale Milano",
+            "crest": null,
+            "normalized": "internazionale milano"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:554d75047aa37a37",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "SSC Napoli",
+            "fullName": "SSC Napoli",
+            "crest": null,
+            "normalized": "ssc napoli"
+          },
+          "away": {
+            "id": null,
+            "name": "Cagliari Calcio",
+            "fullName": "Cagliari Calcio",
+            "crest": null,
+            "normalized": "cagliari"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:a90e8c2fd2ce3581",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "US Lecce",
+            "fullName": "US Lecce",
+            "crest": null,
+            "normalized": "us lecce"
+          },
+          "away": {
+            "id": null,
+            "name": "Parma Calcio 1913",
+            "fullName": "Parma Calcio 1913",
+            "crest": null,
+            "normalized": "parma 1913"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:6976d1d9f6d5e67d",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "US Sassuolo Calcio",
+            "fullName": "US Sassuolo Calcio",
+            "crest": null,
+            "normalized": "us sassuolo"
+          },
+          "away": {
+            "id": null,
+            "name": "Udinese Calcio",
+            "fullName": "Udinese Calcio",
+            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Udinese_Calcio_2010.svg/330px-Udinese_Calcio_2010.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "normalized": "udinese"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "of:17f6665b941093d0",
+          "date": "2027-01-06",
+          "kickoff": "08:00",
+          "utcDate": "2027-01-06T11:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": null,
+            "name": "Venezia FC",
+            "fullName": "Venezia FC",
+            "crest": "https://crests.football-data.org/454.png",
+            "normalized": "venezia"
+          },
+          "away": {
+            "id": null,
+            "name": "AS Roma",
+            "fullName": "AS Roma",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+            "normalized": "as roma"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "fd:558465",
+          "date": "2027-01-06",
+          "kickoff": "08:30",
+          "utcDate": "2027-01-06T11:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 109,
+            "idProvider": "football-data",
+            "name": "Juventus",
+            "fullName": "Juventus FC",
+            "crest": "https://crests.football-data.org/109.png",
+            "normalized": "juventus"
+          },
+          "away": {
+            "id": 586,
+            "idProvider": "football-data",
+            "name": "Torino",
+            "fullName": "Torino FC",
+            "crest": "https://crests.football-data.org/586.png",
+            "normalized": "torino"
+          },
+          "sources": [
+            "football-data",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:558459",
+          "date": "2027-01-06",
+          "kickoff": "11:00",
+          "utcDate": "2027-01-06T14:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 470,
+            "idProvider": "football-data",
+            "name": "Frosinone",
+            "fullName": "Frosinone Calcio",
+            "crest": "https://crests.football-data.org/470.png",
+            "normalized": "frosinone"
+          },
+          "away": {
+            "id": 103,
+            "idProvider": "football-data",
+            "name": "Bologna",
+            "fullName": "Bologna FC 1909",
+            "crest": "https://crests.football-data.org/103.png",
+            "normalized": "bologna"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:558468",
+          "date": "2027-01-06",
+          "kickoff": "11:00",
+          "utcDate": "2027-01-06T14:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 5890,
+            "idProvider": "football-data",
+            "name": "Lecce",
+            "fullName": "US Lecce",
+            "crest": "https://crests.football-data.org/5890.png",
+            "normalized": "lecce"
+          },
+          "away": {
+            "id": 112,
+            "idProvider": "football-data",
+            "name": "Parma",
+            "fullName": "Parma Calcio 1913",
+            "crest": "https://crests.football-data.org/112.png",
+            "normalized": "parma"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:558466",
+          "date": "2027-01-06",
+          "kickoff": "14:00",
+          "utcDate": "2027-01-06T17:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 102,
+            "idProvider": "football-data",
+            "name": "Atalanta",
+            "fullName": "Atalanta BC",
+            "crest": "https://crests.football-data.org/102.png",
+            "normalized": "atalanta"
+          },
+          "away": {
+            "id": 7397,
+            "idProvider": "football-data",
+            "name": "Como 1907",
+            "fullName": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "normalized": "como 1907"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560740",
+          "date": "2027-01-06",
+          "kickoff": "16:30",
+          "utcDate": "2027-01-06T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 354,
+            "idProvider": "football-data",
+            "name": "Crystal Palace",
+            "fullName": "Crystal Palace FC",
+            "crest": "https://crests.football-data.org/354.png",
+            "normalized": "crystal palace"
+          },
+          "away": {
+            "id": 61,
+            "idProvider": "football-data",
+            "name": "Chelsea",
+            "fullName": "Chelsea FC",
+            "crest": "https://crests.football-data.org/61.png",
+            "normalized": "chelsea"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560737",
+          "date": "2027-01-06",
+          "kickoff": "16:30",
+          "utcDate": "2027-01-06T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 63,
+            "idProvider": "football-data",
+            "name": "Fulham",
+            "fullName": "Fulham FC",
+            "crest": "https://crests.football-data.org/63.png",
+            "normalized": "fulham"
+          },
+          "away": {
+            "id": 73,
+            "idProvider": "football-data",
+            "name": "Tottenham",
+            "fullName": "Tottenham Hotspur FC",
+            "crest": "https://crests.football-data.org/73.png",
+            "normalized": "tottenham"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "oldb:86723",
+          "date": "2027-01-06",
+          "kickoff": "16:30",
+          "utcDate": "2027-01-06T19:30:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 5996,
+            "idProvider": "openligadb",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 549,
+            "idProvider": "openligadb",
+            "name": "Fulham FC",
+            "fullName": "Fulham FC",
+            "crest": null,
+            "normalized": "fulham"
+          },
+          "away": {
+            "id": 452,
+            "idProvider": "openligadb",
+            "name": "Tottenham Hotspur FC",
+            "fullName": "Tottenham Hotspur FC",
+            "crest": null,
+            "normalized": "tottenham hotspur"
+          },
+          "sources": [
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 86723,
+            "providerCompetitionId": 5996,
+            "shortcut": "pl"
+          }
+        },
+        {
+          "id": "fd:560741",
+          "date": "2027-01-06",
+          "kickoff": "16:30",
+          "utcDate": "2027-01-06T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 349,
+            "idProvider": "football-data",
+            "name": "Ipswich Town",
+            "fullName": "Ipswich Town FC",
+            "crest": "https://crests.football-data.org/349.png",
+            "normalized": "ipswich town"
+          },
+          "away": {
+            "id": 1076,
+            "idProvider": "football-data",
+            "name": "Coventry City",
+            "fullName": "Coventry City FC",
+            "crest": "https://crests.football-data.org/1076.png",
+            "normalized": "coventry city"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:558467",
+          "date": "2027-01-06",
+          "kickoff": "16:45",
+          "utcDate": "2027-01-06T19:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 110,
+            "idProvider": "football-data",
+            "name": "Lazio",
+            "fullName": "SS Lazio",
+            "crest": "https://crests.football-data.org/110.png",
+            "normalized": "lazio"
+          },
+          "away": {
+            "id": 108,
+            "idProvider": "football-data",
+            "name": "Inter",
+            "fullName": "FC Internazionale Milano",
+            "crest": "https://crests.football-data.org/108.png",
+            "normalized": "inter"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560733",
+          "date": "2027-01-06",
+          "kickoff": "17:15",
+          "utcDate": "2027-01-06T20:15:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 341,
+            "idProvider": "football-data",
+            "name": "Leeds United",
+            "fullName": "Leeds United FC",
+            "crest": "https://crests.football-data.org/341.png",
+            "normalized": "leeds united"
+          },
+          "away": {
+            "id": 65,
+            "idProvider": "football-data",
+            "name": "Man City",
+            "fullName": "Manchester City FC",
+            "crest": "https://crests.football-data.org/65.png",
+            "normalized": "man city"
+          },
+          "sources": [
+            "football-data",
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
-    {
-      "id": "fd:560713",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 1076,
-        "idProvider": "football-data",
-        "name": "Coventry City",
-        "fullName": "Coventry City FC",
-        "crest": "https://crests.football-data.org/1076.png",
-        "normalized": "coventry city"
-      },
-      "away": {
-        "id": 402,
-        "idProvider": "football-data",
-        "name": "Brentford",
-        "fullName": "Brentford FC",
-        "crest": "https://crests.football-data.org/402.png",
-        "normalized": "brentford"
-      },
-      "sources": [
-        "football-data",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "oldb:86700",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 5996,
-        "idProvider": "openligadb",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 8795,
-        "idProvider": "openligadb",
-        "name": "Coventry City",
-        "fullName": "Coventry City",
-        "crest": "https://crests.football-data.org/1076.png",
-        "normalized": "coventry city"
-      },
-      "away": {
-        "id": 5967,
-        "idProvider": "openligadb",
-        "name": "Brentford F.C.",
-        "fullName": "Brentford F.C.",
-        "crest": null,
-        "normalized": "brentford f c"
-      },
-      "sources": [
-        "openligadb"
-      ],
-      "sourcePriority": 70,
-      "provenance": {
-        "provider": "openligadb",
-        "providerMatchId": 86700,
-        "providerCompetitionId": 5996,
-        "shortcut": "pl"
-      }
-    },
-    {
-      "id": "fd:560721",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 354,
-        "idProvider": "football-data",
-        "name": "Crystal Palace",
-        "fullName": "Crystal Palace FC",
-        "crest": "https://crests.football-data.org/354.png",
-        "normalized": "crystal palace"
-      },
-      "away": {
-        "id": 1044,
-        "idProvider": "football-data",
-        "name": "Bournemouth",
-        "fullName": "AFC Bournemouth",
-        "crest": "https://crests.football-data.org/bournemouth.png",
-        "normalized": "bournemouth"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560712",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 63,
-        "idProvider": "football-data",
-        "name": "Fulham",
-        "fullName": "Fulham FC",
-        "crest": "https://crests.football-data.org/63.png",
-        "normalized": "fulham"
-      },
-      "away": {
-        "id": 57,
-        "idProvider": "football-data",
-        "name": "Arsenal",
-        "fullName": "Arsenal FC",
-        "crest": "https://crests.football-data.org/57.png",
-        "normalized": "arsenal"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560717",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 66,
-        "idProvider": "football-data",
-        "name": "Man United",
-        "fullName": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png",
-        "normalized": "man united"
-      },
-      "away": {
-        "id": 71,
-        "idProvider": "football-data",
-        "name": "Sunderland",
-        "fullName": "Sunderland AFC",
-        "crest": "https://crests.football-data.org/71.png",
-        "normalized": "sunderland"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560715",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 67,
-        "idProvider": "football-data",
-        "name": "Newcastle",
-        "fullName": "Newcastle United FC",
-        "crest": "https://crests.football-data.org/67.png",
-        "normalized": "newcastle"
-      },
-      "away": {
-        "id": 351,
-        "idProvider": "football-data",
-        "name": "Nottingham",
-        "fullName": "Nottingham Forest FC",
-        "crest": "https://crests.football-data.org/351.png",
-        "normalized": "nottingham"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "oldb:86707",
-      "date": "2026-12-30",
-      "kickoff": "16:30",
-      "utcDate": "2026-12-30T19:30:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 5996,
-        "idProvider": "openligadb",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 1075,
-        "idProvider": "openligadb",
-        "name": "Newcastle United FC",
-        "fullName": "Newcastle United FC",
-        "crest": null,
-        "normalized": "newcastle united"
-      },
-      "away": {
-        "id": 8793,
-        "idProvider": "openligadb",
-        "name": "Nottingham Forest",
-        "fullName": "Nottingham Forest",
-        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "normalized": "nottingham forest"
-      },
-      "sources": [
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 70,
-      "provenance": {
-        "provider": "openligadb",
-        "providerMatchId": 86707,
-        "providerCompetitionId": 5996,
-        "shortcut": "pl"
-      }
-    },
-    {
-      "id": "fd:560714",
-      "date": "2026-12-30",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 58,
-        "idProvider": "football-data",
-        "name": "Aston Villa",
-        "fullName": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png",
-        "normalized": "aston villa"
-      },
-      "away": {
-        "id": 64,
-        "idProvider": "football-data",
-        "name": "Liverpool",
-        "fullName": "Liverpool FC",
-        "crest": "https://crests.football-data.org/64.png",
-        "normalized": "liverpool"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560718",
-      "date": "2026-12-30",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 349,
-        "idProvider": "football-data",
-        "name": "Ipswich Town",
-        "fullName": "Ipswich Town FC",
-        "crest": "https://crests.football-data.org/349.png",
-        "normalized": "ipswich town"
-      },
-      "away": {
-        "id": 61,
-        "idProvider": "football-data",
-        "name": "Chelsea",
-        "fullName": "Chelsea FC",
-        "crest": "https://crests.football-data.org/61.png",
-        "normalized": "chelsea"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:567400",
-      "date": "2026-12-30",
-      "kickoff": "17:15",
-      "utcDate": "2026-12-30T20:15:00Z",
-      "status": "FINISHED",
-      "competition": {
-        "id": 2017,
-        "idProvider": "football-data",
-        "code": "PPL",
-        "name": "Primeira Liga",
-        "logo": "https://crests.football-data.org/PPL.png",
-        "normalized": "primeira liga"
-      },
-      "home": {
-        "id": 582,
-        "idProvider": "football-data",
-        "name": "Estoril Praia",
-        "fullName": "GD Estoril Praia",
-        "crest": "https://crests.football-data.org/582.png",
-        "normalized": "estoril praia"
-      },
-      "away": {
-        "id": 7822,
-        "idProvider": "football-data",
-        "name": "Alverca",
-        "fullName": "FC Alverca",
-        "crest": "https://crests.football-data.org/7822.png",
-        "normalized": "alverca"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
     {
       "id": "of:437d065a745d8062",
       "date": "2027-01-01",
@@ -8681,6 +8585,658 @@
         "fullName": "Liverpool FC",
         "crest": "https://crests.football-data.org/64.png",
         "normalized": "liverpool"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "of:455ccc682cd703f8",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "AC Milan",
+        "fullName": "AC Milan",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+        "normalized": "milan"
+      },
+      "away": {
+        "id": null,
+        "name": "ACF Fiorentina",
+        "fullName": "ACF Fiorentina",
+        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg/330px-ACF_Fiorentina_-_logo_%28Italy%2C_2022%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "normalized": "acf fiorentina"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:5b936392c381545d",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "Atalanta BC",
+        "fullName": "Atalanta BC",
+        "crest": null,
+        "normalized": "atalanta bc"
+      },
+      "away": {
+        "id": null,
+        "name": "Como 1907",
+        "fullName": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png",
+        "normalized": "como 1907"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:f58252a17326c298",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "Frosinone Calcio",
+        "fullName": "Frosinone Calcio",
+        "crest": null,
+        "normalized": "frosinone"
+      },
+      "away": {
+        "id": null,
+        "name": "Bologna FC 1909",
+        "fullName": "Bologna FC 1909",
+        "crest": null,
+        "normalized": "bologna 1909"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:78564e9c884ba1f0",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "Genoa CFC",
+        "fullName": "Genoa CFC",
+        "crest": null,
+        "normalized": "genoa cfc"
+      },
+      "away": {
+        "id": null,
+        "name": "AC Monza",
+        "fullName": "AC Monza",
+        "crest": null,
+        "normalized": "monza"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:06218114b37e6cc3",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "SS Lazio",
+        "fullName": "SS Lazio",
+        "crest": null,
+        "normalized": "ss lazio"
+      },
+      "away": {
+        "id": null,
+        "name": "FC Internazionale Milano",
+        "fullName": "FC Internazionale Milano",
+        "crest": null,
+        "normalized": "internazionale milano"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:554d75047aa37a37",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "SSC Napoli",
+        "fullName": "SSC Napoli",
+        "crest": null,
+        "normalized": "ssc napoli"
+      },
+      "away": {
+        "id": null,
+        "name": "Cagliari Calcio",
+        "fullName": "Cagliari Calcio",
+        "crest": null,
+        "normalized": "cagliari"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:a90e8c2fd2ce3581",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "US Lecce",
+        "fullName": "US Lecce",
+        "crest": null,
+        "normalized": "us lecce"
+      },
+      "away": {
+        "id": null,
+        "name": "Parma Calcio 1913",
+        "fullName": "Parma Calcio 1913",
+        "crest": null,
+        "normalized": "parma 1913"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:6976d1d9f6d5e67d",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "US Sassuolo Calcio",
+        "fullName": "US Sassuolo Calcio",
+        "crest": null,
+        "normalized": "us sassuolo"
+      },
+      "away": {
+        "id": null,
+        "name": "Udinese Calcio",
+        "fullName": "Udinese Calcio",
+        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Udinese_Calcio_2010.svg/330px-Udinese_Calcio_2010.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "normalized": "udinese"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "of:17f6665b941093d0",
+      "date": "2027-01-06",
+      "kickoff": "08:00",
+      "utcDate": "2027-01-06T11:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": null,
+        "name": "Venezia FC",
+        "fullName": "Venezia FC",
+        "crest": "https://crests.football-data.org/454.png",
+        "normalized": "venezia"
+      },
+      "away": {
+        "id": null,
+        "name": "AS Roma",
+        "fullName": "AS Roma",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "normalized": "as roma"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "fd:558465",
+      "date": "2027-01-06",
+      "kickoff": "08:30",
+      "utcDate": "2027-01-06T11:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 109,
+        "idProvider": "football-data",
+        "name": "Juventus",
+        "fullName": "Juventus FC",
+        "crest": "https://crests.football-data.org/109.png",
+        "normalized": "juventus"
+      },
+      "away": {
+        "id": 586,
+        "idProvider": "football-data",
+        "name": "Torino",
+        "fullName": "Torino FC",
+        "crest": "https://crests.football-data.org/586.png",
+        "normalized": "torino"
+      },
+      "sources": [
+        "football-data",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558459",
+      "date": "2027-01-06",
+      "kickoff": "11:00",
+      "utcDate": "2027-01-06T14:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 470,
+        "idProvider": "football-data",
+        "name": "Frosinone",
+        "fullName": "Frosinone Calcio",
+        "crest": "https://crests.football-data.org/470.png",
+        "normalized": "frosinone"
+      },
+      "away": {
+        "id": 103,
+        "idProvider": "football-data",
+        "name": "Bologna",
+        "fullName": "Bologna FC 1909",
+        "crest": "https://crests.football-data.org/103.png",
+        "normalized": "bologna"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558468",
+      "date": "2027-01-06",
+      "kickoff": "11:00",
+      "utcDate": "2027-01-06T14:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 5890,
+        "idProvider": "football-data",
+        "name": "Lecce",
+        "fullName": "US Lecce",
+        "crest": "https://crests.football-data.org/5890.png",
+        "normalized": "lecce"
+      },
+      "away": {
+        "id": 112,
+        "idProvider": "football-data",
+        "name": "Parma",
+        "fullName": "Parma Calcio 1913",
+        "crest": "https://crests.football-data.org/112.png",
+        "normalized": "parma"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558466",
+      "date": "2027-01-06",
+      "kickoff": "14:00",
+      "utcDate": "2027-01-06T17:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 102,
+        "idProvider": "football-data",
+        "name": "Atalanta",
+        "fullName": "Atalanta BC",
+        "crest": "https://crests.football-data.org/102.png",
+        "normalized": "atalanta"
+      },
+      "away": {
+        "id": 7397,
+        "idProvider": "football-data",
+        "name": "Como 1907",
+        "fullName": "Como 1907",
+        "crest": "https://crests.football-data.org/7397.png",
+        "normalized": "como 1907"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560740",
+      "date": "2027-01-06",
+      "kickoff": "16:30",
+      "utcDate": "2027-01-06T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 354,
+        "idProvider": "football-data",
+        "name": "Crystal Palace",
+        "fullName": "Crystal Palace FC",
+        "crest": "https://crests.football-data.org/354.png",
+        "normalized": "crystal palace"
+      },
+      "away": {
+        "id": 61,
+        "idProvider": "football-data",
+        "name": "Chelsea",
+        "fullName": "Chelsea FC",
+        "crest": "https://crests.football-data.org/61.png",
+        "normalized": "chelsea"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560737",
+      "date": "2027-01-06",
+      "kickoff": "16:30",
+      "utcDate": "2027-01-06T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 63,
+        "idProvider": "football-data",
+        "name": "Fulham",
+        "fullName": "Fulham FC",
+        "crest": "https://crests.football-data.org/63.png",
+        "normalized": "fulham"
+      },
+      "away": {
+        "id": 73,
+        "idProvider": "football-data",
+        "name": "Tottenham",
+        "fullName": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png",
+        "normalized": "tottenham"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "oldb:86723",
+      "date": "2027-01-06",
+      "kickoff": "16:30",
+      "utcDate": "2027-01-06T19:30:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 5996,
+        "idProvider": "openligadb",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 549,
+        "idProvider": "openligadb",
+        "name": "Fulham FC",
+        "fullName": "Fulham FC",
+        "crest": null,
+        "normalized": "fulham"
+      },
+      "away": {
+        "id": 452,
+        "idProvider": "openligadb",
+        "name": "Tottenham Hotspur FC",
+        "fullName": "Tottenham Hotspur FC",
+        "crest": null,
+        "normalized": "tottenham hotspur"
+      },
+      "sources": [
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 86723,
+        "providerCompetitionId": 5996,
+        "shortcut": "pl"
+      }
+    },
+    {
+      "id": "fd:560741",
+      "date": "2027-01-06",
+      "kickoff": "16:30",
+      "utcDate": "2027-01-06T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 349,
+        "idProvider": "football-data",
+        "name": "Ipswich Town",
+        "fullName": "Ipswich Town FC",
+        "crest": "https://crests.football-data.org/349.png",
+        "normalized": "ipswich town"
+      },
+      "away": {
+        "id": 1076,
+        "idProvider": "football-data",
+        "name": "Coventry City",
+        "fullName": "Coventry City FC",
+        "crest": "https://crests.football-data.org/1076.png",
+        "normalized": "coventry city"
+      },
+      "sources": [
+        "football-data",
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558467",
+      "date": "2027-01-06",
+      "kickoff": "16:45",
+      "utcDate": "2027-01-06T19:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 110,
+        "idProvider": "football-data",
+        "name": "Lazio",
+        "fullName": "SS Lazio",
+        "crest": "https://crests.football-data.org/110.png",
+        "normalized": "lazio"
+      },
+      "away": {
+        "id": 108,
+        "idProvider": "football-data",
+        "name": "Inter",
+        "fullName": "FC Internazionale Milano",
+        "crest": "https://crests.football-data.org/108.png",
+        "normalized": "inter"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560733",
+      "date": "2027-01-06",
+      "kickoff": "17:15",
+      "utcDate": "2027-01-06T20:15:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 341,
+        "idProvider": "football-data",
+        "name": "Leeds United",
+        "fullName": "Leeds United FC",
+        "crest": "https://crests.football-data.org/341.png",
+        "normalized": "leeds united"
+      },
+      "away": {
+        "id": 65,
+        "idProvider": "football-data",
+        "name": "Man City",
+        "fullName": "Manchester City FC",
+        "crest": "https://crests.football-data.org/65.png",
+        "normalized": "man city"
       },
       "sources": [
         "football-data",
