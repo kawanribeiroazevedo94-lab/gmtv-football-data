@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T07:00:26.937748Z",
+  "generatedAt": "2027-01-01T16:45:02.113937Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2027-01-01",
@@ -551,7 +551,7 @@
           "date": "2027-01-01",
           "kickoff": "09:30",
           "utcDate": "2027-01-01T12:30:00Z",
-          "status": "SCHEDULED",
+          "status": "IN_PLAY",
           "competition": {
             "id": 2016,
             "idProvider": "football-data",
@@ -5263,7 +5263,7 @@
       "date": "2027-01-01",
       "kickoff": "09:30",
       "utcDate": "2027-01-01T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "competition": {
         "id": 2016,
         "idProvider": "football-data",
