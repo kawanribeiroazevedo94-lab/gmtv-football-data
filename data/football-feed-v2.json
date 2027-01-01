@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2027-01-01T16:45:02.113937Z",
+  "generatedAt": "2027-01-01T23:44:51.777849Z",
   "timezone": "America/Sao_Paulo",
   "window": {
     "from": "2027-01-01",
@@ -1263,7 +1263,7 @@
           "date": "2027-01-01",
           "kickoff": "09:30",
           "utcDate": "2027-01-01T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "SCHEDULED",
           "competition": {
             "gmId": null,
             "entityType": "competition",
@@ -14216,7 +14216,7 @@
       "date": "2027-01-01",
       "kickoff": "09:30",
       "utcDate": "2027-01-01T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "SCHEDULED",
       "competition": {
         "gmId": null,
         "entityType": "competition",
