@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T23:40:11.106707Z",
+  "generatedAt": "2027-01-01T07:00:26.937748Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2026-12-31",
-    "to": "2027-01-06"
+    "from": "2027-01-01",
+    "to": "2027-01-07"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 72,
+      "matches": 75,
       "error": null
     },
     "openFootball": {
       "ok": true,
-      "matches": 70,
+      "matches": 71,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
           "ok": true,
-          "matchesInWindow": 19
+          "matchesInWindow": 20
         },
         {
           "dataset": "2026-27/en.2.json",
@@ -57,9 +57,9 @@
           "matchesInWindow": 0
         },
         {
-          "dataset": "2026/br.1.json",
-          "ok": true,
-          "matchesInWindow": 0
+          "dataset": "2027/br.1.json",
+          "ok": false,
+          "error": "HTTPError"
         }
       ]
     },
@@ -72,7 +72,7 @@
     },
     "openLigaDB": {
       "ok": true,
-      "matches": 19,
+      "matches": 20,
       "competitions": [
         {
           "shortcut": "bl1",
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 19,
+          "matchesInWindow": 20,
           "error": null
         }
       ]
@@ -158,14 +158,8 @@
   },
   "days": [
     {
-      "date": "2026-12-31",
-      "label": "HOJE",
-      "count": 0,
-      "matches": []
-    },
-    {
       "date": "2027-01-01",
-      "label": "01/01",
+      "label": "HOJE",
       "count": 25,
       "matches": [
         {
@@ -4723,6 +4717,160 @@
           "sourcePriority": 100
         }
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "label": "07/01",
+      "count": 4,
+      "matches": [
+        {
+          "id": "fd:558460",
+          "date": "2027-01-07",
+          "kickoff": "14:30",
+          "utcDate": "2027-01-07T17:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 471,
+            "idProvider": "football-data",
+            "name": "Sassuolo",
+            "fullName": "US Sassuolo Calcio",
+            "crest": "https://crests.football-data.org/471.png",
+            "normalized": "sassuolo"
+          },
+          "away": {
+            "id": 115,
+            "idProvider": "football-data",
+            "name": "Udinese",
+            "fullName": "Udinese Calcio",
+            "crest": "https://crests.football-data.org/115.png",
+            "normalized": "udinese"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:558463",
+          "date": "2027-01-07",
+          "kickoff": "16:45",
+          "utcDate": "2027-01-07T19:45:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2019,
+            "idProvider": "football-data",
+            "code": "SA",
+            "name": "Serie A",
+            "logo": "https://crests.football-data.org/c111.png",
+            "normalized": "serie a"
+          },
+          "home": {
+            "id": 113,
+            "idProvider": "football-data",
+            "name": "Napoli",
+            "fullName": "SSC Napoli",
+            "crest": "https://crests.football-data.org/113.png",
+            "normalized": "napoli"
+          },
+          "away": {
+            "id": 104,
+            "idProvider": "football-data",
+            "name": "Cagliari",
+            "fullName": "Cagliari Calcio",
+            "crest": "https://crests.football-data.org/104.png",
+            "normalized": "cagliari"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:560734",
+          "date": "2027-01-07",
+          "kickoff": "17:00",
+          "utcDate": "2027-01-07T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2021,
+            "idProvider": "football-data",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 66,
+            "idProvider": "football-data",
+            "name": "Man United",
+            "fullName": "Manchester United FC",
+            "crest": "https://crests.football-data.org/66.png",
+            "normalized": "man united"
+          },
+          "away": {
+            "id": 67,
+            "idProvider": "football-data",
+            "name": "Newcastle",
+            "fullName": "Newcastle United FC",
+            "crest": "https://crests.football-data.org/67.png",
+            "normalized": "newcastle"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "oldb:86726",
+          "date": "2027-01-07",
+          "kickoff": "17:00",
+          "utcDate": "2027-01-07T20:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 5996,
+            "idProvider": "openligadb",
+            "code": "PL",
+            "name": "Premier League",
+            "logo": "https://crests.football-data.org/PL.png",
+            "normalized": "premier league"
+          },
+          "home": {
+            "id": 2556,
+            "idProvider": "openligadb",
+            "name": "Manchester United FC",
+            "fullName": "Manchester United FC",
+            "crest": null,
+            "normalized": "manchester united"
+          },
+          "away": {
+            "id": 1075,
+            "idProvider": "openligadb",
+            "name": "Newcastle United FC",
+            "fullName": "Newcastle United FC",
+            "crest": null,
+            "normalized": "newcastle united"
+          },
+          "sources": [
+            "openligadb",
+            "openfootball"
+          ],
+          "sourcePriority": 70,
+          "provenance": {
+            "provider": "openligadb",
+            "providerMatchId": 86726,
+            "providerCompetitionId": 5996,
+            "shortcut": "pl"
+          }
+        }
+      ]
     }
   ],
   "matches": [
@@ -9244,6 +9392,153 @@
         "openfootball"
       ],
       "sourcePriority": 100
+    },
+    {
+      "id": "fd:558460",
+      "date": "2027-01-07",
+      "kickoff": "14:30",
+      "utcDate": "2027-01-07T17:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 471,
+        "idProvider": "football-data",
+        "name": "Sassuolo",
+        "fullName": "US Sassuolo Calcio",
+        "crest": "https://crests.football-data.org/471.png",
+        "normalized": "sassuolo"
+      },
+      "away": {
+        "id": 115,
+        "idProvider": "football-data",
+        "name": "Udinese",
+        "fullName": "Udinese Calcio",
+        "crest": "https://crests.football-data.org/115.png",
+        "normalized": "udinese"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:558463",
+      "date": "2027-01-07",
+      "kickoff": "16:45",
+      "utcDate": "2027-01-07T19:45:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2019,
+        "idProvider": "football-data",
+        "code": "SA",
+        "name": "Serie A",
+        "logo": "https://crests.football-data.org/c111.png",
+        "normalized": "serie a"
+      },
+      "home": {
+        "id": 113,
+        "idProvider": "football-data",
+        "name": "Napoli",
+        "fullName": "SSC Napoli",
+        "crest": "https://crests.football-data.org/113.png",
+        "normalized": "napoli"
+      },
+      "away": {
+        "id": 104,
+        "idProvider": "football-data",
+        "name": "Cagliari",
+        "fullName": "Cagliari Calcio",
+        "crest": "https://crests.football-data.org/104.png",
+        "normalized": "cagliari"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:560734",
+      "date": "2027-01-07",
+      "kickoff": "17:00",
+      "utcDate": "2027-01-07T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2021,
+        "idProvider": "football-data",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 66,
+        "idProvider": "football-data",
+        "name": "Man United",
+        "fullName": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png",
+        "normalized": "man united"
+      },
+      "away": {
+        "id": 67,
+        "idProvider": "football-data",
+        "name": "Newcastle",
+        "fullName": "Newcastle United FC",
+        "crest": "https://crests.football-data.org/67.png",
+        "normalized": "newcastle"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "oldb:86726",
+      "date": "2027-01-07",
+      "kickoff": "17:00",
+      "utcDate": "2027-01-07T20:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 5996,
+        "idProvider": "openligadb",
+        "code": "PL",
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png",
+        "normalized": "premier league"
+      },
+      "home": {
+        "id": 2556,
+        "idProvider": "openligadb",
+        "name": "Manchester United FC",
+        "fullName": "Manchester United FC",
+        "crest": null,
+        "normalized": "manchester united"
+      },
+      "away": {
+        "id": 1075,
+        "idProvider": "openligadb",
+        "name": "Newcastle United FC",
+        "fullName": "Newcastle United FC",
+        "crest": null,
+        "normalized": "newcastle united"
+      },
+      "sources": [
+        "openligadb",
+        "openfootball"
+      ],
+      "sourcePriority": 70,
+      "provenance": {
+        "provider": "openligadb",
+        "providerMatchId": 86726,
+        "providerCompetitionId": 5996,
+        "shortcut": "pl"
+      }
     }
   ]
 }
