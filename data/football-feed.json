@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T23:44:51.777849Z",
+  "generatedAt": "2027-01-02T06:25:40.495449Z",
   "timezone": "America/Sao_Paulo",
   "window": {
-    "from": "2027-01-01",
-    "to": "2027-01-07"
+    "from": "2027-01-02",
+    "to": "2027-01-08"
   },
   "sources": {
     "footballData": {
       "ok": true,
-      "matches": 75,
+      "matches": 65,
       "error": null
     },
     "openFootball": {
       "ok": true,
-      "matches": 71,
+      "matches": 59,
       "datasets": [
         {
           "dataset": "2026-27/en.1.json",
           "ok": true,
-          "matchesInWindow": 20
+          "matchesInWindow": 19
         },
         {
           "dataset": "2026-27/en.2.json",
           "ok": true,
-          "matchesInWindow": 12
+          "matchesInWindow": 0
         },
         {
           "dataset": "2026-27/de.1.json",
@@ -49,7 +49,7 @@
         {
           "dataset": "2026-27/nl.1.json",
           "ok": true,
-          "matchesInWindow": 0
+          "matchesInWindow": 1
         },
         {
           "dataset": "2026-27/pt.1.json",
@@ -66,8 +66,8 @@
     "bsd": {
       "configured": true,
       "ok": true,
-      "matches": 0,
-      "pages": 2,
+      "matches": 1,
+      "pages": 3,
       "error": null
     },
     "openLigaDB": {
@@ -78,7 +78,7 @@
           "shortcut": "bl1",
           "providerCompetitionId": 4937,
           "ok": true,
-          "matchesInWindow": 0,
+          "matchesInWindow": 1,
           "error": null
         },
         {
@@ -113,7 +113,7 @@
           "shortcut": "pl",
           "providerCompetitionId": 5996,
           "ok": true,
-          "matchesInWindow": 20,
+          "matchesInWindow": 19,
           "error": null
         }
       ]
@@ -136,8 +136,8 @@
           "key": "uecl",
           "page": "2026–27 UEFA Conference League league phase",
           "pageId": 84084273,
-          "revisionId": 1392936559,
-          "revisionTimestamp": "2026-12-23T03:05:47Z",
+          "revisionId": 1394491257,
+          "revisionTimestamp": "2027-01-02T04:39:04Z",
           "ok": true,
           "matchesInWindow": 0,
           "error": null
@@ -158,856 +158,8 @@
   },
   "days": [
     {
-      "date": "2027-01-01",
-      "label": "HOJE",
-      "count": 25,
-      "matches": [
-        {
-          "id": "of:437d065a745d8062",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Birmingham City FC",
-            "fullName": "Birmingham City FC",
-            "crest": null,
-            "normalized": "birmingham city"
-          },
-          "away": {
-            "id": null,
-            "name": "Portsmouth FC",
-            "fullName": "Portsmouth FC",
-            "crest": null,
-            "normalized": "portsmouth"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:91d2b02b8241e3ad",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Bristol City FC",
-            "fullName": "Bristol City FC",
-            "crest": null,
-            "normalized": "bristol city"
-          },
-          "away": {
-            "id": null,
-            "name": "West Ham United FC",
-            "fullName": "West Ham United FC",
-            "crest": null,
-            "normalized": "west ham united"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:74de0d124831bda6",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Burnley FC",
-            "fullName": "Burnley FC",
-            "crest": null,
-            "normalized": "burnley"
-          },
-          "away": {
-            "id": null,
-            "name": "Sheffield United FC",
-            "fullName": "Sheffield United FC",
-            "crest": null,
-            "normalized": "sheffield united"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:f753205b547f6c05",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Derby County FC",
-            "fullName": "Derby County FC",
-            "crest": null,
-            "normalized": "derby county"
-          },
-          "away": {
-            "id": null,
-            "name": "Blackburn Rovers FC",
-            "fullName": "Blackburn Rovers FC",
-            "crest": null,
-            "normalized": "blackburn rovers"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:ec73a450f69e9d52",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Middlesbrough FC",
-            "fullName": "Middlesbrough FC",
-            "crest": null,
-            "normalized": "middlesbrough"
-          },
-          "away": {
-            "id": null,
-            "name": "Preston North End FC",
-            "fullName": "Preston North End FC",
-            "crest": null,
-            "normalized": "preston north end"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:f294f514093e2260",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Millwall FC",
-            "fullName": "Millwall FC",
-            "crest": null,
-            "normalized": "millwall"
-          },
-          "away": {
-            "id": null,
-            "name": "Wolverhampton Wanderers FC",
-            "fullName": "Wolverhampton Wanderers FC",
-            "crest": null,
-            "normalized": "wolverhampton wanderers"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:77c1a00a66d07ec7",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Norwich City FC",
-            "fullName": "Norwich City FC",
-            "crest": null,
-            "normalized": "norwich city"
-          },
-          "away": {
-            "id": null,
-            "name": "Lincoln City FC",
-            "fullName": "Lincoln City FC",
-            "crest": null,
-            "normalized": "lincoln city"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:d91725a59d946a46",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Southampton FC",
-            "fullName": "Southampton FC",
-            "crest": null,
-            "normalized": "southampton"
-          },
-          "away": {
-            "id": null,
-            "name": "Cardiff City FC",
-            "fullName": "Cardiff City FC",
-            "crest": null,
-            "normalized": "cardiff city"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:015c706c7f1b6dda",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Swansea City AFC",
-            "fullName": "Swansea City AFC",
-            "crest": null,
-            "normalized": "swansea city"
-          },
-          "away": {
-            "id": null,
-            "name": "Charlton Athletic FC",
-            "fullName": "Charlton Athletic FC",
-            "crest": null,
-            "normalized": "charlton athletic"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:024fa9b5bddb6df6",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Watford FC",
-            "fullName": "Watford FC",
-            "crest": null,
-            "normalized": "watford"
-          },
-          "away": {
-            "id": null,
-            "name": "Queens Park Rangers FC",
-            "fullName": "Queens Park Rangers FC",
-            "crest": null,
-            "normalized": "queens park rangers"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:30301d6121a521f7",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "West Bromwich Albion FC",
-            "fullName": "West Bromwich Albion FC",
-            "crest": null,
-            "normalized": "west bromwich albion"
-          },
-          "away": {
-            "id": null,
-            "name": "Stoke City FC",
-            "fullName": "Stoke City FC",
-            "crest": null,
-            "normalized": "stoke city"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "of:1ec7052d28696e71",
-          "date": "2027-01-01",
-          "kickoff": "09:00",
-          "utcDate": "2027-01-01T12:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": null,
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": null,
-            "name": "Wrexham AFC",
-            "fullName": "Wrexham AFC",
-            "crest": null,
-            "normalized": "wrexham"
-          },
-          "away": {
-            "id": null,
-            "name": "Bolton Wanderers FC",
-            "fullName": "Bolton Wanderers FC",
-            "crest": null,
-            "normalized": "bolton wanderers"
-          },
-          "sources": [
-            "openfootball"
-          ],
-          "sourcePriority": 50
-        },
-        {
-          "id": "fd:562059",
-          "date": "2027-01-01",
-          "kickoff": "09:30",
-          "utcDate": "2027-01-01T12:30:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 384,
-            "idProvider": "football-data",
-            "name": "Millwall",
-            "fullName": "Millwall FC",
-            "crest": "https://crests.football-data.org/384.png",
-            "normalized": "millwall"
-          },
-          "away": {
-            "id": 76,
-            "idProvider": "football-data",
-            "name": "Wolverhampton",
-            "fullName": "Wolverhampton Wanderers FC",
-            "crest": "https://crests.football-data.org/76.png",
-            "normalized": "wolverhampton"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562054",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 332,
-            "idProvider": "football-data",
-            "name": "Birmingham",
-            "fullName": "Birmingham City FC",
-            "crest": "https://crests.football-data.org/332.png",
-            "normalized": "birmingham"
-          },
-          "away": {
-            "id": 325,
-            "idProvider": "football-data",
-            "name": "Portsmouth",
-            "fullName": "Portsmouth FC",
-            "crest": "https://crests.football-data.org/325.png",
-            "normalized": "portsmouth"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562060",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 387,
-            "idProvider": "football-data",
-            "name": "Bristol City",
-            "fullName": "Bristol City FC",
-            "crest": "https://crests.football-data.org/387.png",
-            "normalized": "bristol city"
-          },
-          "away": {
-            "id": 563,
-            "idProvider": "football-data",
-            "name": "West Ham",
-            "fullName": "West Ham United FC",
-            "crest": "https://crests.football-data.org/563.png",
-            "normalized": "west ham"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562053",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 342,
-            "idProvider": "football-data",
-            "name": "Derby County",
-            "fullName": "Derby County FC",
-            "crest": "https://crests.football-data.org/342.png",
-            "normalized": "derby county"
-          },
-          "away": {
-            "id": 59,
-            "idProvider": "football-data",
-            "name": "Blackburn",
-            "fullName": "Blackburn Rovers FC",
-            "crest": "https://crests.football-data.org/59.png",
-            "normalized": "blackburn"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562049",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 343,
-            "idProvider": "football-data",
-            "name": "Middlesbrough",
-            "fullName": "Middlesbrough FC",
-            "crest": "https://crests.football-data.org/343.png",
-            "normalized": "middlesbrough"
-          },
-          "away": {
-            "id": 1081,
-            "idProvider": "football-data",
-            "name": "Preston NE",
-            "fullName": "Preston North End FC",
-            "crest": "https://crests.football-data.org/1081.png",
-            "normalized": "preston ne"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562056",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 68,
-            "idProvider": "football-data",
-            "name": "Norwich",
-            "fullName": "Norwich City FC",
-            "crest": "https://crests.football-data.org/68.png",
-            "normalized": "norwich"
-          },
-          "away": {
-            "id": 1126,
-            "idProvider": "football-data",
-            "name": "Lincoln City",
-            "fullName": "Lincoln City FC",
-            "crest": "https://crests.football-data.org/1126.png",
-            "normalized": "lincoln city"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562050",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 340,
-            "idProvider": "football-data",
-            "name": "Southampton",
-            "fullName": "Southampton FC",
-            "crest": "https://crests.football-data.org/340.png",
-            "normalized": "southampton"
-          },
-          "away": {
-            "id": 715,
-            "idProvider": "football-data",
-            "name": "Cardiff",
-            "fullName": "Cardiff City FC",
-            "crest": "https://crests.football-data.org/715.png",
-            "normalized": "cardiff"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562057",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 72,
-            "idProvider": "football-data",
-            "name": "Swansea",
-            "fullName": "Swansea City AFC",
-            "crest": "https://crests.football-data.org/72.png",
-            "normalized": "swansea"
-          },
-          "away": {
-            "id": 348,
-            "idProvider": "football-data",
-            "name": "Charlton",
-            "fullName": "Charlton Athletic FC",
-            "crest": "https://crests.football-data.org/348.png",
-            "normalized": "charlton"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562051",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 346,
-            "idProvider": "football-data",
-            "name": "Watford",
-            "fullName": "Watford FC",
-            "crest": "https://crests.football-data.org/346.png",
-            "normalized": "watford"
-          },
-          "away": {
-            "id": 69,
-            "idProvider": "football-data",
-            "name": "QPR",
-            "fullName": "Queens Park Rangers FC",
-            "crest": "https://crests.football-data.org/69.png",
-            "normalized": "qpr"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562055",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 74,
-            "idProvider": "football-data",
-            "name": "West Brom",
-            "fullName": "West Bromwich Albion FC",
-            "crest": "https://crests.football-data.org/74.png",
-            "normalized": "west brom"
-          },
-          "away": {
-            "id": 70,
-            "idProvider": "football-data",
-            "name": "Stoke",
-            "fullName": "Stoke City FC",
-            "crest": "https://crests.football-data.org/70.png",
-            "normalized": "stoke"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562058",
-          "date": "2027-01-01",
-          "kickoff": "12:00",
-          "utcDate": "2027-01-01T15:00:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 404,
-            "idProvider": "football-data",
-            "name": "Wrexham",
-            "fullName": "Wrexham AFC",
-            "crest": "https://crests.football-data.org/404.png",
-            "normalized": "wrexham"
-          },
-          "away": {
-            "id": 60,
-            "idProvider": "football-data",
-            "name": "Bolton",
-            "fullName": "Bolton Wanderers FC",
-            "crest": "https://crests.football-data.org/60.png",
-            "normalized": "bolton"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:562052",
-          "date": "2027-01-01",
-          "kickoff": "14:30",
-          "utcDate": "2027-01-01T17:30:00Z",
-          "status": "SCHEDULED",
-          "competition": {
-            "id": 2016,
-            "idProvider": "football-data",
-            "code": "ELC",
-            "name": "Championship",
-            "logo": "https://crests.football-data.org/ELC.png",
-            "normalized": "championship"
-          },
-          "home": {
-            "id": 328,
-            "idProvider": "football-data",
-            "name": "Burnley",
-            "fullName": "Burnley FC",
-            "crest": "https://crests.football-data.org/328.png",
-            "normalized": "burnley"
-          },
-          "away": {
-            "id": 356,
-            "idProvider": "football-data",
-            "name": "Sheffield Utd",
-            "fullName": "Sheffield United FC",
-            "crest": "https://crests.football-data.org/356.png",
-            "normalized": "sheffield utd"
-          },
-          "sources": [
-            "football-data"
-          ],
-          "sourcePriority": 100
-        },
-        {
-          "id": "fd:560724",
-          "date": "2027-01-01",
-          "kickoff": "17:00",
-          "utcDate": "2027-01-01T20:00:00Z",
-          "status": "TIMED",
-          "competition": {
-            "id": 2021,
-            "idProvider": "football-data",
-            "code": "PL",
-            "name": "Premier League",
-            "logo": "https://crests.football-data.org/PL.png",
-            "normalized": "premier league"
-          },
-          "home": {
-            "id": 341,
-            "idProvider": "football-data",
-            "name": "Leeds United",
-            "fullName": "Leeds United FC",
-            "crest": "https://crests.football-data.org/341.png",
-            "normalized": "leeds united"
-          },
-          "away": {
-            "id": 62,
-            "idProvider": "football-data",
-            "name": "Everton",
-            "fullName": "Everton FC",
-            "crest": "https://crests.football-data.org/62.png",
-            "normalized": "everton"
-          },
-          "sources": [
-            "football-data",
-            "openligadb",
-            "openfootball"
-          ],
-          "sourcePriority": 100
-        }
-      ]
-    },
-    {
       "date": "2027-01-02",
-      "label": "02/01",
+      "label": "HOJE",
       "count": 33,
       "matches": [
         {
@@ -4871,850 +4023,195 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-08",
+      "label": "08/01",
+      "count": 5,
+      "matches": [
+        {
+          "id": "of:e9a688b82333ab25",
+          "date": "2027-01-08",
+          "kickoff": "16:00",
+          "utcDate": "2027-01-08T19:00:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": null,
+            "code": "DED",
+            "name": "Eredivisie",
+            "logo": "https://crests.football-data.org/ED.png",
+            "normalized": "eredivisie"
+          },
+          "home": {
+            "id": null,
+            "name": "FC Twente '65",
+            "fullName": "FC Twente '65",
+            "crest": null,
+            "normalized": "twente 65"
+          },
+          "away": {
+            "id": null,
+            "name": "Fortuna Sittard",
+            "fullName": "Fortuna Sittard",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+            "normalized": "fortuna sittard"
+          },
+          "sources": [
+            "openfootball"
+          ],
+          "sourcePriority": 50
+        },
+        {
+          "id": "fd:558791",
+          "date": "2027-01-08",
+          "kickoff": "16:00",
+          "utcDate": "2027-01-08T19:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2003,
+            "idProvider": "football-data",
+            "code": "DED",
+            "name": "Eredivisie",
+            "logo": "https://crests.football-data.org/ED.png",
+            "normalized": "eredivisie"
+          },
+          "home": {
+            "id": 666,
+            "idProvider": "football-data",
+            "name": "Twente",
+            "fullName": "FC Twente '65",
+            "crest": "https://crests.football-data.org/666.png",
+            "normalized": "twente"
+          },
+          "away": {
+            "id": 1920,
+            "idProvider": "football-data",
+            "name": "Sittard",
+            "fullName": "Fortuna Sittard",
+            "crest": "https://crests.football-data.org/1920.png",
+            "normalized": "sittard"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "bsd:213795",
+          "date": "2027-01-08",
+          "kickoff": "16:30",
+          "utcDate": "2027-01-08T19:30:00Z",
+          "status": "SCHEDULED",
+          "competition": {
+            "id": 5,
+            "idProvider": "bsd",
+            "code": "BL1",
+            "name": "Bundesliga",
+            "logo": "https://crests.football-data.org/BL1.png",
+            "normalized": "bundesliga"
+          },
+          "home": {
+            "id": 92,
+            "idProvider": "bsd",
+            "name": "Borussia Dortmund",
+            "fullName": "Borussia Dortmund",
+            "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+            "normalized": "borussia dortmund"
+          },
+          "away": {
+            "id": 93,
+            "idProvider": "bsd",
+            "name": "1. FSV Mainz 05",
+            "fullName": "1. FSV Mainz 05",
+            "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Logo_Mainz_05.svg/330px-Logo_Mainz_05.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "normalized": "1 fsv mainz 05"
+          },
+          "sources": [
+            "bsd",
+            "openligadb"
+          ],
+          "sourcePriority": 80,
+          "provenance": {
+            "provider": "bsd",
+            "providerEventId": 213795,
+            "providerLeagueId": 5,
+            "providerSeasonId": 1091
+          }
+        },
+        {
+          "id": "fd:565908",
+          "date": "2027-01-08",
+          "kickoff": "16:30",
+          "utcDate": "2027-01-08T19:30:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2002,
+            "idProvider": "football-data",
+            "code": "BL1",
+            "name": "Bundesliga",
+            "logo": "https://crests.football-data.org/BL1.png",
+            "normalized": "bundesliga"
+          },
+          "home": {
+            "id": 4,
+            "idProvider": "football-data",
+            "name": "Dortmund",
+            "fullName": "Borussia Dortmund",
+            "crest": "https://crests.football-data.org/4.png",
+            "normalized": "dortmund"
+          },
+          "away": {
+            "id": 15,
+            "idProvider": "football-data",
+            "name": "Mainz",
+            "fullName": "1. FSV Mainz 05",
+            "crest": "https://crests.football-data.org/15.png",
+            "normalized": "mainz"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        },
+        {
+          "id": "fd:564809",
+          "date": "2027-01-08",
+          "kickoff": "17:00",
+          "utcDate": "2027-01-08T20:00:00Z",
+          "status": "TIMED",
+          "competition": {
+            "id": 2014,
+            "idProvider": "football-data",
+            "code": "PD",
+            "name": "Primera Division",
+            "logo": "https://crests.football-data.org/laliga.png",
+            "normalized": "primera division"
+          },
+          "home": {
+            "id": 285,
+            "idProvider": "football-data",
+            "name": "Elche",
+            "fullName": "Elche CF",
+            "crest": "https://crests.football-data.org/285.png",
+            "normalized": "elche"
+          },
+          "away": {
+            "id": 82,
+            "idProvider": "football-data",
+            "name": "Getafe",
+            "fullName": "Getafe CF",
+            "crest": "https://crests.football-data.org/82.png",
+            "normalized": "getafe"
+          },
+          "sources": [
+            "football-data"
+          ],
+          "sourcePriority": 100
+        }
+      ]
     }
   ],
   "matches": [
-    {
-      "id": "of:437d065a745d8062",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Birmingham City FC",
-        "fullName": "Birmingham City FC",
-        "crest": null,
-        "normalized": "birmingham city"
-      },
-      "away": {
-        "id": null,
-        "name": "Portsmouth FC",
-        "fullName": "Portsmouth FC",
-        "crest": null,
-        "normalized": "portsmouth"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:91d2b02b8241e3ad",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Bristol City FC",
-        "fullName": "Bristol City FC",
-        "crest": null,
-        "normalized": "bristol city"
-      },
-      "away": {
-        "id": null,
-        "name": "West Ham United FC",
-        "fullName": "West Ham United FC",
-        "crest": null,
-        "normalized": "west ham united"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:74de0d124831bda6",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Burnley FC",
-        "fullName": "Burnley FC",
-        "crest": null,
-        "normalized": "burnley"
-      },
-      "away": {
-        "id": null,
-        "name": "Sheffield United FC",
-        "fullName": "Sheffield United FC",
-        "crest": null,
-        "normalized": "sheffield united"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:f753205b547f6c05",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Derby County FC",
-        "fullName": "Derby County FC",
-        "crest": null,
-        "normalized": "derby county"
-      },
-      "away": {
-        "id": null,
-        "name": "Blackburn Rovers FC",
-        "fullName": "Blackburn Rovers FC",
-        "crest": null,
-        "normalized": "blackburn rovers"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:ec73a450f69e9d52",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Middlesbrough FC",
-        "fullName": "Middlesbrough FC",
-        "crest": null,
-        "normalized": "middlesbrough"
-      },
-      "away": {
-        "id": null,
-        "name": "Preston North End FC",
-        "fullName": "Preston North End FC",
-        "crest": null,
-        "normalized": "preston north end"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:f294f514093e2260",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Millwall FC",
-        "fullName": "Millwall FC",
-        "crest": null,
-        "normalized": "millwall"
-      },
-      "away": {
-        "id": null,
-        "name": "Wolverhampton Wanderers FC",
-        "fullName": "Wolverhampton Wanderers FC",
-        "crest": null,
-        "normalized": "wolverhampton wanderers"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:77c1a00a66d07ec7",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Norwich City FC",
-        "fullName": "Norwich City FC",
-        "crest": null,
-        "normalized": "norwich city"
-      },
-      "away": {
-        "id": null,
-        "name": "Lincoln City FC",
-        "fullName": "Lincoln City FC",
-        "crest": null,
-        "normalized": "lincoln city"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:d91725a59d946a46",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Southampton FC",
-        "fullName": "Southampton FC",
-        "crest": null,
-        "normalized": "southampton"
-      },
-      "away": {
-        "id": null,
-        "name": "Cardiff City FC",
-        "fullName": "Cardiff City FC",
-        "crest": null,
-        "normalized": "cardiff city"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:015c706c7f1b6dda",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Swansea City AFC",
-        "fullName": "Swansea City AFC",
-        "crest": null,
-        "normalized": "swansea city"
-      },
-      "away": {
-        "id": null,
-        "name": "Charlton Athletic FC",
-        "fullName": "Charlton Athletic FC",
-        "crest": null,
-        "normalized": "charlton athletic"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:024fa9b5bddb6df6",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Watford FC",
-        "fullName": "Watford FC",
-        "crest": null,
-        "normalized": "watford"
-      },
-      "away": {
-        "id": null,
-        "name": "Queens Park Rangers FC",
-        "fullName": "Queens Park Rangers FC",
-        "crest": null,
-        "normalized": "queens park rangers"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:30301d6121a521f7",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "West Bromwich Albion FC",
-        "fullName": "West Bromwich Albion FC",
-        "crest": null,
-        "normalized": "west bromwich albion"
-      },
-      "away": {
-        "id": null,
-        "name": "Stoke City FC",
-        "fullName": "Stoke City FC",
-        "crest": null,
-        "normalized": "stoke city"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "of:1ec7052d28696e71",
-      "date": "2027-01-01",
-      "kickoff": "09:00",
-      "utcDate": "2027-01-01T12:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": null,
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": null,
-        "name": "Wrexham AFC",
-        "fullName": "Wrexham AFC",
-        "crest": null,
-        "normalized": "wrexham"
-      },
-      "away": {
-        "id": null,
-        "name": "Bolton Wanderers FC",
-        "fullName": "Bolton Wanderers FC",
-        "crest": null,
-        "normalized": "bolton wanderers"
-      },
-      "sources": [
-        "openfootball"
-      ],
-      "sourcePriority": 50
-    },
-    {
-      "id": "fd:562059",
-      "date": "2027-01-01",
-      "kickoff": "09:30",
-      "utcDate": "2027-01-01T12:30:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 384,
-        "idProvider": "football-data",
-        "name": "Millwall",
-        "fullName": "Millwall FC",
-        "crest": "https://crests.football-data.org/384.png",
-        "normalized": "millwall"
-      },
-      "away": {
-        "id": 76,
-        "idProvider": "football-data",
-        "name": "Wolverhampton",
-        "fullName": "Wolverhampton Wanderers FC",
-        "crest": "https://crests.football-data.org/76.png",
-        "normalized": "wolverhampton"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562054",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 332,
-        "idProvider": "football-data",
-        "name": "Birmingham",
-        "fullName": "Birmingham City FC",
-        "crest": "https://crests.football-data.org/332.png",
-        "normalized": "birmingham"
-      },
-      "away": {
-        "id": 325,
-        "idProvider": "football-data",
-        "name": "Portsmouth",
-        "fullName": "Portsmouth FC",
-        "crest": "https://crests.football-data.org/325.png",
-        "normalized": "portsmouth"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562060",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 387,
-        "idProvider": "football-data",
-        "name": "Bristol City",
-        "fullName": "Bristol City FC",
-        "crest": "https://crests.football-data.org/387.png",
-        "normalized": "bristol city"
-      },
-      "away": {
-        "id": 563,
-        "idProvider": "football-data",
-        "name": "West Ham",
-        "fullName": "West Ham United FC",
-        "crest": "https://crests.football-data.org/563.png",
-        "normalized": "west ham"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562053",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 342,
-        "idProvider": "football-data",
-        "name": "Derby County",
-        "fullName": "Derby County FC",
-        "crest": "https://crests.football-data.org/342.png",
-        "normalized": "derby county"
-      },
-      "away": {
-        "id": 59,
-        "idProvider": "football-data",
-        "name": "Blackburn",
-        "fullName": "Blackburn Rovers FC",
-        "crest": "https://crests.football-data.org/59.png",
-        "normalized": "blackburn"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562049",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 343,
-        "idProvider": "football-data",
-        "name": "Middlesbrough",
-        "fullName": "Middlesbrough FC",
-        "crest": "https://crests.football-data.org/343.png",
-        "normalized": "middlesbrough"
-      },
-      "away": {
-        "id": 1081,
-        "idProvider": "football-data",
-        "name": "Preston NE",
-        "fullName": "Preston North End FC",
-        "crest": "https://crests.football-data.org/1081.png",
-        "normalized": "preston ne"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562056",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 68,
-        "idProvider": "football-data",
-        "name": "Norwich",
-        "fullName": "Norwich City FC",
-        "crest": "https://crests.football-data.org/68.png",
-        "normalized": "norwich"
-      },
-      "away": {
-        "id": 1126,
-        "idProvider": "football-data",
-        "name": "Lincoln City",
-        "fullName": "Lincoln City FC",
-        "crest": "https://crests.football-data.org/1126.png",
-        "normalized": "lincoln city"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562050",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 340,
-        "idProvider": "football-data",
-        "name": "Southampton",
-        "fullName": "Southampton FC",
-        "crest": "https://crests.football-data.org/340.png",
-        "normalized": "southampton"
-      },
-      "away": {
-        "id": 715,
-        "idProvider": "football-data",
-        "name": "Cardiff",
-        "fullName": "Cardiff City FC",
-        "crest": "https://crests.football-data.org/715.png",
-        "normalized": "cardiff"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562057",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 72,
-        "idProvider": "football-data",
-        "name": "Swansea",
-        "fullName": "Swansea City AFC",
-        "crest": "https://crests.football-data.org/72.png",
-        "normalized": "swansea"
-      },
-      "away": {
-        "id": 348,
-        "idProvider": "football-data",
-        "name": "Charlton",
-        "fullName": "Charlton Athletic FC",
-        "crest": "https://crests.football-data.org/348.png",
-        "normalized": "charlton"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562051",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 346,
-        "idProvider": "football-data",
-        "name": "Watford",
-        "fullName": "Watford FC",
-        "crest": "https://crests.football-data.org/346.png",
-        "normalized": "watford"
-      },
-      "away": {
-        "id": 69,
-        "idProvider": "football-data",
-        "name": "QPR",
-        "fullName": "Queens Park Rangers FC",
-        "crest": "https://crests.football-data.org/69.png",
-        "normalized": "qpr"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562055",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 74,
-        "idProvider": "football-data",
-        "name": "West Brom",
-        "fullName": "West Bromwich Albion FC",
-        "crest": "https://crests.football-data.org/74.png",
-        "normalized": "west brom"
-      },
-      "away": {
-        "id": 70,
-        "idProvider": "football-data",
-        "name": "Stoke",
-        "fullName": "Stoke City FC",
-        "crest": "https://crests.football-data.org/70.png",
-        "normalized": "stoke"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562058",
-      "date": "2027-01-01",
-      "kickoff": "12:00",
-      "utcDate": "2027-01-01T15:00:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 404,
-        "idProvider": "football-data",
-        "name": "Wrexham",
-        "fullName": "Wrexham AFC",
-        "crest": "https://crests.football-data.org/404.png",
-        "normalized": "wrexham"
-      },
-      "away": {
-        "id": 60,
-        "idProvider": "football-data",
-        "name": "Bolton",
-        "fullName": "Bolton Wanderers FC",
-        "crest": "https://crests.football-data.org/60.png",
-        "normalized": "bolton"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:562052",
-      "date": "2027-01-01",
-      "kickoff": "14:30",
-      "utcDate": "2027-01-01T17:30:00Z",
-      "status": "SCHEDULED",
-      "competition": {
-        "id": 2016,
-        "idProvider": "football-data",
-        "code": "ELC",
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png",
-        "normalized": "championship"
-      },
-      "home": {
-        "id": 328,
-        "idProvider": "football-data",
-        "name": "Burnley",
-        "fullName": "Burnley FC",
-        "crest": "https://crests.football-data.org/328.png",
-        "normalized": "burnley"
-      },
-      "away": {
-        "id": 356,
-        "idProvider": "football-data",
-        "name": "Sheffield Utd",
-        "fullName": "Sheffield United FC",
-        "crest": "https://crests.football-data.org/356.png",
-        "normalized": "sheffield utd"
-      },
-      "sources": [
-        "football-data"
-      ],
-      "sourcePriority": 100
-    },
-    {
-      "id": "fd:560724",
-      "date": "2027-01-01",
-      "kickoff": "17:00",
-      "utcDate": "2027-01-01T20:00:00Z",
-      "status": "TIMED",
-      "competition": {
-        "id": 2021,
-        "idProvider": "football-data",
-        "code": "PL",
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png",
-        "normalized": "premier league"
-      },
-      "home": {
-        "id": 341,
-        "idProvider": "football-data",
-        "name": "Leeds United",
-        "fullName": "Leeds United FC",
-        "crest": "https://crests.football-data.org/341.png",
-        "normalized": "leeds united"
-      },
-      "away": {
-        "id": 62,
-        "idProvider": "football-data",
-        "name": "Everton",
-        "fullName": "Everton FC",
-        "crest": "https://crests.football-data.org/62.png",
-        "normalized": "everton"
-      },
-      "sources": [
-        "football-data",
-        "openligadb",
-        "openfootball"
-      ],
-      "sourcePriority": 100
-    },
     {
       "id": "of:36fe4a386448d8db",
       "date": "2027-01-02",
@@ -9539,6 +8036,185 @@
         "providerCompetitionId": 5996,
         "shortcut": "pl"
       }
+    },
+    {
+      "id": "of:e9a688b82333ab25",
+      "date": "2027-01-08",
+      "kickoff": "16:00",
+      "utcDate": "2027-01-08T19:00:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": null,
+        "code": "DED",
+        "name": "Eredivisie",
+        "logo": "https://crests.football-data.org/ED.png",
+        "normalized": "eredivisie"
+      },
+      "home": {
+        "id": null,
+        "name": "FC Twente '65",
+        "fullName": "FC Twente '65",
+        "crest": null,
+        "normalized": "twente 65"
+      },
+      "away": {
+        "id": null,
+        "name": "Fortuna Sittard",
+        "fullName": "Fortuna Sittard",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "normalized": "fortuna sittard"
+      },
+      "sources": [
+        "openfootball"
+      ],
+      "sourcePriority": 50
+    },
+    {
+      "id": "fd:558791",
+      "date": "2027-01-08",
+      "kickoff": "16:00",
+      "utcDate": "2027-01-08T19:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2003,
+        "idProvider": "football-data",
+        "code": "DED",
+        "name": "Eredivisie",
+        "logo": "https://crests.football-data.org/ED.png",
+        "normalized": "eredivisie"
+      },
+      "home": {
+        "id": 666,
+        "idProvider": "football-data",
+        "name": "Twente",
+        "fullName": "FC Twente '65",
+        "crest": "https://crests.football-data.org/666.png",
+        "normalized": "twente"
+      },
+      "away": {
+        "id": 1920,
+        "idProvider": "football-data",
+        "name": "Sittard",
+        "fullName": "Fortuna Sittard",
+        "crest": "https://crests.football-data.org/1920.png",
+        "normalized": "sittard"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "bsd:213795",
+      "date": "2027-01-08",
+      "kickoff": "16:30",
+      "utcDate": "2027-01-08T19:30:00Z",
+      "status": "SCHEDULED",
+      "competition": {
+        "id": 5,
+        "idProvider": "bsd",
+        "code": "BL1",
+        "name": "Bundesliga",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "normalized": "bundesliga"
+      },
+      "home": {
+        "id": 92,
+        "idProvider": "bsd",
+        "name": "Borussia Dortmund",
+        "fullName": "Borussia Dortmund",
+        "crest": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+        "normalized": "borussia dortmund"
+      },
+      "away": {
+        "id": 93,
+        "idProvider": "bsd",
+        "name": "1. FSV Mainz 05",
+        "fullName": "1. FSV Mainz 05",
+        "crest": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Logo_Mainz_05.svg/330px-Logo_Mainz_05.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "normalized": "1 fsv mainz 05"
+      },
+      "sources": [
+        "bsd",
+        "openligadb"
+      ],
+      "sourcePriority": 80,
+      "provenance": {
+        "provider": "bsd",
+        "providerEventId": 213795,
+        "providerLeagueId": 5,
+        "providerSeasonId": 1091
+      }
+    },
+    {
+      "id": "fd:565908",
+      "date": "2027-01-08",
+      "kickoff": "16:30",
+      "utcDate": "2027-01-08T19:30:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2002,
+        "idProvider": "football-data",
+        "code": "BL1",
+        "name": "Bundesliga",
+        "logo": "https://crests.football-data.org/BL1.png",
+        "normalized": "bundesliga"
+      },
+      "home": {
+        "id": 4,
+        "idProvider": "football-data",
+        "name": "Dortmund",
+        "fullName": "Borussia Dortmund",
+        "crest": "https://crests.football-data.org/4.png",
+        "normalized": "dortmund"
+      },
+      "away": {
+        "id": 15,
+        "idProvider": "football-data",
+        "name": "Mainz",
+        "fullName": "1. FSV Mainz 05",
+        "crest": "https://crests.football-data.org/15.png",
+        "normalized": "mainz"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
+    },
+    {
+      "id": "fd:564809",
+      "date": "2027-01-08",
+      "kickoff": "17:00",
+      "utcDate": "2027-01-08T20:00:00Z",
+      "status": "TIMED",
+      "competition": {
+        "id": 2014,
+        "idProvider": "football-data",
+        "code": "PD",
+        "name": "Primera Division",
+        "logo": "https://crests.football-data.org/laliga.png",
+        "normalized": "primera division"
+      },
+      "home": {
+        "id": 285,
+        "idProvider": "football-data",
+        "name": "Elche",
+        "fullName": "Elche CF",
+        "crest": "https://crests.football-data.org/285.png",
+        "normalized": "elche"
+      },
+      "away": {
+        "id": 82,
+        "idProvider": "football-data",
+        "name": "Getafe",
+        "fullName": "Getafe CF",
+        "crest": "https://crests.football-data.org/82.png",
+        "normalized": "getafe"
+      },
+      "sources": [
+        "football-data"
+      ],
+      "sourcePriority": 100
     }
   ]
 }
